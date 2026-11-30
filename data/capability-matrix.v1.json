@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-11-30T08:41:22Z",
+  "generatedAt": "2026-11-30T10:23:17Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-11-30T08:41:04Z",
+      "fetchedAt": "2026-11-30T10:22:57Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:04Z",
+      "observedAt": "2026-11-30T10:22:57Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-11-30T08:41:05Z",
+      "fetchedAt": "2026-11-30T10:22:58Z",
       "sourceVersion": "83cea537b9c4@2026-11-29T19:32:26Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:05Z",
+      "observedAt": "2026-11-30T10:22:58Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-11-30T08:41:06Z",
-      "sourceVersion": "90d054489b3f@2026-11-28T09:24:29Z",
+      "fetchedAt": "2026-11-30T10:22:59Z",
+      "sourceVersion": "90287dd97555@2026-11-30T10:22:34Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:06Z",
+      "observedAt": "2026-11-30T10:22:59Z",
       "ageDays": 0,
-      "sourceAgeDays": 1,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-11-30T08:41:06Z",
+      "fetchedAt": "2026-11-30T10:22:59Z",
       "sourceVersion": "340d7eeb0522@2026-11-30T08:05:02Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:06Z",
+      "observedAt": "2026-11-30T10:22:59Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-11-30T08:41:07Z",
+      "fetchedAt": "2026-11-30T10:23:00Z",
       "sourceVersion": "6b70405e02a4@2026-11-30T08:39:09Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:07Z",
+      "observedAt": "2026-11-30T10:23:00Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-11-30T08:41:08Z",
+      "fetchedAt": "2026-11-30T10:23:01Z",
       "sourceVersion": "5c1a5766fea2@2026-11-29T19:33:13Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T19:33:13Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-11-30T08:41:22Z",
+      "fetchedAt": "2026-11-30T10:23:17Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:41:22Z",
+      "observedAt": "2026-11-30T10:23:17Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-11-30T08:41:08Z",
+      "fetchedAt": "2026-11-30T10:23:02Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-11-30T08:41:09Z",
+      "fetchedAt": "2026-11-30T10:23:02Z",
       "sourceVersion": "63237f937613@2026-11-29T15:42:41Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T15:42:41Z",
@@ -169,7 +169,20 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.5.3",
+          "entrypoints": [
+            "HonuaAdminClient (@honua/sdk-js/admin)",
+            "createAdminClient (@honua/sdk-js/admin)",
+            "createAdminRawClient (@honua/sdk-js/admin)",
+            "createAdminZarrStoresClient (@honua/sdk-js/admin)"
+          ],
+          "evidence": [
+            "test/admin-client.test.ts",
+            "test/admin-subpath.test.ts",
+            "test/admin-zarr-stores.test.ts"
+          ],
+          "note": "SDK publishes the lean @honua/sdk-js/admin REST client (HonuaAdminClient, createAdminClient, createAdminRawClient, createAdminZarrStoresClient) covering all 456 pinned OpenAPI operations against a Honua Server facade; control-plane execution remains server-attached and experimental."
         },
         "dotnet": {
           "status": "covered",
@@ -17634,7 +17647,20 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.5.3",
+          "entrypoints": [
+            "HonuaZarrClient (@honua/sdk-js/zarr)",
+            "createAdminZarrStoresClient (@honua/sdk-js/admin)",
+            "openDirectZarrStore (@honua/sdk-js/zarr)"
+          ],
+          "evidence": [
+            "test/admin-zarr-stores.test.ts",
+            "test/zarr-client.test.ts",
+            "test/zarr-direct-reader.test.ts",
+            "test/zarr-server-facade.test.ts"
+          ],
+          "note": "Experimental Zarr v2/v3 coverage registration (@honua/sdk-js/admin createAdminZarrStoresClient), bounded datacube PNG tile handoff (@honua/sdk-js/zarr createZarrClient), and bounded direct Zarr chunk reads (openDirectZarrStore) are implemented; NetCDF4, HDF5, and GRIB client paths remain unavailable pending server ingestion and live fixture gates."
         },
         "dotnet": {
           "status": "not-covered"
@@ -18151,7 +18177,18 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.5.3",
+          "entrypoints": [
+            "HonuaSceneClient (@honua/sdk-js/scenes)",
+            "createSceneClient (@honua/sdk-js/scenes)",
+            "listScenes / getScene / resolveScene (@honua/sdk-js/scenes)"
+          ],
+          "evidence": [
+            "test/scene-discovery.test.ts",
+            "test/scenes-subpath.test.ts"
+          ],
+          "note": "SDK publishes zero-UI 3D scene catalog discovery (listScenes, getScene, resolveScene) on @honua/sdk-js/scenes against a Honua Server /api/scenes facade; catalog serving and ingest remain server-side."
         },
         "dotnet": {
           "status": "covered",
@@ -18424,7 +18461,18 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.5.3",
+          "entrypoints": [
+            "HonuaSceneClient.openScene (@honua/sdk-js/scenes)",
+            "createProtectedSceneAssetSession (@honua/sdk-js/scenes)",
+            "openScene (@honua/sdk-js/scenes)"
+          ],
+          "evidence": [
+            "test/scene-protected-session-and-copc.test.ts",
+            "test/scenes-subpath.test.ts"
+          ],
+          "note": "SDK resolves 3D Tiles scene endpoints, opens protected scene asset sessions with scoped token refresh, and fetches scene assets via @honua/sdk-js/scenes (openScene, createProtectedSceneAssetSession); tile serving remains honua-server's responsibility and Cesium rendering stays optional in @honua/app-platform/scene-workspace."
         },
         "dotnet": {
           "status": "partial",
@@ -24279,7 +24327,20 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.5.3",
+          "entrypoints": [
+            "@honua/sdk-js/grpc-web",
+            "HonuaClient (gRPC-Web transport)",
+            "connect() (protocol: \"grpc\")"
+          ],
+          "evidence": [
+            "test/client-grpc-attachments.test.ts",
+            "test/client-grpc-edits.test.ts",
+            "test/connect-grpc.test.ts",
+            "test/grpc-adapter.test.ts"
+          ],
+          "note": "SDK implements FeatureService queries, streaming, extents, OIDs, related queries, attachments, and edits over gRPC/gRPC-Web via @honua/sdk-js/grpc-web and connect(); SceneService, TileService, and ElevationService gRPC bindings remain outside this surface."
         },
         "dotnet": {
           "status": "covered",
