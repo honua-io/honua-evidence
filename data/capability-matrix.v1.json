@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-11-30T19:32:29Z",
+  "generatedAt": "2026-11-30T22:25:14Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-11-30T19:32:10Z",
+      "fetchedAt": "2026-11-30T22:24:55Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:10Z",
+      "observedAt": "2026-11-30T22:24:55Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-11-30T19:32:11Z",
+      "fetchedAt": "2026-11-30T22:24:55Z",
       "sourceVersion": "83cea537b9c4@2026-11-29T19:32:26Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:11Z",
+      "observedAt": "2026-11-30T22:24:55Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-11-30T19:32:11Z",
+      "fetchedAt": "2026-11-30T22:24:56Z",
       "sourceVersion": "90287dd97555@2026-11-30T10:22:34Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:11Z",
+      "observedAt": "2026-11-30T22:24:56Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-11-30T19:32:12Z",
-      "sourceVersion": "340d7eeb0522@2026-11-30T08:05:02Z",
+      "fetchedAt": "2026-11-30T22:24:57Z",
+      "sourceVersion": "498cb9766a8b@2026-11-30T22:24:32Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:12Z",
+      "observedAt": "2026-11-30T22:24:57Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-11-30T19:32:12Z",
+      "fetchedAt": "2026-11-30T22:24:57Z",
       "sourceVersion": "6b70405e02a4@2026-11-30T08:39:09Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:12Z",
+      "observedAt": "2026-11-30T22:24:57Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-11-30T19:32:14Z",
+      "fetchedAt": "2026-11-30T22:24:58Z",
       "sourceVersion": "5c1a5766fea2@2026-11-30T17:07:08Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T17:07:08Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-11-30T19:32:29Z",
+      "fetchedAt": "2026-11-30T22:25:14Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T19:32:29Z",
+      "observedAt": "2026-11-30T22:25:14Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-11-30T19:32:14Z",
+      "fetchedAt": "2026-11-30T22:24:59Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-11-30T19:32:14Z",
+      "fetchedAt": "2026-11-30T22:24:59Z",
       "sourceVersion": "fe87423dccc7@2026-11-30T19:28:42Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T19:28:42Z",
@@ -850,7 +850,12 @@
           "note": "Tool definitions and JSON schemas (HONUA_AGENT_TOOL_NAMES) are local and discoverable client-side; discovery and execution against a live Honua MCP server requires the Honua facade (agent-tools-facade in config/support-manifest.v1.json)."
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.AI.HonuaAgentToolkit",
+            "Honua.Sdk.AI.Tools.HonuaAgentToolRegistry"
+          ]
         },
         "python": {
           "status": "not-covered"
@@ -1688,7 +1693,11 @@
           "status": "not-covered"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.Processes.HonuaGeoprocessingFluentExtensions.BufferAsync"
+          ]
         },
         "python": {
           "status": "not-covered"
@@ -6265,7 +6274,13 @@
           "status": "not-covered"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.Arrow.HonuaArrowStreamReader",
+            "Honua.Sdk.Arrow.FeatureServerArrowExtensions",
+            "Honua.Sdk.Arrow.OgcFeaturesArrowExtensions"
+          ]
         },
         "python": {
           "status": "covered",
@@ -6316,7 +6331,12 @@
           "status": "not-covered"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.OgcFeatures.IHonuaOgcFeaturesClient.GetItemsStreamAsync"
+          ],
+          "note": "Stream-only raw GeoParquet download via OGC API Features (OgcFeaturesFormat.Parquet); this SDK does not include a GeoParquet decoder or write/import client."
         },
         "python": {
           "status": "covered",
@@ -9337,7 +9357,8 @@
           "sinceVersion": "unreleased",
           "entrypoints": [
             "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.CreateEmbedTokenAsync",
-            "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.RevokeEmbedTokenAsync"
+            "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.RevokeEmbedTokenAsync",
+            "Honua.Sdk.GeoServices.Portal.IHonuaPortalClient.GenerateTokenAsync"
           ]
         },
         "python": {
@@ -10164,7 +10185,14 @@
           "status": "not-covered"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.Admin.IHonuaAdminOpsClient.ListProposalsAsync",
+            "Honua.Sdk.Admin.IHonuaAdminOpsClient.GetProposalAsync",
+            "Honua.Sdk.Admin.IHonuaAdminOpsClient.ApproveProposalAsync",
+            "Honua.Sdk.Admin.IHonuaAdminOpsClient.RejectProposalAsync"
+          ]
         },
         "python": {
           "status": "not-covered"
@@ -17074,9 +17102,10 @@
           "sinceVersion": "unreleased",
           "entrypoints": [
             "Honua.Sdk.Processes.IHonuaProcessesClient.SubmitJobAsync",
+            "Honua.Sdk.Processes.HonuaGeoprocessingFluentExtensions",
             "Honua.Sdk.Grpc.IHonuaProcessGrpcClient.SubmitJobAsync"
           ],
-          "note": "Generic job submission/poll/cancel by processId works against any registered geoprocessing tool -- this is also the only path this SDK offers for GP-backed analytics.* operations; it has no typed per-tool wrappers. IHonuaProcessGrpcClient's own doc comments flag that its synchronous ExecutePlanAsync/ExecutePlanStreamAsync methods may return Unimplemented on current Honua Server deployments -- the reliable path is async submit-then-poll."
+          "note": "Generic job submission/poll/cancel by processId works against any registered geoprocessing tool, and HonuaGeoprocessingFluentExtensions adds typed fluent helpers for buffer, dissolve, and overlay transforms; other GP-backed analytics.* operations remain generic job submission. IHonuaProcessGrpcClient's own doc comments flag that its synchronous ExecutePlanAsync/ExecutePlanStreamAsync methods may return Unimplemented on current Honua Server deployments -- the reliable path is async submit-then-poll."
         },
         "python": {
           "status": "not-covered"
@@ -17503,7 +17532,13 @@
           "note": "SDK provides client-side COG range-read session and MapLibre integration for consuming Cloud-Optimized GeoTIFFs (StacCogAssetSession); it does not serve or tile COGs server-side, which remains honua-server's responsibility."
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.Cog.IHonuaCogClient",
+            "Honua.Sdk.Cog.HonuaCogClient",
+            "Honua.Sdk.Cog.HonuaCogSession"
+          ]
         },
         "python": {
           "status": "covered",
