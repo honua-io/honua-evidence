@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-11-29T21:13:04Z",
+  "generatedAt": "2026-11-30T00:01:21Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-11-29T21:12:51Z",
+      "fetchedAt": "2026-11-30T00:01:07Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:12:51Z",
+      "observedAt": "2026-11-30T00:01:07Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-11-29T21:12:52Z",
+      "fetchedAt": "2026-11-30T00:01:08Z",
       "sourceVersion": "83cea537b9c4@2026-11-29T19:32:26Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:12:52Z",
+      "observedAt": "2026-11-30T00:01:08Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-11-29T21:12:52Z",
+      "fetchedAt": "2026-11-30T00:01:09Z",
       "sourceVersion": "90d054489b3f@2026-11-28T09:24:29Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:12:52Z",
+      "observedAt": "2026-11-30T00:01:09Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-11-29T21:12:53Z",
+      "fetchedAt": "2026-11-30T00:01:09Z",
       "sourceVersion": "6630054f356b@2026-11-14T23:07:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:12:53Z",
+      "observedAt": "2026-11-30T00:01:09Z",
       "ageDays": 0,
-      "sourceAgeDays": 14,
+      "sourceAgeDays": 15,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-11-29T21:12:53Z",
-      "sourceVersion": "afe1d6e315ed@2026-11-15T01:29:36Z",
+      "fetchedAt": "2026-11-30T00:01:09Z",
+      "sourceVersion": "19cfa0c17421@2026-11-30T00:00:44Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:12:53Z",
+      "observedAt": "2026-11-30T00:01:09Z",
       "ageDays": 0,
-      "sourceAgeDays": 14,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-11-29T21:12:54Z",
+      "fetchedAt": "2026-11-30T00:01:10Z",
       "sourceVersion": "5c1a5766fea2@2026-11-29T19:33:13Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T19:33:13Z",
@@ -82,25 +82,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-11-29T21:13:04Z",
+      "fetchedAt": "2026-11-30T00:01:21Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-29T21:13:04Z",
+      "observedAt": "2026-11-30T00:01:21Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-11-29T21:12:54Z",
+      "fetchedAt": "2026-11-30T00:01:11Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
-      "ageDays": 9,
-      "sourceAgeDays": 9,
+      "ageDays": 10,
+      "sourceAgeDays": 10,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-11-29T21:12:54Z",
+      "fetchedAt": "2026-11-30T00:01:11Z",
       "sourceVersion": "63237f937613@2026-11-29T15:42:41Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T15:42:41Z",
@@ -189,7 +189,9 @@
           "sinceVersion": "unreleased (per-capability first release unverified)",
           "entrypoints": [
             "honua_admin.AsyncHonuaAdminClient",
-            "honua_admin.HonuaAdminClient"
+            "honua_admin.HonuaAdminClient",
+            "honua_admin.raw.AsyncRawAdminClient",
+            "honua_admin.raw.RawAdminClient"
           ]
         }
       },
@@ -6246,7 +6248,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.HonuaClient.query_arrow",
+            "honua_sdk.AsyncHonuaClient.query_arrow",
+            "honua_sdk.arrow.decode_arrow_ipc",
+            "honua_sdk.geopandas.arrow_to_geodataframe"
+          ]
         }
       },
       "samples": [],
@@ -6290,7 +6299,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.HonuaClient.query_parquet",
+            "honua_sdk.AsyncHonuaClient.query_parquet",
+            "honua_sdk.arrow.decode_parquet",
+            "honua_sdk.geopandas.parquet_to_geodataframe"
+          ]
         }
       },
       "samples": [],
