@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-11-30T08:05:48Z",
+  "generatedAt": "2026-11-30T08:41:22Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-11-30T08:05:29Z",
+      "fetchedAt": "2026-11-30T08:41:04Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:29Z",
+      "observedAt": "2026-11-30T08:41:04Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-11-30T08:05:30Z",
+      "fetchedAt": "2026-11-30T08:41:05Z",
       "sourceVersion": "83cea537b9c4@2026-11-29T19:32:26Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:30Z",
+      "observedAt": "2026-11-30T08:41:05Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-11-30T08:05:30Z",
+      "fetchedAt": "2026-11-30T08:41:06Z",
       "sourceVersion": "90d054489b3f@2026-11-28T09:24:29Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:30Z",
+      "observedAt": "2026-11-30T08:41:06Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-11-30T08:05:31Z",
+      "fetchedAt": "2026-11-30T08:41:06Z",
       "sourceVersion": "340d7eeb0522@2026-11-30T08:05:02Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:31Z",
+      "observedAt": "2026-11-30T08:41:06Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-11-30T08:05:31Z",
-      "sourceVersion": "c57258cfa5b2@2026-11-30T06:46:37Z",
+      "fetchedAt": "2026-11-30T08:41:07Z",
+      "sourceVersion": "6b70405e02a4@2026-11-30T08:39:09Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:31Z",
+      "observedAt": "2026-11-30T08:41:07Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-11-30T08:05:33Z",
+      "fetchedAt": "2026-11-30T08:41:08Z",
       "sourceVersion": "5c1a5766fea2@2026-11-29T19:33:13Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T19:33:13Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-11-30T08:05:48Z",
+      "fetchedAt": "2026-11-30T08:41:22Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-11-30T08:05:48Z",
+      "observedAt": "2026-11-30T08:41:22Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-11-30T08:05:34Z",
+      "fetchedAt": "2026-11-30T08:41:08Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-11-30T08:05:34Z",
+      "fetchedAt": "2026-11-30T08:41:09Z",
       "sourceVersion": "63237f937613@2026-11-29T15:42:41Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-29T15:42:41Z",
@@ -117,7 +117,6 @@
     "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'import' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3099: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#3101: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3105: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -12387,7 +12386,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 9,
         "refs": [
           {
             "number": 2457,
@@ -12428,6 +12427,11 @@
             "number": 3462,
             "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
             "url": "https://github.com/honua-io/honua-server/issues/3462"
+          },
+          {
+            "number": 4620,
+            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
+            "url": "https://github.com/honua-io/honua-server/issues/4620"
           }
         ],
         "categoryLevel": true,
@@ -12472,6 +12476,11 @@
             "number": 3462,
             "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
             "url": "https://github.com/honua-io/honua-server/issues/3462"
+          },
+          {
+            "number": 4620,
+            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
+            "url": "https://github.com/honua-io/honua-server/issues/4620"
           }
         ],
         "label": "cap/ops"
@@ -16699,7 +16708,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 9,
         "refs": [
           {
             "number": 2457,
@@ -16740,6 +16749,11 @@
             "number": 3462,
             "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
             "url": "https://github.com/honua-io/honua-server/issues/3462"
+          },
+          {
+            "number": 4620,
+            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
+            "url": "https://github.com/honua-io/honua-server/issues/4620"
           }
         ],
         "categoryLevel": true,
@@ -16784,6 +16798,11 @@
             "number": 3462,
             "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
             "url": "https://github.com/honua-io/honua-server/issues/3462"
+          },
+          {
+            "number": 4620,
+            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
+            "url": "https://github.com/honua-io/honua-server/issues/4620"
           }
         ],
         "label": "cap/ops"
@@ -17012,7 +17031,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 17,
+        "count": 13,
         "refs": [
           {
             "number": 3098,
@@ -17020,11 +17039,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17045,11 +17059,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17075,11 +17084,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17093,11 +17097,6 @@
             "number": 3105,
             "title": "photogrammetry: produce orthomosaics as raster GP artifacts and keep 3D serving separate",
             "url": "https://github.com/honua-io/honua-server/issues/3105"
-          },
-          {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
           }
         ],
         "categoryLevel": false,
@@ -17108,11 +17107,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17133,11 +17127,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17163,11 +17152,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
-          },
-          {
             "number": 3104,
             "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
             "url": "https://github.com/honua-io/honua-server/issues/3104"
@@ -17181,11 +17165,6 @@
             "number": 3105,
             "title": "photogrammetry: produce orthomosaics as raster GP artifacts and keep 3D serving separate",
             "url": "https://github.com/honua-io/honua-server/issues/3105"
-          },
-          {
-            "number": 3101,
-            "title": "raster serving: define request budgets and promote excessive work to durable jobs",
-            "url": "https://github.com/honua-io/honua-server/issues/3101"
           }
         ],
         "categoryRefs": [
@@ -17203,6 +17182,11 @@
             "number": 3446,
             "title": "feat(scene): tile georeferenced glTF, GLB, and OBJ model assets through SceneGeneration jobs",
             "url": "https://github.com/honua-io/honua-server/issues/3446"
+          },
+          {
+            "number": 3449,
+            "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
+            "url": "https://github.com/honua-io/honua-server/issues/3449"
           }
         ],
         "label": "cap/process"
@@ -17249,7 +17233,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 4,
         "refs": [
           {
             "number": 3284,
@@ -17265,6 +17249,11 @@
             "number": 3446,
             "title": "feat(scene): tile georeferenced glTF, GLB, and OBJ model assets through SceneGeneration jobs",
             "url": "https://github.com/honua-io/honua-server/issues/3446"
+          },
+          {
+            "number": 3449,
+            "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
+            "url": "https://github.com/honua-io/honua-server/issues/3449"
           }
         ],
         "categoryLevel": true,
@@ -17284,6 +17273,11 @@
             "number": 3446,
             "title": "feat(scene): tile georeferenced glTF, GLB, and OBJ model assets through SceneGeneration jobs",
             "url": "https://github.com/honua-io/honua-server/issues/3446"
+          },
+          {
+            "number": 3449,
+            "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
+            "url": "https://github.com/honua-io/honua-server/issues/3449"
           }
         ],
         "label": "cap/process"
@@ -17459,12 +17453,20 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.cog.CogSession",
+            "honua_sdk.cog.AsyncCogSession",
+            "honua_sdk.cog.CogClient",
+            "honua_sdk.cog.AsyncCogClient",
+            "honua_sdk.AsyncHonuaClient.cog"
+          ]
         }
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 6913,
@@ -17480,16 +17482,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3102,
-            "title": "raster(COG): harden the bounded direct-read path and preserve object locality",
-            "url": "https://github.com/honua-io/honua-server/issues/3102"
-          },
-          {
-            "number": 3102,
-            "title": "raster(COG): harden the bounded direct-read path and preserve object locality",
-            "url": "https://github.com/honua-io/honua-server/issues/3102"
           }
         ],
         "categoryLevel": false,
@@ -17508,16 +17500,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3102,
-            "title": "raster(COG): harden the bounded direct-read path and preserve object locality",
-            "url": "https://github.com/honua-io/honua-server/issues/3102"
-          },
-          {
-            "number": 3102,
-            "title": "raster(COG): harden the bounded direct-read path and preserve object locality",
-            "url": "https://github.com/honua-io/honua-server/issues/3102"
           }
         ],
         "categoryRefs": [
@@ -17530,6 +17512,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -17571,7 +17563,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 4,
         "refs": [
           {
             "number": 3099,
@@ -17582,6 +17574,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -17596,6 +17598,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -17707,6 +17719,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -17755,7 +17777,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 4,
         "refs": [
           {
             "number": 3099,
@@ -17766,6 +17788,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -17780,6 +17812,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -17817,7 +17859,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 4,
         "refs": [
           {
             "number": 3099,
@@ -17828,6 +17870,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -17842,6 +17894,16 @@
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
+          },
+          {
+            "number": 3273,
+            "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
+            "url": "https://github.com/honua-io/honua-server/issues/3273"
+          },
+          {
+            "number": 3277,
+            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
+            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18385,7 +18447,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -18421,6 +18483,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -18460,6 +18532,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -18517,7 +18599,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -18553,6 +18635,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -18592,6 +18684,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -20939,7 +21041,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -20975,6 +21077,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -21014,6 +21126,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -21086,7 +21208,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -21122,6 +21244,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -21161,6 +21293,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -21232,7 +21374,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -21268,6 +21410,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -21307,6 +21459,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -21387,7 +21549,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -21423,6 +21585,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -21462,6 +21634,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -23671,7 +23853,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -23707,6 +23889,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -23746,6 +23938,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -23804,7 +24006,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -23840,6 +24042,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -23879,6 +24091,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -23932,7 +24154,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -23968,6 +24190,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -24007,6 +24239,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -24062,7 +24304,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -24098,6 +24340,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -24137,6 +24389,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -24195,7 +24457,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -24231,6 +24493,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -24270,6 +24542,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -26472,7 +26754,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -26508,6 +26790,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -26547,6 +26839,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -26600,7 +26902,9 @@
           "sinceVersion": "unreleased (per-capability first release unverified)",
           "entrypoints": [
             "honua_sdk.protocols.OgcCoveragesClient",
-            "honua_sdk.protocols.AsyncOgcCoveragesClient"
+            "honua_sdk.protocols.AsyncOgcCoveragesClient",
+            "honua_sdk.protocols.OgcCoveragesClient.get_coverage",
+            "honua_sdk.protocols.AsyncOgcCoveragesClient.get_coverage"
           ]
         }
       },
@@ -26697,6 +27001,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -28527,7 +28841,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -28563,6 +28877,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -28602,6 +28926,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -30836,7 +31170,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -30872,6 +31206,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -30911,6 +31255,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -30982,7 +31336,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -31018,6 +31372,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -31057,6 +31421,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -31125,7 +31499,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -31161,6 +31535,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -31200,6 +31584,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -31290,7 +31684,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -31326,6 +31720,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -31365,6 +31769,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -31402,7 +31816,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -31438,6 +31852,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -31477,6 +31901,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -33659,7 +34093,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -33695,6 +34129,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -33734,6 +34178,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -33781,7 +34235,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -33817,6 +34271,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -33856,6 +34320,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -36036,7 +36510,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -36072,6 +36546,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -36111,6 +36595,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -38276,12 +38770,18 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.WcsClient",
+            "honua_sdk.protocols.AsyncWcsClient",
+            "honua_sdk.AsyncHonuaClient.wcs"
+          ]
         }
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -38317,6 +38817,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -38356,6 +38866,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -38466,7 +38986,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -38502,6 +39022,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -38541,6 +39071,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -40748,7 +41288,7 @@
         }
       ],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -40784,6 +41324,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -40823,6 +41373,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -43011,7 +43571,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -43047,6 +43607,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -43086,6 +43656,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
@@ -43131,7 +43711,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 9,
         "refs": [
           {
             "number": 2434,
@@ -43167,6 +43747,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "categoryLevel": true,
@@ -43206,6 +43796,16 @@
             "number": 3471,
             "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
             "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 4596,
+            "title": "feat(export): add bounded spatially optimized GeoParquet bulk publication",
+            "url": "https://github.com/honua-io/honua-server/issues/4596"
           }
         ],
         "label": "cap/serve"
