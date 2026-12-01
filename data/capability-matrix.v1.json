@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-01T05:22:52Z",
+  "generatedAt": "2026-12-01T05:35:55Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-01T05:22:38Z",
+      "fetchedAt": "2026-12-01T05:35:42Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:38Z",
+      "observedAt": "2026-12-01T05:35:42Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-01T05:22:38Z",
+      "fetchedAt": "2026-12-01T05:35:42Z",
       "sourceVersion": "4aaee5dde28c@2026-11-30T23:40:05Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:38Z",
+      "observedAt": "2026-12-01T05:35:42Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-01T05:22:39Z",
+      "fetchedAt": "2026-12-01T05:35:43Z",
       "sourceVersion": "c583eea36df3@2026-12-01T02:00:58Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:39Z",
+      "observedAt": "2026-12-01T05:35:43Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-01T05:22:39Z",
+      "fetchedAt": "2026-12-01T05:35:43Z",
       "sourceVersion": "498cb9766a8b@2026-11-30T22:24:32Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:39Z",
+      "observedAt": "2026-12-01T05:35:43Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-01T05:22:40Z",
-      "sourceVersion": "c04564e2fff2@2026-12-01T05:22:18Z",
+      "fetchedAt": "2026-12-01T05:35:43Z",
+      "sourceVersion": "68d1bf08f90b@2026-12-01T05:34:53Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:40Z",
+      "observedAt": "2026-12-01T05:35:43Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-01T05:22:41Z",
+      "fetchedAt": "2026-12-01T05:35:44Z",
       "sourceVersion": "5c1a5766fea2@2026-11-30T17:07:08Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T17:07:08Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-01T05:22:52Z",
+      "fetchedAt": "2026-12-01T05:35:55Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T05:22:52Z",
+      "observedAt": "2026-12-01T05:35:55Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-01T05:22:41Z",
+      "fetchedAt": "2026-12-01T05:35:44Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-01T05:22:41Z",
+      "fetchedAt": "2026-12-01T05:35:44Z",
       "sourceVersion": "fe87423dccc7@2026-11-30T19:28:42Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T19:28:42Z",
@@ -1802,7 +1802,13 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geoprocessing.HonuaGeoprocessing.cluster",
+            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.cluster"
+          ],
+          "note": "Managed OGC API Processes clustering (analytics.cluster-managed); FeatureServer clustering not wrapped."
         }
       },
       "samples": [],
@@ -2006,7 +2012,13 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geoprocessing.HonuaGeoprocessing.density",
+            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.density"
+          ],
+          "note": "Managed OGC API Processes density binning (analytics.density-managed); FeatureServer density not wrapped."
         }
       },
       "samples": [],
@@ -2108,7 +2120,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.ogc.HonuaOgcFeatures.h3",
+            "honua_sdk.ogc.AsyncHonuaOgcFeatures.h3",
+            "honua_sdk.protocols.GeoServicesFeatureServerClient.query_h3",
+            "honua_sdk.protocols.AsyncGeoServicesFeatureServerClient.query_h3"
+          ]
         }
       },
       "samples": [],
@@ -2522,7 +2541,12 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geoprocessing.HonuaGeoprocessing.spatial_join",
+            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.spatial_join"
+          ]
         }
       },
       "samples": [],
@@ -2726,7 +2750,13 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geoprocessing.HonuaGeoprocessing.viewshed",
+            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.viewshed"
+          ],
+          "note": "OGC API Processes surface.viewshed DEM visibility; scene elevation viewshed endpoint is separate."
         }
       },
       "samples": [],
@@ -6391,7 +6421,12 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geocoding.HonuaGeocodingClient.batch_geocode",
+            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient.batch_geocode"
+          ]
         }
       },
       "samples": [],
@@ -18084,6 +18119,8 @@
           "entrypoints": [
             "honua_sdk.protocols.RoutingClient",
             "honua_sdk.protocols.AsyncRoutingClient",
+            "honua_sdk.protocols.RoutingClient.closest_facility",
+            "honua_sdk.protocols.AsyncRoutingClient.closest_facility",
             "honua_sdk.AsyncHonuaClient.routing"
           ]
         }
