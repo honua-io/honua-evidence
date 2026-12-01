@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-01T02:01:41Z",
+  "generatedAt": "2026-12-01T05:22:52Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-01T02:01:26Z",
+      "fetchedAt": "2026-12-01T05:22:38Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:26Z",
+      "observedAt": "2026-12-01T05:22:38Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-01T02:01:27Z",
+      "fetchedAt": "2026-12-01T05:22:38Z",
       "sourceVersion": "4aaee5dde28c@2026-11-30T23:40:05Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:27Z",
+      "observedAt": "2026-12-01T05:22:38Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-01T02:01:27Z",
+      "fetchedAt": "2026-12-01T05:22:39Z",
       "sourceVersion": "c583eea36df3@2026-12-01T02:00:58Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:27Z",
+      "observedAt": "2026-12-01T05:22:39Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-01T02:01:28Z",
+      "fetchedAt": "2026-12-01T05:22:39Z",
       "sourceVersion": "498cb9766a8b@2026-11-30T22:24:32Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:28Z",
+      "observedAt": "2026-12-01T05:22:39Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-01T02:01:28Z",
-      "sourceVersion": "6b70405e02a4@2026-11-30T08:39:09Z",
+      "fetchedAt": "2026-12-01T05:22:40Z",
+      "sourceVersion": "c04564e2fff2@2026-12-01T05:22:18Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:28Z",
+      "observedAt": "2026-12-01T05:22:40Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-01T02:01:29Z",
+      "fetchedAt": "2026-12-01T05:22:41Z",
       "sourceVersion": "5c1a5766fea2@2026-11-30T17:07:08Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T17:07:08Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-01T02:01:41Z",
+      "fetchedAt": "2026-12-01T05:22:52Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-01T02:01:41Z",
+      "observedAt": "2026-12-01T05:22:52Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-01T02:01:30Z",
+      "fetchedAt": "2026-12-01T05:22:41Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-01T02:01:30Z",
+      "fetchedAt": "2026-12-01T05:22:41Z",
       "sourceVersion": "fe87423dccc7@2026-11-30T19:28:42Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-30T19:28:42Z",
@@ -9643,7 +9643,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.HonuaAdminClient.import_dataset",
+            "honua_admin.AsyncHonuaAdminClient.import_dataset",
+            "honua_admin.HonuaAdminClient.upload_file",
+            "honua_admin.AsyncHonuaAdminClient.upload_file"
+          ]
         }
       },
       "samples": [
@@ -17002,7 +17009,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.PrintingClient.list_templates",
+            "honua_sdk.protocols.AsyncPrintingClient.list_templates",
+            "honua_sdk.HonuaClient.printing",
+            "honua_sdk.AsyncHonuaClient.printing"
+          ]
         }
       },
       "samples": [],
@@ -17042,7 +17056,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.PrintingClient.export_map",
+            "honua_sdk.protocols.AsyncPrintingClient.export_map",
+            "honua_sdk.HonuaClient.printing",
+            "honua_sdk.AsyncHonuaClient.printing"
+          ]
         }
       },
       "samples": [],
@@ -44050,7 +44071,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.StaticMapClient",
+            "honua_sdk.protocols.AsyncStaticMapClient",
+            "honua_sdk.HonuaClient.static_map",
+            "honua_sdk.AsyncHonuaClient.static_map"
+          ]
         }
       },
       "samples": [],
@@ -44106,7 +44134,12 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.StaticMapClient",
+            "honua_sdk.protocols.AsyncStaticMapClient"
+          ]
         }
       },
       "samples": [],
@@ -44162,7 +44195,12 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.StaticMapClient",
+            "honua_sdk.protocols.AsyncStaticMapClient"
+          ]
         }
       },
       "samples": [],
@@ -44675,7 +44713,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.HonuaTemporalClient",
+            "honua_sdk.protocols.AsyncHonuaTemporalClient",
+            "honua_sdk.HonuaClient.temporal",
+            "honua_sdk.AsyncHonuaClient.temporal"
+          ]
         }
       },
       "samples": [],
