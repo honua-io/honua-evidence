@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-02T08:18:16Z",
+  "generatedAt": "2026-12-02T19:18:51Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,70 +28,67 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-02T08:17:59Z",
+      "fetchedAt": "2026-12-02T19:18:23Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:17:59Z",
+      "observedAt": "2026-12-02T19:18:23Z",
       "ageDays": 0,
-      "sourceAgeDays": 6,
+      "sourceAgeDays": 7,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-02T08:17:59Z",
+      "fetchedAt": "2026-12-02T19:18:24Z",
       "sourceVersion": "6a831d42f6a3@2026-12-02T08:17:34Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:17:59Z",
+      "observedAt": "2026-12-02T19:18:24Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-02T08:18:00Z",
+      "fetchedAt": "2026-12-02T19:18:25Z",
       "sourceVersion": "0e28efae1c01@2026-12-01T21:30:42Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:18:00Z",
+      "observedAt": "2026-12-02T19:18:25Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-02T08:18:01Z",
+      "fetchedAt": "2026-12-02T19:18:26Z",
       "sourceVersion": "498cb9766a8b@2026-11-30T22:24:32Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:18:01Z",
+      "observedAt": "2026-12-02T19:18:26Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-02T08:18:01Z",
+      "fetchedAt": "2026-12-02T19:18:26Z",
       "sourceVersion": "68d1bf08f90b@2026-12-01T05:34:53Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:18:01Z",
+      "observedAt": "2026-12-02T19:18:26Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-02T08:18:02Z",
-      "sourceVersion": "5c1a5766fea2@2026-12-02T00:05:45Z",
-      "freshnessBasis": "observation",
-      "observedAt": "2026-12-02T00:05:45Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
-      "status": "fresh"
+      "fetchedAt": "2026-12-02T19:18:28Z",
+      "sourceVersion": null,
+      "status": "missing",
+      "detail": "fetch failed: HTTP Error 503: Egress is over the account limit."
     },
     "open-issues": {
-      "fetchedAt": "2026-12-02T08:18:16Z",
+      "fetchedAt": "2026-12-02T19:18:51Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T08:18:16Z",
+      "observedAt": "2026-12-02T19:18:51Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-02T08:18:03Z",
+      "fetchedAt": "2026-12-02T19:18:28Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-02T08:18:03Z",
+      "fetchedAt": "2026-12-02T19:18:28Z",
       "sourceVersion": "fe87423dccc7@2026-12-02T02:59:58Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-02T02:59:58Z",
@@ -205,7 +202,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -347,7 +344,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -403,7 +400,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -561,7 +558,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -703,7 +700,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -859,7 +856,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -1006,7 +1003,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -1152,7 +1149,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -1303,7 +1300,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -1394,7 +1391,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -1484,7 +1481,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -1575,7 +1572,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -1661,7 +1658,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -1769,7 +1766,7 @@
           "note": "Managed OGC API Processes clustering (analytics.cluster-managed); FeatureServer clustering not wrapped."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -1871,7 +1868,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -1979,7 +1976,7 @@
           "note": "Managed OGC API Processes density binning (analytics.density-managed); FeatureServer density not wrapped."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2088,7 +2085,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2190,7 +2187,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2298,7 +2295,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2400,7 +2397,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2507,7 +2504,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2609,7 +2606,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2717,7 +2714,7 @@
           "note": "OGC API Processes surface.viewshed DEM visibility; scene elevation viewshed endpoint is separate."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -2823,7 +2820,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -2969,7 +2966,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3013,7 +3010,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3057,7 +3054,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3101,7 +3098,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3145,7 +3142,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3189,7 +3186,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3233,7 +3230,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -3281,7 +3278,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -3363,7 +3360,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -5474,7 +5471,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 6,
         "refs": [
@@ -5580,7 +5577,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -5624,7 +5621,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -5668,7 +5665,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -5712,7 +5709,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -5758,7 +5755,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -5865,7 +5862,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -5952,7 +5949,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -6022,7 +6019,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 8,
         "refs": [
@@ -6160,7 +6157,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 8,
         "refs": [
@@ -6299,7 +6296,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -6355,7 +6352,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -6405,7 +6402,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -6471,7 +6468,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -8665,17 +8662,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "geocode-single-line",
-          "title": "Single-line forward geocode (plain REST)",
-          "url": "https://samples.honua.io/geocode-single-line",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "pro"
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -8756,7 +8743,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -8822,7 +8809,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -8914,7 +8901,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9021,7 +9008,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9122,7 +9109,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9239,7 +9226,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9349,7 +9336,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9441,7 +9428,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9533,7 +9520,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -9632,98 +9619,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "maui-311",
-          "title": "Maui 311 exercise dashboard",
-          "url": "https://samples.honua.io/maui-311",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-data-pipeline",
-          "title": "Maui County department data pipeline",
-          "url": "https://samples.honua.io/maui-data-pipeline",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-emergency",
-          "title": "Maui emergency preparedness exercise",
-          "url": "https://samples.honua.io/maui-emergency",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-public-works",
-          "title": "Maui roadway assets and maintenance",
-          "url": "https://samples.honua.io/maui-public-works",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-workbench",
-          "title": "Maui linked analysis Workbench",
-          "url": "https://samples.honua.io/maui-workbench",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "wms-getmap-check",
-          "title": "WMS GetCapabilities + GetMap check (Node.js)",
-          "url": "https://samples.honua.io/wms-getmap-check",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -9860,7 +9756,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -9997,7 +9893,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -10133,7 +10029,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -10184,7 +10080,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 10,
         "refs": [
@@ -12443,7 +12339,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -16797,7 +16693,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -16949,7 +16845,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -17022,7 +16918,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -17069,7 +16965,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -17135,7 +17031,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 13,
         "refs": [
@@ -17337,7 +17233,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -17423,7 +17319,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -17467,7 +17363,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -17511,7 +17407,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -17576,7 +17472,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 3,
         "refs": [
@@ -17673,7 +17569,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -17776,7 +17672,7 @@
           "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles, Zarr v2/v3 array metadata and bounded chunk reads, and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -17900,7 +17796,7 @@
           "note": "mosaic_rule + a single ISO-8601 time instant select a raster temporal mosaic on the ImageServer histogram/statistics/sample analysis operations only. export_image, tile, identify, and query do not accept a typed time/mosaic_rule parameter (only generic extra_params passthrough), so temporal mosaic selection does not extend to raster rendering/export."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -17982,7 +17878,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 4,
         "refs": [
@@ -18093,7 +17989,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 2,
         "refs": [
@@ -18155,7 +18051,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -18307,7 +18203,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -18439,7 +18335,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -18594,7 +18490,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -18746,7 +18642,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -21071,140 +20967,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "county-parcel-viewer",
-          "title": "County parcel viewer",
-          "url": "https://samples.honua.io/county-parcel-viewer",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "create-honua-app-react-ts",
-          "title": "Your first Honua app: create-honua-app react-ts",
-          "url": "https://samples.honua.io/create-honua-app-react-ts",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "create-honua-app-vanilla-ts",
-          "title": "Your first Honua app: create-honua-app vanilla-ts",
-          "url": "https://samples.honua.io/create-honua-app-vanilla-ts",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "hello-featureserver-rest",
-          "title": "Query a public FeatureServer (plain REST)",
-          "url": "https://samples.honua.io/hello-featureserver-rest",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maplibre-featureserver-layer",
-          "title": "FeatureServer layer in MapLibre GL JS",
-          "url": "https://samples.honua.io/maplibre-featureserver-layer",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-311",
-          "title": "Maui 311 exercise dashboard",
-          "url": "https://samples.honua.io/maui-311",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-emergency",
-          "title": "Maui emergency preparedness exercise",
-          "url": "https://samples.honua.io/maui-emergency",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-public-works",
-          "title": "Maui roadway assets and maintenance",
-          "url": "https://samples.honua.io/maui-public-works",
-          "sdks": [
-            "js",
-            "python",
-            "dotnet"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "maui-workbench",
-          "title": "Maui linked analysis Workbench",
-          "url": "https://samples.honua.io/maui-workbench",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -21356,22 +21119,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [
-        {
-          "id": "county-parcel-viewer",
-          "title": "County parcel viewer",
-          "url": "https://samples.honua.io/county-parcel-viewer",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -21537,7 +21285,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -21712,7 +21460,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -24032,7 +23780,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -24185,7 +23933,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -24333,7 +24081,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -24496,7 +24244,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -24649,7 +24397,7 @@
           "note": "I3S-tagged scene endpoints resolve and fetch as opaque bytes through the same generic scene-endpoint resolution used for 3D Tiles, but there is no I3S-specific scene-layer-package (.slpk) node/resource-tree parsing -- only the 3D Tiles tileset.json walker (enumerate_tileset_contents) is implemented."
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -26947,22 +26695,7 @@
           "note": "Read/query only (service_document, metadata, layers, features, and pagination helpers). No create/update/delete entity-set operations are implemented, so the write half of 'query and edit features through OData v4' is not covered."
         }
       },
-      "samples": [
-        {
-          "id": "odata-query-rest",
-          "title": "Read spatial features with OData v4",
-          "url": "https://samples.honua.io/odata-query-rest",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -27118,7 +26851,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 5,
         "refs": [
@@ -29049,7 +28782,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -31365,36 +31098,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "maplibre-category-style-legend",
-          "title": "Category style and legend from OGC API Features",
-          "url": "https://samples.honua.io/maplibre-category-style-legend",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        },
-        {
-          "id": "ogc-features-python",
-          "title": "Read OGC API Features with Python",
-          "url": "https://samples.honua.io/ogc-features-python",
-          "sdks": [
-            "python"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -31560,7 +31264,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -31723,7 +31427,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -31893,22 +31597,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "maplibre-ogc-tiles-mvt",
-          "title": "OGC API Tiles vector tiles in MapLibre GL JS",
-          "url": "https://samples.honua.io/maplibre-ogc-tiles-mvt",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -32040,7 +31729,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -34318,22 +34007,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "stac-search-rest",
-          "title": "Discover a public STAC catalog",
-          "url": "https://samples.honua.io/stac-search-rest",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -34475,7 +34149,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -36751,22 +36425,7 @@
           "note": "Covers TileJSON discovery (/tiles/{layerId}/tile.json) and bounded PMTiles v3 archive inspection and HTTP byte-range tile reads (/api/v1/tiles/pmtiles/*). GeoServices VectorTileServer style and raw MVT tile wrapper methods are not yet exposed."
         }
       },
-      "samples": [
-        {
-          "id": "county-parcel-viewer",
-          "title": "County parcel viewer",
-          "url": "https://samples.honua.io/county-parcel-viewer",
-          "sdks": [
-            "js"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -39053,7 +38712,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -39258,7 +38917,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -41561,22 +41220,7 @@
           ]
         }
       },
-      "samples": [
-        {
-          "id": "wms-getmap-check",
-          "title": "WMS GetCapabilities + GetMap check (Node.js)",
-          "url": "https://samples.honua.io/wms-getmap-check",
-          "sdks": [
-            "rest"
-          ],
-          "edition": "community",
-          "lastRun": {
-            "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-02T00:05:01.418Z"
-          }
-        }
-      ],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -43875,7 +43519,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -44015,7 +43659,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 9,
         "refs": [
@@ -44158,7 +43802,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 1,
         "refs": [
@@ -44219,7 +43863,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 1,
         "refs": [
@@ -44280,7 +43924,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 1,
         "refs": [
@@ -44342,7 +43986,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 8,
         "refs": [
@@ -44464,7 +44108,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 3,
         "refs": [
@@ -44545,7 +44189,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 3,
         "refs": [
@@ -44637,7 +44281,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 3,
         "refs": [
@@ -44713,7 +44357,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -44753,7 +44397,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -44800,7 +44444,7 @@
           ]
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -44840,7 +44484,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
@@ -44884,7 +44528,7 @@
           "status": "not-covered"
         }
       },
-      "samples": [],
+      "samples": null,
       "openIssues": {
         "count": 0,
         "refs": [],
