@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-02T03:10:11Z",
+  "generatedAt": "2026-12-02T08:18:16Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-02T03:09:56Z",
+      "fetchedAt": "2026-12-02T08:17:59Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:09:56Z",
+      "observedAt": "2026-12-02T08:17:59Z",
       "ageDays": 0,
       "sourceAgeDays": 6,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-02T03:09:56Z",
-      "sourceVersion": "4aaee5dde28c@2026-11-30T23:40:05Z",
+      "fetchedAt": "2026-12-02T08:17:59Z",
+      "sourceVersion": "6a831d42f6a3@2026-12-02T08:17:34Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:09:56Z",
+      "observedAt": "2026-12-02T08:17:59Z",
       "ageDays": 0,
-      "sourceAgeDays": 1,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-02T03:09:56Z",
+      "fetchedAt": "2026-12-02T08:18:00Z",
       "sourceVersion": "0e28efae1c01@2026-12-01T21:30:42Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:09:56Z",
+      "observedAt": "2026-12-02T08:18:00Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-02T03:09:57Z",
+      "fetchedAt": "2026-12-02T08:18:01Z",
       "sourceVersion": "498cb9766a8b@2026-11-30T22:24:32Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:09:57Z",
+      "observedAt": "2026-12-02T08:18:01Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-02T03:09:57Z",
+      "fetchedAt": "2026-12-02T08:18:01Z",
       "sourceVersion": "68d1bf08f90b@2026-12-01T05:34:53Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:09:57Z",
+      "observedAt": "2026-12-02T08:18:01Z",
       "ageDays": 0,
-      "sourceAgeDays": 0,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-02T03:09:58Z",
+      "fetchedAt": "2026-12-02T08:18:02Z",
       "sourceVersion": "5c1a5766fea2@2026-12-02T00:05:45Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-02T00:05:45Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-02T03:10:11Z",
+      "fetchedAt": "2026-12-02T08:18:16Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-02T03:10:11Z",
+      "observedAt": "2026-12-02T08:18:16Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-02T03:09:59Z",
+      "fetchedAt": "2026-12-02T08:18:03Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-02T03:09:59Z",
+      "fetchedAt": "2026-12-02T08:18:03Z",
       "sourceVersion": "fe87423dccc7@2026-12-02T02:59:58Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-02T02:59:58Z",
@@ -132,9 +132,7 @@
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7017: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7432: 'Capability Key(s)' field references unknown capability key 'assets' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7432: 'Capability Key(s)' field references unknown capability key 'tasks' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
+    "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
   ],
   "capabilities": [
     {
@@ -143,7 +141,7 @@
       "category": "ControlPlane",
       "edition": "Community",
       "entryCount": 441,
-      "provingTestCount": 2119,
+      "provingTestCount": 2127,
       "maturity": {
         "implemented": 439,
         "experimental": 2
@@ -823,7 +821,7 @@
       "category": "AI",
       "edition": "Community",
       "entryCount": 4,
-      "provingTestCount": 186,
+      "provingTestCount": 189,
       "maturity": {
         "implemented": 4
       },
@@ -5991,10 +5989,10 @@
       "displayName": "Field Collection Forms",
       "category": "FieldOps",
       "edition": "Community",
-      "entryCount": 33,
-      "provingTestCount": 116,
+      "entryCount": 35,
+      "provingTestCount": 155,
       "maturity": {
-        "implemented": 33
+        "implemented": 35
       },
       "noSurface": null,
       "cite": [],
@@ -6026,7 +6024,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 7300,
@@ -6047,11 +6045,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7432,
-            "title": "feat: completion writes mapped asset columns, outbox intent and attachments (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7432"
           },
           {
             "number": 7545,
@@ -6096,11 +6089,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7432,
-            "title": "feat: completion writes mapped asset columns, outbox intent and attachments (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7432"
           },
           {
             "number": 7545,
@@ -6174,7 +6162,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 7300,
@@ -6195,11 +6183,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7432,
-            "title": "feat: completion writes mapped asset columns, outbox intent and attachments (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7432"
           },
           {
             "number": 7545,
@@ -6244,11 +6227,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7432,
-            "title": "feat: completion writes mapped asset columns, outbox intent and attachments (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7432"
           },
           {
             "number": 7545,
@@ -8846,7 +8824,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -8872,11 +8850,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -8906,11 +8879,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -8948,7 +8916,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -8974,11 +8942,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9008,11 +8971,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9065,7 +9023,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9091,11 +9049,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9125,11 +9078,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9176,7 +9124,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9202,11 +9150,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9236,11 +9179,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9303,7 +9241,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9329,11 +9267,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9363,11 +9296,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9423,7 +9351,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9449,11 +9377,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9483,11 +9406,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9525,7 +9443,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9551,11 +9469,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9585,11 +9498,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -9627,7 +9535,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 1273,
@@ -9653,11 +9561,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "categoryLevel": true,
@@ -9687,11 +9590,6 @@
             "number": 7277,
             "title": "feat: browser administrator session sign-in and CSRF protection",
             "url": "https://github.com/honua-io/honua-server/issues/7277"
-          },
-          {
-            "number": 9725,
-            "title": "feat(auth): rate-limited JWKS auto-refresh on unknown kid and reverse-proxy URL self-diagnostics",
-            "url": "https://github.com/honua-io/honua-server/issues/9725"
           }
         ],
         "label": "cap/identity"
@@ -10404,7 +10302,7 @@
       "category": "Ops",
       "edition": "Community",
       "entryCount": 22,
-      "provingTestCount": 99,
+      "provingTestCount": 101,
       "maturity": {
         "implemented": 22
       },
@@ -29259,7 +29157,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 20,
-      "provingTestCount": 398,
+      "provingTestCount": 399,
       "maturity": {
         "implemented": 20
       },
@@ -44871,7 +44769,7 @@
       "category": "Temporal",
       "edition": "Community",
       "entryCount": 6,
-      "provingTestCount": 25,
+      "provingTestCount": 26,
       "maturity": {
         "implemented": 6
       },
