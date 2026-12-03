@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-03T05:40:25Z",
+  "generatedAt": "2026-12-03T05:47:50Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-03T05:39:59Z",
+      "fetchedAt": "2026-12-03T05:47:25Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:39:59Z",
+      "observedAt": "2026-12-03T05:47:25Z",
       "ageDays": 0,
       "sourceAgeDays": 7,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-03T05:40:00Z",
+      "fetchedAt": "2026-12-03T05:47:26Z",
       "sourceVersion": "6a831d42f6a3@2026-12-02T08:17:34Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:40:00Z",
+      "observedAt": "2026-12-03T05:47:26Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-03T05:40:00Z",
+      "fetchedAt": "2026-12-03T05:47:26Z",
       "sourceVersion": "9f06d4858ee6@2026-12-02T23:52:12Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:40:00Z",
+      "observedAt": "2026-12-03T05:47:26Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-03T05:40:01Z",
+      "fetchedAt": "2026-12-03T05:47:27Z",
       "sourceVersion": "40a55b21d7e9@2026-12-03T05:39:15Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:40:01Z",
+      "observedAt": "2026-12-03T05:47:27Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-03T05:40:02Z",
-      "sourceVersion": "68d1bf08f90b@2026-12-01T05:34:53Z",
+      "fetchedAt": "2026-12-03T05:47:28Z",
+      "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:40:02Z",
+      "observedAt": "2026-12-03T05:47:28Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-03T05:40:03Z",
+      "fetchedAt": "2026-12-03T05:47:29Z",
       "sourceVersion": "647d9a5870e2@2026-12-03T05:12:23Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-03T05:12:23Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-03T05:40:25Z",
+      "fetchedAt": "2026-12-03T05:47:50Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T05:40:25Z",
+      "observedAt": "2026-12-03T05:47:50Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-03T05:40:04Z",
+      "fetchedAt": "2026-12-03T05:47:30Z",
       "sourceVersion": "34679045e145@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-03T05:40:04Z",
+      "fetchedAt": "2026-12-03T05:47:30Z",
       "sourceVersion": "fe87423dccc7@2026-12-02T02:59:58Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-02T02:59:58Z",
@@ -203,6 +203,8 @@
           "entrypoints": [
             "honua_admin.AsyncHonuaAdminClient",
             "honua_admin.HonuaAdminClient",
+            "honua_admin.SchedulesClient",
+            "honua_admin.AsyncSchedulesClient",
             "honua_admin.raw.AsyncRawAdminClient",
             "honua_admin.raw.RawAdminClient"
           ]
@@ -403,7 +405,16 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.agent_tools.ToolRegistry",
+            "honua_sdk.agent_tools.HonuaAgentToolkit",
+            "honua_sdk.agent_tools.AgentSafetyPolicy",
+            "honua_sdk.agent_tools.adapters.to_langchain_tools",
+            "honua_sdk.agent_tools.adapters.to_pydantic_ai_tools"
+          ],
+          "note": "Covers client-side governed agent tool schemas, safety policy guardrails, read-only/approval checks, and LangChain/PydanticAI/MCP adapters. Server-side spec apply and natural-language grounding endpoints are not wrapped."
         }
       },
       "samples": [],
@@ -860,7 +871,14 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.agent_tools.ToolRegistry.to_mcp_tools",
+            "honua_sdk.agent_tools.adapters.create_mcp_tool_handlers",
+            "honua_sdk.agent_tools.adapters.register_mcp_tools"
+          ],
+          "note": "Covers MCP tool descriptor generation and mounting governed discovery/query tools onto FastMCP or mcp.server.Server instances. A standalone MCP HTTP/SSE client is not yet exposed."
         }
       },
       "samples": [],
@@ -1304,7 +1322,13 @@
           "note": "Same generic AlertRuleRequest.TriggerType/Channels passthrough as alerts.threshold; no dwell-duration-specific typed fields or client-side dwell evaluation ships in this SDK."
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.AlertsClient.create_rule",
+            "honua_admin.AsyncAlertsClient.create_rule",
+            "honua_admin.AlertRuleRequest"
+          ]
         }
       },
       "samples": [],
@@ -1395,7 +1419,14 @@
           "note": "Alert-zone CRUD (ListAlertZonesAsync/CreateAlertZoneAsync/etc.) plus generic rule CRUD supports configuring enter/exit zones, but TriggerType remains an opaque string -- the SDK has no typed enter-exit request shape or client-side geofence evaluation for alerting."
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.AlertsClient.create_zone",
+            "honua_admin.AlertsClient.create_rule",
+            "honua_admin.AsyncAlertsClient.create_zone",
+            "honua_admin.AsyncAlertsClient.create_rule"
+          ]
         }
       },
       "samples": [],
@@ -1485,7 +1516,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.AlertsClient",
+            "honua_admin.AsyncAlertsClient",
+            "honua_admin.HonuaAdminClient.alerts",
+            "honua_admin.AsyncHonuaAdminClient.alerts"
+          ]
         }
       },
       "samples": [],
@@ -1576,7 +1614,13 @@
           "note": "Generic alert-rule CRUD (CreateAlertRuleAsync/UpdateAlertRuleAsync) passes AlertRuleRequest.TriggerType and Channels through as opaque strings. The SDK ships no typed threshold-specific request/response shape and does not validate threshold semantics client-side."
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.AlertsClient.create_rule",
+            "honua_admin.AsyncAlertsClient.create_rule",
+            "honua_admin.AlertRuleRequest"
+          ]
         }
       },
       "samples": [],
@@ -3084,7 +3128,15 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.WebhookChannelsClient",
+            "honua_admin.AsyncWebhookChannelsClient",
+            "honua_admin.WebhookDestinationConfig",
+            "honua_admin.HonuaAdminClient.webhooks",
+            "honua_admin.AsyncHonuaAdminClient.webhooks"
+          ]
         }
       },
       "samples": [],
@@ -5604,7 +5656,14 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.VersionManagementClient",
+            "honua_sdk.protocols.AsyncVersionManagementClient",
+            "honua_sdk.HonuaClient.version_management",
+            "honua_sdk.AsyncHonuaClient.version_management"
+          ]
         }
       },
       "samples": [],
@@ -5996,7 +6055,16 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.ReplicaSyncClient",
+            "honua_sdk.protocols.AsyncReplicaSyncClient",
+            "honua_sdk.protocols.LocalReplicaStore",
+            "honua_sdk.HonuaClient.replica_sync",
+            "honua_sdk.AsyncHonuaClient.replica_sync"
+          ],
+          "note": "Covers GeoServices FeatureServer replica lifecycle and delta sync (create, extract changes, synchronize, push/pull), SQLite LocalReplicaStore, and gRPC paged replica sync. Disconnected field-form packages and FieldCollection cursors are not wrapped."
         }
       },
       "samples": [],
@@ -8827,7 +8895,18 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.OidcDiscovery",
+            "honua_sdk.OAuth2PkceAuthProvider",
+            "honua_sdk.AsyncOAuth2PkceAuthProvider",
+            "honua_sdk.ClientCredentialsAuthProvider",
+            "honua_sdk.AsyncClientCredentialsAuthProvider",
+            "honua_sdk.DeviceCodeAuthProvider",
+            "honua_sdk.AsyncDeviceCodeAuthProvider"
+          ],
+          "note": "Covers client-side OIDC discovery and OAuth2 Authorization Code + PKCE, Client Credentials, and Device Code auth providers with automatic token refresh. Control-plane OIDC provider registration is only reachable through honua_admin.raw."
         }
       },
       "samples": [],
@@ -9930,7 +10009,12 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_admin.HonuaAdminClient.proposals",
+            "honua_admin.AsyncHonuaAdminClient.proposals"
+          ]
         }
       },
       "samples": [],
@@ -17535,9 +17619,11 @@
             "honua_sdk.protocols.GeoServicesImageServerClient.multidimensional_info",
             "honua_sdk.protocols.ZarrClient",
             "honua_sdk.protocols.AsyncZarrClient",
+            "honua_sdk.protocols.HonuaZarrStore",
+            "honua_sdk.HonuaClient.zarr",
             "honua_sdk.AsyncHonuaClient.zarr"
           ],
-          "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles, Zarr v2/v3 array metadata and bounded chunk reads, and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
+          "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles, Zarr v2/v3 array metadata and bounded chunk reads, xarray/Zarr store mapping, and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
         }
       },
       "samples": [],
@@ -17743,7 +17829,17 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.TerrainClient.terrain_rgb_metadata",
+            "honua_sdk.protocols.TerrainClient.terrain_rgb_tile",
+            "honua_sdk.protocols.AsyncTerrainClient.terrain_rgb_metadata",
+            "honua_sdk.protocols.AsyncTerrainClient.terrain_rgb_tile",
+            "honua_sdk.protocols.decode_terrain_rgb",
+            "honua_sdk.HonuaClient.terrain",
+            "honua_sdk.AsyncHonuaClient.terrain"
+          ]
         }
       },
       "samples": [],
@@ -21117,7 +21213,14 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.geocoding.HonuaGeocodingClient",
+            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient",
+            "honua_sdk.HonuaClient.geocoder",
+            "honua_sdk.AsyncHonuaClient.geocoder"
+          ]
         }
       },
       "samples": [
@@ -24104,7 +24207,14 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.VectorTileServerClient",
+            "honua_sdk.protocols.AsyncVectorTileServerClient",
+            "honua_sdk.HonuaClient.vector_tiles",
+            "honua_sdk.AsyncHonuaClient.vector_tiles"
+          ]
         }
       },
       "samples": [],
@@ -24265,6 +24375,7 @@
           "entrypoints": [
             "honua_sdk.grpc.HonuaGrpcClient",
             "honua_sdk.grpc.HonuaGrpcAsyncClient",
+            "honua_sdk.grpc.AsyncHonuaGrpcClient",
             "honua_sdk.HonuaClient.grpc",
             "honua_sdk.AsyncHonuaClient.grpc"
           ]
@@ -34251,7 +34362,16 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.TerrainClient.quantized_mesh_metadata",
+            "honua_sdk.protocols.TerrainClient.quantized_mesh_tile",
+            "honua_sdk.protocols.AsyncTerrainClient.quantized_mesh_metadata",
+            "honua_sdk.protocols.AsyncTerrainClient.quantized_mesh_tile",
+            "honua_sdk.HonuaClient.terrain",
+            "honua_sdk.AsyncHonuaClient.terrain"
+          ]
         }
       },
       "samples": [],
@@ -36525,14 +36645,18 @@
           ]
         },
         "python": {
-          "status": "partial",
+          "status": "covered",
           "sinceVersion": "unreleased (per-capability first release unverified)",
           "entrypoints": [
             "honua_sdk.protocols.PmtilesClient",
             "honua_sdk.protocols.AsyncPmtilesClient",
-            "honua_sdk.AsyncHonuaClient.pmtiles"
-          ],
-          "note": "Covers TileJSON discovery (/tiles/{layerId}/tile.json) and bounded PMTiles v3 archive inspection and HTTP byte-range tile reads (/api/v1/tiles/pmtiles/*). GeoServices VectorTileServer style and raw MVT tile wrapper methods are not yet exposed."
+            "honua_sdk.HonuaClient.pmtiles",
+            "honua_sdk.AsyncHonuaClient.pmtiles",
+            "honua_sdk.protocols.VectorTileServerClient",
+            "honua_sdk.protocols.AsyncVectorTileServerClient",
+            "honua_sdk.HonuaClient.vector_tiles",
+            "honua_sdk.AsyncHonuaClient.vector_tiles"
+          ]
         }
       },
       "samples": [
@@ -44153,7 +44277,14 @@
           ]
         },
         "python": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.AsyncFeatureStreamClient",
+            "honua_sdk.AsyncHonuaClient.feature_stream",
+            "honua_sdk.AsyncHonuaClient.realtime"
+          ],
+          "note": "Covers asynchronous WebSocket real-time feature subscriptions, snapshots, reconnect policies, and resume cursors via AsyncFeatureStreamClient. Synchronous streaming and SSE transport fallback are not yet exposed."
         }
       },
       "samples": [],
@@ -44564,7 +44695,14 @@
           "status": "not-covered"
         },
         "python": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "unreleased (per-capability first release unverified)",
+          "entrypoints": [
+            "honua_sdk.protocols.HonuaTemporalClient.capabilities",
+            "honua_sdk.protocols.AsyncHonuaTemporalClient.capabilities",
+            "honua_sdk.protocols.HonuaTemporalClient.feature_timeline",
+            "honua_sdk.protocols.AsyncHonuaTemporalClient.feature_timeline"
+          ]
         }
       },
       "samples": [],
