@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-03T09:25:10Z",
+  "generatedAt": "2026-12-03T10:13:48Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-03T09:24:51Z",
+      "fetchedAt": "2026-12-03T10:13:20Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:24:51Z",
+      "observedAt": "2026-12-03T10:13:20Z",
       "ageDays": 0,
       "sourceAgeDays": 7,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-03T09:24:52Z",
+      "fetchedAt": "2026-12-03T10:13:21Z",
       "sourceVersion": "94a000659d0d@2026-12-03T09:24:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:24:52Z",
+      "observedAt": "2026-12-03T10:13:21Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-03T09:24:52Z",
-      "sourceVersion": "9f06d4858ee6@2026-12-02T23:52:12Z",
+      "fetchedAt": "2026-12-03T10:13:22Z",
+      "sourceVersion": "da81ae9fb877@2026-12-03T10:11:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:24:52Z",
+      "observedAt": "2026-12-03T10:13:22Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-03T09:24:53Z",
+      "fetchedAt": "2026-12-03T10:13:23Z",
       "sourceVersion": "40a55b21d7e9@2026-12-03T05:39:15Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:24:53Z",
+      "observedAt": "2026-12-03T10:13:23Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-03T09:24:53Z",
+      "fetchedAt": "2026-12-03T10:13:23Z",
       "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:24:53Z",
+      "observedAt": "2026-12-03T10:13:23Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-03T09:24:54Z",
+      "fetchedAt": "2026-12-03T10:13:25Z",
       "sourceVersion": "647d9a5870e2@2026-12-03T05:12:23Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-03T05:12:23Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-03T09:25:10Z",
+      "fetchedAt": "2026-12-03T10:13:48Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-03T09:25:10Z",
+      "observedAt": "2026-12-03T10:13:48Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-03T09:24:55Z",
+      "fetchedAt": "2026-12-03T10:13:26Z",
       "sourceVersion": "e7cdb93915c6@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-03T09:24:55Z",
+      "fetchedAt": "2026-12-03T10:13:26Z",
       "sourceVersion": "69dc77943030@2026-12-03T07:46:58Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-03T07:46:58Z",
@@ -1014,7 +1014,17 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.spec()",
+            "HonuaSpecClient (@honua/sdk-js/honua)",
+            "createSpecClient (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/spec-client.test.ts"
+          ],
+          "note": "SDK provides typed HonuaSpecClient (validate, plan, apply SSE stream, status, cancel) on @honua/sdk-js/honua and HonuaClient.spec() against Honua Server /v1/spec/* endpoints; plan execution and guardrails remain server-side."
         },
         "dotnet": {
           "status": "covered",
@@ -1161,7 +1171,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.spec()",
+            "HonuaSpecClient.getArtifact (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/spec-client.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -5653,7 +5671,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.versionManagement()",
+            "VersionManagementClient (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/version-management.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -6182,7 +6208,22 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "partial",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "@honua/sdk-js/cloud-native",
+            "@honua/sdk-js/geoparquet/node",
+            "src/columnar/geoarrow-serialization.ts",
+            "src/columnar/geoarrow.ts"
+          ],
+          "evidence": [
+            "test/apache-arrow-geoarrow.test.ts",
+            "test/geoarrow-batch.test.ts",
+            "test/geoarrow-serialization.test.ts",
+            "test/geoparquet-node.test.ts",
+            "test/geoparquet-source.test.ts"
+          ],
+          "note": "SDK provides client-side GeoArrow batch decoding, serialization, reprojection, aggregation, and zero-copy deck.gl handoff (alongside browser/Node GeoParquet support in @honua/sdk-js/cloud-native and @honua/sdk-js/geoparquet/node); server-side Arrow encoding remains honua-server's responsibility."
         },
         "dotnet": {
           "status": "covered",
@@ -6291,7 +6332,14 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaGeocodingClient.batchGeocode (@honua/sdk-js/geocoding)"
+          ],
+          "evidence": [
+            "test/geocoding-batch.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -16879,7 +16927,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.printing()",
+            "PrintingClient.listTemplates (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/static-map-printing.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -16931,7 +16987,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.printing()",
+            "PrintingClient.exportMap (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/static-map-printing.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -17202,7 +17266,19 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.ogcProcesses()",
+            "HonuaOgcProcessChain (@honua/sdk-js/honua)",
+            "HonuaOgcProcesses (@honua/sdk-js/honua)",
+            "discoverOgcProcesses()"
+          ],
+          "evidence": [
+            "test/connect-ogc-processes.test.ts",
+            "test/ogc-processes-fail-closed.test.ts",
+            "test/ogc-processes-fluent.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -17863,7 +17939,17 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.terrain()",
+            "TerrainClient (@honua/sdk-js/honua)",
+            "decodeTerrainRgbElevation (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/terrain-elevation.test.ts",
+            "test/terrain.test.ts"
+          ]
         },
         "dotnet": {
           "status": "not-covered"
@@ -24252,7 +24338,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.vectorTiles()",
+            "VectorTileServerClient (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/vector-tiles.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -44172,7 +44266,16 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.staticMap()",
+            "StaticMapClient (@honua/sdk-js/honua)",
+            "buildStaticMapUrl (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/static-map-printing.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -44240,7 +44343,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.staticMap()",
+            "StaticMapClient (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/static-map-printing.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -44306,7 +44417,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.staticMap()",
+            "StaticMapClient (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/static-map-printing.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
@@ -44761,7 +44880,17 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.temporal()",
+            "HonuaTemporalClient.timeline (@honua/sdk-js/honua)",
+            "createTemporalPlayback (@honua/sdk-js/map)"
+          ],
+          "evidence": [
+            "test/temporal-client.test.ts",
+            "test/temporal-playback.test.ts"
+          ]
         },
         "dotnet": {
           "status": "not-covered"
@@ -44801,7 +44930,16 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.temporal()",
+            "HonuaTemporalClient.capabilities (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/temporal-client.test.ts",
+            "test/temporal-contract.test.ts"
+          ]
         },
         "dotnet": {
           "status": "not-covered"
@@ -44848,7 +44986,17 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "covered",
+          "sinceVersion": "0.7.0",
+          "entrypoints": [
+            "HonuaClient.temporal()",
+            "HonuaTemporalClient.diff (@honua/sdk-js/honua)",
+            "HonuaTemporalClient.queryAsOf (@honua/sdk-js/honua)"
+          ],
+          "evidence": [
+            "test/temporal-client.test.ts",
+            "test/temporal-contract.test.ts"
+          ]
         },
         "dotnet": {
           "status": "covered",
