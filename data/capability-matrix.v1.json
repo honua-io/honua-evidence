@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-06T03:03:20Z",
+  "generatedAt": "2026-12-06T11:13:48Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,67 +28,67 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-06T03:03:06Z",
+      "fetchedAt": "2026-12-06T11:13:36Z",
       "sourceVersion": "3af8adfeca92@2026-11-25T10:46:25Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:06Z",
+      "observedAt": "2026-12-06T11:13:36Z",
       "ageDays": 0,
-      "sourceAgeDays": 10,
+      "sourceAgeDays": 11,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-06T03:03:07Z",
+      "fetchedAt": "2026-12-06T11:13:36Z",
       "sourceVersion": "3f84ade079f0@2026-12-05T20:29:08Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:07Z",
+      "observedAt": "2026-12-06T11:13:36Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-06T03:03:07Z",
+      "fetchedAt": "2026-12-06T11:13:37Z",
       "sourceVersion": "da81ae9fb877@2026-12-03T10:11:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:07Z",
+      "observedAt": "2026-12-06T11:13:37Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-06T03:03:08Z",
-      "sourceVersion": "40a55b21d7e9@2026-12-03T05:39:15Z",
+      "fetchedAt": "2026-12-06T11:13:37Z",
+      "sourceVersion": "9c2386703036@2026-12-06T11:13:15Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:08Z",
+      "observedAt": "2026-12-06T11:13:37Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-06T03:03:08Z",
+      "fetchedAt": "2026-12-06T11:13:38Z",
       "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:08Z",
+      "observedAt": "2026-12-06T11:13:38Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-06T03:03:08Z",
+      "fetchedAt": "2026-12-06T11:13:38Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "run 47601216485 has no samples-coverage artifact"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-06T03:03:20Z",
+      "fetchedAt": "2026-12-06T11:13:48Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-06T03:03:20Z",
+      "observedAt": "2026-12-06T11:13:48Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-06T03:03:09Z",
+      "fetchedAt": "2026-12-06T11:13:38Z",
       "sourceVersion": "e7cdb93915c6@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "stale"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-06T03:03:09Z",
+      "fetchedAt": "2026-12-06T11:13:38Z",
       "sourceVersion": "69dc77943030@2026-12-05T15:45:56Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-05T15:45:56Z",
@@ -18257,7 +18257,10 @@
           "status": "covered",
           "sinceVersion": "unreleased",
           "entrypoints": [
-            "Honua.Sdk.Scenes.HonuaSceneClient.ListScenesAsync"
+            "Honua.Sdk.Scenes.HonuaSceneClient.ListScenesAsync",
+            "Honua.Sdk.Scenes.HonuaSceneClient.ListSceneCatalogAsync",
+            "Honua.Sdk.Scenes.HonuaSceneClient.ResolveSceneCatalogAsync",
+            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient"
           ]
         },
         "python": {
@@ -18541,9 +18544,11 @@
           "status": "partial",
           "sinceVersion": "unreleased",
           "entrypoints": [
-            "Honua.Sdk.Scenes.HonuaSceneClient"
+            "Honua.Sdk.Scenes.HonuaSceneClient",
+            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient",
+            "Honua.Sdk.Grpc.IHonuaSceneTileGrpcClient"
           ],
-          "note": "The scene client discovers and resolves a scene's 3D Tiles endpoint URL and capability tag (HonuaSceneCapabilities.ThreeDimensionalTiles); it does not parse or serve the 3D Tiles/Cesium tileset protocol itself. Renderer/display code is explicitly out of scope for this SDK (see AGENTS.md 'Does Not Belong Here')."
+          "note": "The REST and gRPC scene clients discover and resolve 3D Tiles endpoints, acquire protected HTTP asset sessions, and fetch/stream tile payloads via gRPC TileService; renderer/display code is explicitly out of scope for this SDK (see AGENTS.md 'Does Not Belong Here')."
         },
         "python": {
           "status": "covered",
@@ -24376,7 +24381,9 @@
             "Honua.Sdk.Grpc.IHonuaGrpcClient",
             "Honua.Sdk.Grpc.IHonuaGrpcFeatureClient",
             "Honua.Sdk.Grpc.IFeatureReplicaPageClient",
-            "Honua.Sdk.Grpc.IHonuaProcessGrpcClient"
+            "Honua.Sdk.Grpc.IHonuaProcessGrpcClient",
+            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient",
+            "Honua.Sdk.Grpc.IHonuaSceneTileGrpcClient"
           ]
         },
         "python": {
