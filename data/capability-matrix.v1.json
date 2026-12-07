@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-07T05:26:21Z",
+  "generatedAt": "2026-12-07T15:54:25Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,70 +28,70 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-07T05:25:58Z",
+      "fetchedAt": "2026-12-07T15:54:03Z",
       "sourceVersion": "ab7d7a7f35be@2026-12-07T05:25:22Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:25:58Z",
+      "observedAt": "2026-12-07T15:54:03Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-07T05:25:59Z",
+      "fetchedAt": "2026-12-07T15:54:03Z",
       "sourceVersion": "3f84ade079f0@2026-12-05T20:29:08Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:25:59Z",
+      "observedAt": "2026-12-07T15:54:03Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-07T05:25:59Z",
+      "fetchedAt": "2026-12-07T15:54:04Z",
       "sourceVersion": "da81ae9fb877@2026-12-03T10:11:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:25:59Z",
+      "observedAt": "2026-12-07T15:54:04Z",
       "ageDays": 0,
-      "sourceAgeDays": 3,
+      "sourceAgeDays": 4,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-07T05:26:00Z",
+      "fetchedAt": "2026-12-07T15:54:05Z",
       "sourceVersion": "840c8f1fcb5e@2026-12-07T04:39:01Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:26:00Z",
+      "observedAt": "2026-12-07T15:54:05Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-07T05:26:01Z",
+      "fetchedAt": "2026-12-07T15:54:06Z",
       "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:26:01Z",
+      "observedAt": "2026-12-07T15:54:06Z",
       "ageDays": 0,
-      "sourceAgeDays": 3,
+      "sourceAgeDays": 4,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-07T05:26:03Z",
-      "sourceVersion": "ef584b3201c0@2026-12-06T23:41:02Z",
+      "fetchedAt": "2026-12-07T15:54:07Z",
+      "sourceVersion": "ce53ae15e2ba@2026-12-07T15:53:38Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-06T23:41:02Z",
+      "observedAt": "2026-12-07T15:53:38Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-07T05:26:21Z",
+      "fetchedAt": "2026-12-07T15:54:25Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-07T05:26:21Z",
+      "observedAt": "2026-12-07T15:54:25Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-07T05:26:03Z",
+      "fetchedAt": "2026-12-07T15:54:08Z",
       "sourceVersion": "e7cdb93915c6@2026-11-20T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-11-20T00:00:00Z",
@@ -100,12 +100,12 @@
       "status": "stale"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-07T05:26:03Z",
+      "fetchedAt": "2026-12-07T15:54:08Z",
       "sourceVersion": "55c47016c759@2026-12-06T15:47:48Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-06T15:47:48Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     }
   },
@@ -5725,7 +5725,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 3,
         "refs": [
           {
             "number": 1726,
@@ -5741,11 +5741,6 @@
             "number": 7010,
             "title": "feat(wfs): implement LockFeature and GetFeatureWithLock",
             "url": "https://github.com/honua-io/honua-server/issues/7010"
-          },
-          {
-            "number": 9941,
-            "title": "feat(sqlserver): enable IFeatureWriter editing on external/RDS SQL Server data connections (2026.1.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/9941"
           }
         ],
         "categoryLevel": true,
@@ -5765,11 +5760,6 @@
             "number": 7010,
             "title": "feat(wfs): implement LockFeature and GetFeatureWithLock",
             "url": "https://github.com/honua-io/honua-server/issues/7010"
-          },
-          {
-            "number": 9941,
-            "title": "feat(sqlserver): enable IFeatureWriter editing on external/RDS SQL Server data connections (2026.1.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/9941"
           }
         ],
         "label": "cap/editing"
@@ -5832,7 +5822,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 3,
         "refs": [
           {
             "number": 1726,
@@ -5848,11 +5838,6 @@
             "number": 7010,
             "title": "feat(wfs): implement LockFeature and GetFeatureWithLock",
             "url": "https://github.com/honua-io/honua-server/issues/7010"
-          },
-          {
-            "number": 9941,
-            "title": "feat(sqlserver): enable IFeatureWriter editing on external/RDS SQL Server data connections (2026.1.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/9941"
           }
         ],
         "categoryLevel": true,
@@ -5872,11 +5857,6 @@
             "number": 7010,
             "title": "feat(wfs): implement LockFeature and GetFeatureWithLock",
             "url": "https://github.com/honua-io/honua-server/issues/7010"
-          },
-          {
-            "number": 9941,
-            "title": "feat(sqlserver): enable IFeatureWriter editing on external/RDS SQL Server data connections (2026.1.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/9941"
           }
         ],
         "label": "cap/editing"
@@ -9584,8 +9564,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -9598,8 +9578,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -9614,8 +9594,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -9630,8 +9610,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -9644,8 +9624,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -9658,8 +9638,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -21224,8 +21204,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21238,8 +21218,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21252,8 +21232,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21266,8 +21246,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21280,8 +21260,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21296,8 +21276,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21312,8 +21292,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21328,8 +21308,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -21342,8 +21322,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -21516,8 +21496,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -27199,8 +27179,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -31649,8 +31629,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         },
         {
@@ -31663,8 +31643,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -32177,8 +32157,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -34634,8 +34614,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -37122,8 +37102,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
@@ -42001,8 +41981,8 @@
           "edition": "community",
           "lastRun": {
             "outcome": "pass",
-            "serverVersion": "2026.1.0-nightly.g786dc6e+786dc6e",
-            "at": "2026-12-06T23:40:54.871Z"
+            "serverVersion": "2026.1.0-nightly.g8495630+8495630",
+            "at": "2026-12-07T15:53:28.352Z"
           }
         }
       ],
