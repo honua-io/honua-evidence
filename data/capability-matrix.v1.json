@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-09T21:25:34Z",
+  "generatedAt": "2026-12-10T22:24:22Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,84 +28,84 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-09T21:25:11Z",
-      "sourceVersion": "05ff42f21a0e@2026-12-09T11:03:15Z",
+      "fetchedAt": "2026-12-10T22:24:07Z",
+      "sourceVersion": "f56ecbab3bbf@2026-12-10T22:23:46Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:11Z",
+      "observedAt": "2026-12-10T22:24:07Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-09T21:25:11Z",
-      "sourceVersion": "3f84ade079f0@2026-12-05T20:29:08Z",
+      "fetchedAt": "2026-12-10T22:24:08Z",
+      "sourceVersion": "f56ecbab3bbf@2026-12-10T22:23:46Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:11Z",
+      "observedAt": "2026-12-10T22:24:08Z",
       "ageDays": 0,
-      "sourceAgeDays": 4,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-09T21:25:12Z",
+      "fetchedAt": "2026-12-10T22:24:08Z",
       "sourceVersion": "f789c6bfa901@2026-12-07T16:20:38Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:12Z",
+      "observedAt": "2026-12-10T22:24:08Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-09T21:25:13Z",
+      "fetchedAt": "2026-12-10T22:24:09Z",
       "sourceVersion": "840c8f1fcb5e@2026-12-07T04:39:01Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:13Z",
+      "observedAt": "2026-12-10T22:24:09Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-09T21:25:14Z",
+      "fetchedAt": "2026-12-10T22:24:09Z",
       "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:14Z",
+      "observedAt": "2026-12-10T22:24:09Z",
       "ageDays": 0,
-      "sourceAgeDays": 6,
+      "sourceAgeDays": 7,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-09T21:25:15Z",
+      "fetchedAt": "2026-12-10T22:24:10Z",
       "sourceVersion": "ce53ae15e2ba@2026-12-08T16:53:51Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-08T16:53:51Z",
-      "ageDays": 1,
-      "sourceAgeDays": 1,
+      "ageDays": 2,
+      "sourceAgeDays": 2,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-09T21:25:34Z",
+      "fetchedAt": "2026-12-10T22:24:22Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-09T21:25:34Z",
+      "observedAt": "2026-12-10T22:24:22Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-09T21:25:16Z",
+      "fetchedAt": "2026-12-10T22:24:11Z",
       "sourceVersion": "70515d063170@2026-12-09T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-09T00:00:00Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-09T21:25:16Z",
+      "fetchedAt": "2026-12-10T22:24:11Z",
       "sourceVersion": "e4897adec30c@2026-12-09T21:19:01Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-09T21:19:01Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     }
   },
@@ -144,10 +144,10 @@
       "displayName": "Admin Control Plane",
       "category": "ControlPlane",
       "edition": "Community",
-      "entryCount": 445,
-      "provingTestCount": 2261,
+      "entryCount": 450,
+      "provingTestCount": 2354,
       "maturity": {
-        "implemented": 443,
+        "implemented": 448,
         "experimental": 2
       },
       "noSurface": null,
@@ -835,7 +835,7 @@
       "category": "AI",
       "edition": "Community",
       "entryCount": 4,
-      "provingTestCount": 198,
+      "provingTestCount": 202,
       "maturity": {
         "implemented": 4
       },
@@ -5796,7 +5796,7 @@
       "category": "Editing",
       "edition": "Pro",
       "entryCount": 6,
-      "provingTestCount": 216,
+      "provingTestCount": 225,
       "maturity": {
         "implemented": 6
       },
@@ -6079,10 +6079,10 @@
       "displayName": "Offline/Field Sync",
       "category": "FieldOps",
       "edition": "Pro",
-      "entryCount": 18,
-      "provingTestCount": 222,
+      "entryCount": 19,
+      "provingTestCount": 228,
       "maturity": {
-        "preview": 18
+        "preview": 19
       },
       "noSurface": null,
       "cite": [],
@@ -9198,7 +9198,7 @@
       "category": "Identity",
       "edition": "Community",
       "entryCount": 25,
-      "provingTestCount": 133,
+      "provingTestCount": 136,
       "maturity": {
         "implemented": 25
       },
@@ -9305,7 +9305,7 @@
       "category": "Identity",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 37,
+      "provingTestCount": 38,
       "maturity": {
         "implemented": 2
       },
@@ -9569,7 +9569,7 @@
       "category": "Import",
       "edition": "Community",
       "entryCount": 85,
-      "provingTestCount": 371,
+      "provingTestCount": 403,
       "maturity": {
         "implemented": 85
       },
@@ -9936,7 +9936,7 @@
       "category": "Import",
       "edition": "Enterprise",
       "entryCount": 10,
-      "provingTestCount": 58,
+      "provingTestCount": 61,
       "maturity": {
         "implemented": 10
       },
@@ -17471,7 +17471,7 @@
       "category": "Process",
       "edition": "Community",
       "entryCount": 10,
-      "provingTestCount": 207,
+      "provingTestCount": 210,
       "maturity": {
         "preview": 10
       },
@@ -17706,7 +17706,7 @@
       "category": "Raster",
       "edition": "Pro",
       "entryCount": 9,
-      "provingTestCount": 47,
+      "provingTestCount": 49,
       "maturity": {
         "implemented": 9
       },
@@ -19065,7 +19065,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 49,
-      "provingTestCount": 730,
+      "provingTestCount": 752,
       "maturity": {
         "implemented": 49
       },
@@ -19082,15 +19082,6 @@
       "interop": [
         {
           "clientLane": "js",
-          "protocol": "featureserver",
-          "freshness": {
-            "state": "unknown",
-            "ageDays": null,
-            "runDate": null
-          }
-        },
-        {
-          "clientLane": "desktop-arcgis",
           "protocol": "featureserver",
           "freshness": {
             "state": "unknown",
@@ -22094,7 +22085,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 549,
+      "provingTestCount": 562,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -22112,15 +22103,6 @@
       "interop": [
         {
           "clientLane": "js",
-          "protocol": "mapserver",
-          "freshness": {
-            "state": "unknown",
-            "ageDays": null,
-            "runDate": null
-          }
-        },
-        {
-          "clientLane": "desktop-arcgis",
           "protocol": "mapserver",
           "freshness": {
             "state": "unknown",
@@ -24628,7 +24610,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 58,
+      "provingTestCount": 63,
       "maturity": {
         "implemented": 9
       },
@@ -25115,7 +25097,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 30,
-      "provingTestCount": 272,
+      "provingTestCount": 274,
       "maturity": {
         "implemented": 30
       },
@@ -29571,7 +29553,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 20,
-      "provingTestCount": 453,
+      "provingTestCount": 460,
       "maturity": {
         "implemented": 20
       },
@@ -31972,7 +31954,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 158,
+      "provingTestCount": 160,
       "maturity": {
         "implemented": 12
       },
@@ -32138,7 +32120,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 7,
-      "provingTestCount": 80,
+      "provingTestCount": 88,
       "maturity": {
         "implemented": 7
       },
@@ -32301,7 +32283,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 13,
-      "provingTestCount": 83,
+      "provingTestCount": 85,
       "maturity": {
         "implemented": 13
       },
@@ -32486,12 +32468,20 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 64,
-      "provingTestCount": 251,
+      "provingTestCount": 258,
       "maturity": {
-        "preview": 64
+        "implemented": 64
       },
       "noSurface": null,
-      "cite": [],
+      "cite": [
+        {
+          "suite": "SensorThings API 1.0",
+          "profile": "default",
+          "passed": 20,
+          "total": 20,
+          "passRate": 100.0
+        }
+      ],
       "parity": [],
       "esriAssess": [],
       "interop": [],
@@ -32618,7 +32608,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 182,
+      "provingTestCount": 184,
       "maturity": {
         "implemented": 11
       },
@@ -35123,7 +35113,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 147,
+      "provingTestCount": 152,
       "maturity": {
         "implemented": 11
       },
@@ -39822,7 +39812,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 202,
+      "provingTestCount": 211,
       "maturity": {
         "implemented": 2
       },
@@ -40036,8 +40026,8 @@
         {
           "suite": "WMS 1.3",
           "profile": "default",
-          "passed": 213,
-          "total": 213,
+          "passed": 216,
+          "total": 216,
           "passRate": 100.0
         }
       ],
@@ -45692,7 +45682,7 @@
       "category": "Temporal",
       "edition": "Pro",
       "entryCount": 2,
-      "provingTestCount": 22,
+      "provingTestCount": 23,
       "maturity": {
         "implemented": 2
       },
