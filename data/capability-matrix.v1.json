@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-11T06:00:28Z",
+  "generatedAt": "2026-12-11T07:56:28Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-11T06:00:10Z",
+      "fetchedAt": "2026-12-11T07:56:14Z",
       "sourceVersion": "f56ecbab3bbf@2026-12-10T22:23:46Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:10Z",
+      "observedAt": "2026-12-11T07:56:14Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-11T06:00:11Z",
+      "fetchedAt": "2026-12-11T07:56:15Z",
       "sourceVersion": "f56ecbab3bbf@2026-12-10T22:23:46Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:11Z",
+      "observedAt": "2026-12-11T07:56:15Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-11T06:00:11Z",
+      "fetchedAt": "2026-12-11T07:56:15Z",
       "sourceVersion": "f789c6bfa901@2026-12-07T16:20:38Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:11Z",
+      "observedAt": "2026-12-11T07:56:15Z",
       "ageDays": 0,
       "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-11T06:00:12Z",
+      "fetchedAt": "2026-12-11T07:56:16Z",
       "sourceVersion": "840c8f1fcb5e@2026-12-07T04:39:01Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:12Z",
+      "observedAt": "2026-12-11T07:56:16Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-11T06:00:12Z",
-      "sourceVersion": "42a01f5d32a7@2026-12-03T05:46:27Z",
+      "fetchedAt": "2026-12-11T07:56:16Z",
+      "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:12Z",
+      "observedAt": "2026-12-11T07:56:16Z",
       "ageDays": 0,
-      "sourceAgeDays": 8,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-11T06:00:13Z",
+      "fetchedAt": "2026-12-11T07:56:17Z",
       "sourceVersion": "ce53ae15e2ba@2026-12-08T16:53:51Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-08T16:53:51Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-11T06:00:28Z",
+      "fetchedAt": "2026-12-11T07:56:28Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T06:00:28Z",
+      "observedAt": "2026-12-11T07:56:28Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-11T06:00:14Z",
+      "fetchedAt": "2026-12-11T07:56:18Z",
       "sourceVersion": "34c466ed3f2c@2026-12-10T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-10T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-11T06:00:14Z",
+      "fetchedAt": "2026-12-11T07:56:18Z",
       "sourceVersion": "29de90174038@2026-12-11T05:59:51Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-11T05:59:51Z",
@@ -18035,11 +18035,10 @@
             "honua_sdk.protocols.GeoServicesImageServerClient.multidimensional_info",
             "honua_sdk.protocols.ZarrClient",
             "honua_sdk.protocols.AsyncZarrClient",
-            "honua_sdk.protocols.HonuaZarrStore",
             "honua_sdk.HonuaClient.zarr",
             "honua_sdk.AsyncHonuaClient.zarr"
           ],
-          "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles, Zarr v2/v3 array metadata and bounded chunk reads, xarray/Zarr store mapping, and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
+          "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
         }
       },
       "samples": [],
