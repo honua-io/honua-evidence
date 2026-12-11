@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-11T23:18:17Z",
+  "generatedAt": "2026-12-11T23:44:01Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-11T23:18:01Z",
+      "fetchedAt": "2026-12-11T23:43:40Z",
       "sourceVersion": "bf99d580a22b@2026-12-11T23:17:40Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:01Z",
+      "observedAt": "2026-12-11T23:43:40Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-11T23:18:02Z",
+      "fetchedAt": "2026-12-11T23:43:41Z",
       "sourceVersion": "f56ecbab3bbf@2026-12-10T22:23:46Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:02Z",
+      "observedAt": "2026-12-11T23:43:41Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-11T23:18:02Z",
+      "fetchedAt": "2026-12-11T23:43:41Z",
       "sourceVersion": "f789c6bfa901@2026-12-07T16:20:38Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:02Z",
+      "observedAt": "2026-12-11T23:43:41Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-11T23:18:03Z",
+      "fetchedAt": "2026-12-11T23:43:42Z",
       "sourceVersion": "840c8f1fcb5e@2026-12-07T04:39:01Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:03Z",
+      "observedAt": "2026-12-11T23:43:42Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-11T23:18:03Z",
+      "fetchedAt": "2026-12-11T23:43:42Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:03Z",
+      "observedAt": "2026-12-11T23:43:42Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-11T23:18:04Z",
+      "fetchedAt": "2026-12-11T23:43:44Z",
       "sourceVersion": "3b27b2342478@2026-12-11T22:08:11Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-11T22:08:11Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-11T23:18:17Z",
+      "fetchedAt": "2026-12-11T23:44:01Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-11T23:18:17Z",
+      "observedAt": "2026-12-11T23:44:01Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-11T23:18:04Z",
+      "fetchedAt": "2026-12-11T23:43:44Z",
       "sourceVersion": "34c466ed3f2c@2026-12-10T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-10T00:00:00Z",
@@ -100,10 +100,10 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-11T23:18:04Z",
-      "sourceVersion": "29de90174038@2026-12-11T05:59:51Z",
+      "fetchedAt": "2026-12-11T23:43:44Z",
+      "sourceVersion": "e60eebe96265@2026-12-11T23:43:19Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-11T05:59:51Z",
+      "observedAt": "2026-12-11T23:43:19Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
@@ -5435,6 +5435,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "capability-manifest",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -8702,6 +8710,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "geocoding-latency",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -12503,6 +12519,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "health-live-ready",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -16992,6 +17016,22 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "metrics-gated",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "admin-metrics-health",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -21386,6 +21426,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "render-query-smoke",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -24423,6 +24471,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "render-query-smoke",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -27441,6 +27497,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "odata-service-document",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -31925,6 +31989,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "ogc-features-collections",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -34957,6 +35029,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "stac-collections",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -37478,6 +37558,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "tiles-tilejson",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -39860,6 +39948,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "ogc-wcs-capabilities",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -42445,6 +42541,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "ogc-wms-capabilities",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
@@ -44837,6 +44941,14 @@
           "status": "green",
           "lastGreenAt": "2026-12-11T05:59:51Z",
           "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48724716540"
+        },
+        {
+          "manifestId": "demo-canary-2026-12-11T23:43:19Z",
+          "probeName": "ogc-wmts-capabilities",
+          "targetEnvironment": "demo.honua.io",
+          "status": "green",
+          "lastGreenAt": "2026-12-11T23:43:19Z",
+          "sourceRunUrl": "https://github.com/honua-io/honua-release/actions/runs/48900045735"
         }
       ],
       "sdks": {
