@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-17T17:13:33Z",
+  "generatedAt": "2026-12-17T20:06:39Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-17T17:13:17Z",
+      "fetchedAt": "2026-12-17T20:06:24Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T17:13:17Z",
+      "observedAt": "2026-12-17T20:06:24Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-17T17:13:17Z",
-      "sourceVersion": "b9e59993e8ad@2026-12-17T17:12:55Z",
+      "fetchedAt": "2026-12-17T20:06:25Z",
+      "sourceVersion": "f646a8b0cbb5@2026-12-17T19:00:33Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T17:13:17Z",
+      "observedAt": "2026-12-17T20:06:25Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-17T17:13:18Z",
+      "fetchedAt": "2026-12-17T20:06:25Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-17T17:13:18Z",
+      "fetchedAt": "2026-12-17T20:06:25Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T17:13:18Z",
+      "observedAt": "2026-12-17T20:06:25Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-17T17:13:18Z",
+      "fetchedAt": "2026-12-17T20:06:26Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T17:13:18Z",
+      "observedAt": "2026-12-17T20:06:26Z",
       "ageDays": 0,
       "sourceAgeDays": 6,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-17T17:13:20Z",
+      "fetchedAt": "2026-12-17T20:06:27Z",
       "sourceVersion": "3b27b2342478@2026-12-17T11:51:14Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-17T11:51:14Z",
@@ -79,16 +79,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-17T17:13:33Z",
+      "fetchedAt": "2026-12-17T20:06:39Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T17:13:33Z",
+      "observedAt": "2026-12-17T20:06:39Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-17T17:13:20Z",
+      "fetchedAt": "2026-12-17T20:06:27Z",
       "sourceVersion": "d354b3bd5ed1@2026-12-17T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-17T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-17T17:13:20Z",
+      "fetchedAt": "2026-12-17T20:06:27Z",
       "sourceVersion": "f05e59b4f372@2026-12-17T13:25:01Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-17T13:25:01Z",
@@ -133,7 +133,8 @@
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7017: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
+    "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#7534: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
   ],
   "capabilities": [
     {
@@ -142,7 +143,7 @@
       "category": "ControlPlane",
       "edition": "Community",
       "entryCount": 419,
-      "provingTestCount": 2205,
+      "provingTestCount": 2207,
       "maturity": {
         "implemented": 417,
         "experimental": 2
@@ -439,9 +440,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -493,9 +494,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -585,9 +586,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -639,9 +640,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -727,9 +728,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -781,9 +782,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -882,9 +883,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -936,9 +937,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -1029,9 +1030,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -1083,9 +1084,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -1175,9 +1176,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "categoryLevel": true,
@@ -1229,9 +1230,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6933"
           },
           {
-            "number": 7077,
-            "title": "chore: classify retained Studio AI inputs under the custody guard",
-            "url": "https://github.com/honua-io/honua-server/issues/7077"
+            "number": 7534,
+            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
+            "url": "https://github.com/honua-io/honua-server/issues/7534"
           }
         ],
         "label": "cap/ai"
@@ -19137,7 +19138,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 50,
-      "provingTestCount": 776,
+      "provingTestCount": 777,
       "maturity": {
         "implemented": 50
       },
@@ -45650,7 +45651,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 4,
         "refs": [
           {
             "number": 2437,
@@ -45671,16 +45672,6 @@
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
             "url": "https://github.com/honua-io/honua-server/issues/3881"
-          },
-          {
-            "number": 7339,
-            "title": "Epic: cross-node realtime on a PostgreSQL event log (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7339"
-          },
-          {
-            "number": 7349,
-            "title": "test(realtime): two-task acceptance, scale run and live CDN check (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7349"
           }
         ],
         "categoryLevel": true,
@@ -45705,16 +45696,6 @@
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
             "url": "https://github.com/honua-io/honua-server/issues/3881"
-          },
-          {
-            "number": 7339,
-            "title": "Epic: cross-node realtime on a PostgreSQL event log (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7339"
-          },
-          {
-            "number": 7349,
-            "title": "test(realtime): two-task acceptance, scale run and live CDN check (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7349"
           }
         ],
         "label": "cap/streaming"
