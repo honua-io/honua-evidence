@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-16T23:38:56Z",
+  "generatedAt": "2026-12-17T11:51:59Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,76 +28,76 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-16T23:38:42Z",
+      "fetchedAt": "2026-12-17T11:51:41Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-16T23:38:42Z",
+      "observedAt": "2026-12-17T11:51:41Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-16T23:38:42Z",
+      "fetchedAt": "2026-12-17T11:51:41Z",
       "sourceVersion": "8f1d58c15e56@2026-12-16T23:38:21Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-16T23:38:42Z",
+      "observedAt": "2026-12-17T11:51:41Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-16T23:38:42Z",
+      "fetchedAt": "2026-12-17T11:51:41Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-16T23:38:42Z",
+      "fetchedAt": "2026-12-17T11:51:42Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-16T23:38:42Z",
+      "observedAt": "2026-12-17T11:51:42Z",
       "ageDays": 0,
       "sourceAgeDays": 4,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-16T23:38:43Z",
+      "fetchedAt": "2026-12-17T11:51:42Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-16T23:38:43Z",
+      "observedAt": "2026-12-17T11:51:42Z",
       "ageDays": 0,
-      "sourceAgeDays": 5,
+      "sourceAgeDays": 6,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-16T23:38:44Z",
-      "sourceVersion": "3b27b2342478@2026-12-16T16:08:21Z",
+      "fetchedAt": "2026-12-17T11:51:44Z",
+      "sourceVersion": "3b27b2342478@2026-12-17T11:51:14Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-16T16:08:21Z",
+      "observedAt": "2026-12-17T11:51:14Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-16T23:38:56Z",
+      "fetchedAt": "2026-12-17T11:51:59Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-16T23:38:56Z",
+      "observedAt": "2026-12-17T11:51:59Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-16T23:38:44Z",
+      "fetchedAt": "2026-12-17T11:51:44Z",
       "sourceVersion": "8ebf8891eebe@2026-12-16T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-16T00:00:00Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-16T23:38:44Z",
+      "fetchedAt": "2026-12-17T11:51:44Z",
       "sourceVersion": "f05e59b4f372@2026-12-16T17:24:04Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-16T17:24:04Z",
@@ -6293,13 +6293,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -6309,11 +6304,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -6359,13 +6349,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -6375,11 +6360,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -8673,13 +8653,8 @@
         }
       ],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -8689,11 +8664,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -8744,13 +8714,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -8760,11 +8725,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
-          },
           {
             "number": 7166,
             "title": "Self-hosted open-data geocoding provider (OpenGeocode)",
@@ -9634,7 +9594,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -9648,7 +9608,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -9664,7 +9624,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -9680,7 +9640,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -9694,7 +9654,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -9708,7 +9668,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -18405,17 +18365,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
           {
             "number": 2447,
             "title": "Directions + isochrone API with turn-by-turn",
             "url": "https://github.com/honua-io/honua-server/issues/2447"
-          },
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
           }
         ],
         "categoryLevel": true,
@@ -18425,11 +18380,6 @@
             "number": 2447,
             "title": "Directions + isochrone API with turn-by-turn",
             "url": "https://github.com/honua-io/honua-server/issues/2447"
-          },
-          {
-            "number": 7134,
-            "title": "docs: document geocoder and router build-job configuration",
-            "url": "https://github.com/honua-io/honua-server/issues/7134"
           }
         ],
         "label": "cap/routing"
@@ -21472,7 +21422,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21486,7 +21436,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21500,7 +21450,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21514,7 +21464,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21528,7 +21478,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21544,7 +21494,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21560,7 +21510,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21576,7 +21526,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -21590,7 +21540,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -21764,7 +21714,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -27548,7 +27498,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -32065,7 +32015,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         },
         {
@@ -32079,7 +32029,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -32563,7 +32513,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -35102,7 +35052,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -37664,7 +37614,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
@@ -42686,7 +42636,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-16T16:07:26.649Z"
+            "at": "2026-12-17T11:50:19.177Z"
           }
         }
       ],
