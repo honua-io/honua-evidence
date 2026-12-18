@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-17T20:06:39Z",
+  "generatedAt": "2026-12-18T11:23:49Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-17T20:06:24Z",
+      "fetchedAt": "2026-12-18T11:23:33Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T20:06:24Z",
+      "observedAt": "2026-12-18T11:23:33Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-17T20:06:25Z",
+      "fetchedAt": "2026-12-18T11:23:34Z",
       "sourceVersion": "f646a8b0cbb5@2026-12-17T19:00:33Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T20:06:25Z",
+      "observedAt": "2026-12-18T11:23:34Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-17T20:06:25Z",
+      "fetchedAt": "2026-12-18T11:23:34Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-17T20:06:25Z",
+      "fetchedAt": "2026-12-18T11:23:34Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T20:06:25Z",
+      "observedAt": "2026-12-18T11:23:34Z",
       "ageDays": 0,
       "sourceAgeDays": 5,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-17T20:06:26Z",
+      "fetchedAt": "2026-12-18T11:23:35Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T20:06:26Z",
+      "observedAt": "2026-12-18T11:23:35Z",
       "ageDays": 0,
-      "sourceAgeDays": 6,
+      "sourceAgeDays": 7,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-17T20:06:27Z",
+      "fetchedAt": "2026-12-18T11:23:36Z",
       "sourceVersion": "3b27b2342478@2026-12-17T11:51:14Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-17T11:51:14Z",
@@ -79,25 +79,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-17T20:06:39Z",
+      "fetchedAt": "2026-12-18T11:23:49Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-17T20:06:39Z",
+      "observedAt": "2026-12-18T11:23:49Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-17T20:06:27Z",
-      "sourceVersion": "d354b3bd5ed1@2026-12-17T00:00:00Z",
+      "fetchedAt": "2026-12-18T11:23:36Z",
+      "sourceVersion": "8ba077eb7176@2026-12-18T00:00:00Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-17T00:00:00Z",
+      "observedAt": "2026-12-18T00:00:00Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-17T20:06:27Z",
+      "fetchedAt": "2026-12-18T11:23:36Z",
       "sourceVersion": "f05e59b4f372@2026-12-17T13:25:01Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-17T13:25:01Z",
@@ -117,7 +117,6 @@
     "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3105: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#5122: 'Capability Key(s)' field references unknown capability key 'serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/discovery' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -127,6 +126,7 @@
     "open-issues: honua-io/honua-server#6978: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6980: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6982: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#6983: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7006: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -200,11 +200,6 @@
         "count": 10,
         "refs": [
           {
-            "number": 3498,
-            "title": "feat(studio): versioned server-owned contracts for the seven stub package families (query, analysis, report, form, workflow, gp, etl)",
-            "url": "https://github.com/honua-io/honua-server/issues/3498"
-          },
-          {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
@@ -248,17 +243,17 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
+          },
+          {
+            "number": 9720,
+            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
+            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3498,
-            "title": "feat(studio): versioned server-owned contracts for the seven stub package families (query, analysis, report, form, workflow, gp, etl)",
-            "url": "https://github.com/honua-io/honua-server/issues/3498"
-          },
-          {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
@@ -302,6 +297,11 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
+          },
+          {
+            "number": 9720,
+            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
+            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "label": "cap/control-plane"
@@ -392,13 +392,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -415,45 +410,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -469,34 +444,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -538,13 +498,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -561,45 +516,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -615,34 +550,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -680,13 +600,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -703,45 +618,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -757,34 +652,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -835,13 +715,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -858,45 +733,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -912,34 +767,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -982,13 +822,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -1005,45 +840,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -1059,34 +874,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -1128,13 +928,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 6,
         "refs": [
-          {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
@@ -1151,45 +946,25 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
@@ -1205,34 +980,19 @@
             "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
-            "number": 6297,
-            "title": "Epic: unified Honua agent workspace from bootstrap to published GIS",
-            "url": "https://github.com/honua-io/honua-server/issues/6297"
-          },
-          {
-            "number": 6532,
-            "title": "feat(studio): let an agent propose restoration of an existing saved version",
-            "url": "https://github.com/honua-io/honua-server/issues/6532"
-          },
-          {
-            "number": 6533,
-            "title": "feat(agent): admit scoped human authors and expose original turn authorship",
-            "url": "https://github.com/honua-io/honua-server/issues/6533"
-          },
-          {
-            "number": 6538,
-            "title": "feat(agent): execute Console turns through the external worker with durable visible progress",
-            "url": "https://github.com/honua-io/honua-server/issues/6538"
-          },
-          {
-            "number": 6933,
-            "title": "feat(ai): generate publish workflow proposals for the Console AI publish mode",
-            "url": "https://github.com/honua-io/honua-server/issues/6933"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
+          },
+          {
+            "number": 9999,
+            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
+            "url": "https://github.com/honua-io/honua-server/issues/9999"
+          },
+          {
+            "number": 10001,
+            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
+            "url": "https://github.com/honua-io/honua-server/issues/10001"
           }
         ],
         "label": "cap/ai"
@@ -1285,13 +1045,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1301,11 +1056,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1363,13 +1113,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1379,11 +1124,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1432,13 +1172,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1448,11 +1183,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1509,13 +1239,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1525,11 +1250,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 3861,
-            "title": "test(alerts): prove the real condition-to-audit chain through hosted APIs",
-            "url": "https://github.com/honua-io/honua-server/issues/3861"
-          },
           {
             "number": 3881,
             "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
@@ -1584,7 +1304,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1613,7 +1333,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1682,7 +1402,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1711,7 +1431,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1774,7 +1494,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1803,7 +1523,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1872,7 +1592,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1901,7 +1621,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -1971,7 +1691,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2000,7 +1720,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2063,7 +1783,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2092,7 +1812,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2155,7 +1875,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2184,7 +1904,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2247,7 +1967,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2276,7 +1996,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2344,7 +2064,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2373,7 +2093,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2436,7 +2156,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2465,7 +2185,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2534,7 +2254,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2563,7 +2283,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -2621,17 +2341,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 3,
         "refs": [
           {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
           },
           {
             "number": 6978,
@@ -2642,16 +2357,6 @@
             "number": 7006,
             "title": "feat(tiles): cache classic WMTS and make seed write the tiles it renders",
             "url": "https://github.com/honua-io/honua-server/issues/7006"
-          },
-          {
-            "number": 7252,
-            "title": "CDN for general availability: outside-edit detection, region-scoped purge, warming and operator surface",
-            "url": "https://github.com/honua-io/honua-server/issues/7252"
-          },
-          {
-            "number": 7394,
-            "title": "Epic: observable, self-correcting cache (telemetry, detectors, proposed and approved fixes)",
-            "url": "https://github.com/honua-io/honua-server/issues/7394"
           }
         ],
         "categoryLevel": true,
@@ -2663,11 +2368,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3461"
           },
           {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
-          },
-          {
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
             "url": "https://github.com/honua-io/honua-server/issues/6978"
@@ -2676,16 +2376,6 @@
             "number": 7006,
             "title": "feat(tiles): cache classic WMTS and make seed write the tiles it renders",
             "url": "https://github.com/honua-io/honua-server/issues/7006"
-          },
-          {
-            "number": 7252,
-            "title": "CDN for general availability: outside-edit detection, region-scoped purge, warming and operator surface",
-            "url": "https://github.com/honua-io/honua-server/issues/7252"
-          },
-          {
-            "number": 7394,
-            "title": "Epic: observable, self-correcting cache (telemetry, detectors, proposed and approved fixes)",
-            "url": "https://github.com/honua-io/honua-server/issues/7394"
           }
         ],
         "label": "cap/caching"
@@ -3039,18 +2729,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 2,
         "refs": [
-          {
-            "number": 971,
-            "title": "Collaborative map session transport: presence, cursors, and follow state",
-            "url": "https://github.com/honua-io/honua-server/issues/971"
-          },
-          {
-            "number": 1278,
-            "title": "Epic: qualify Studio collaboration in the shared Console workspace",
-            "url": "https://github.com/honua-io/honua-server/issues/1278"
-          },
           {
             "number": 2443,
             "title": "Collaborative web map editor + annotations/comments",
@@ -3065,16 +2745,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 971,
-            "title": "Collaborative map session transport: presence, cursors, and follow state",
-            "url": "https://github.com/honua-io/honua-server/issues/971"
-          },
-          {
-            "number": 1278,
-            "title": "Epic: qualify Studio collaboration in the shared Console workspace",
-            "url": "https://github.com/honua-io/honua-server/issues/1278"
-          },
           {
             "number": 2443,
             "title": "Collaborative web map editor + annotations/comments",
@@ -5345,7 +5015,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 6,
         "refs": [
           {
             "number": 2451,
@@ -5361,6 +5031,11 @@
             "number": 3413,
             "title": "feat(warehouse): credential-free effective source capability and availability contract",
             "url": "https://github.com/honua-io/honua-server/issues/3413"
+          },
+          {
+            "number": 6929,
+            "title": "feat(admin): read and author layer and service discovery metadata",
+            "url": "https://github.com/honua-io/honua-server/issues/6929"
           },
           {
             "number": 7091,
@@ -5390,6 +5065,11 @@
             "number": 3413,
             "title": "feat(warehouse): credential-free effective source capability and availability contract",
             "url": "https://github.com/honua-io/honua-server/issues/3413"
+          },
+          {
+            "number": 6929,
+            "title": "feat(admin): read and author layer and service discovery metadata",
+            "url": "https://github.com/honua-io/honua-server/issues/6929"
           },
           {
             "number": 7091,
@@ -5940,26 +5620,21 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 6,
         "refs": [
           {
             "number": 7300,
-            "title": "Epic: task-first asset management for small governments (rc.3)",
+            "title": "Epic: task-first asset management for small governments (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7300"
           },
           {
             "number": 7301,
-            "title": "feat: asset profiles, task contracts and recurring programmes (rc.3)",
+            "title": "feat: asset profiles, task contracts and recurring programmes (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7301"
           },
           {
-            "number": 7302,
-            "title": "test: integrated asset management demo and evaluation scenario (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7302"
-          },
-          {
             "number": 7333,
-            "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
+            "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
           },
           {
@@ -5983,22 +5658,17 @@
         "categoryRefs": [
           {
             "number": 7300,
-            "title": "Epic: task-first asset management for small governments (rc.3)",
+            "title": "Epic: task-first asset management for small governments (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7300"
           },
           {
             "number": 7301,
-            "title": "feat: asset profiles, task contracts and recurring programmes (rc.3)",
+            "title": "feat: asset profiles, task contracts and recurring programmes (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7301"
           },
           {
-            "number": 7302,
-            "title": "test: integrated asset management demo and evaluation scenario (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7302"
-          },
-          {
             "number": 7333,
-            "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
+            "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
           },
           {
@@ -6067,26 +5737,21 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 6,
         "refs": [
           {
             "number": 7300,
-            "title": "Epic: task-first asset management for small governments (rc.3)",
+            "title": "Epic: task-first asset management for small governments (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7300"
           },
           {
             "number": 7301,
-            "title": "feat: asset profiles, task contracts and recurring programmes (rc.3)",
+            "title": "feat: asset profiles, task contracts and recurring programmes (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7301"
           },
           {
-            "number": 7302,
-            "title": "test: integrated asset management demo and evaluation scenario (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7302"
-          },
-          {
             "number": 7333,
-            "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
+            "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
           },
           {
@@ -6110,22 +5775,17 @@
         "categoryRefs": [
           {
             "number": 7300,
-            "title": "Epic: task-first asset management for small governments (rc.3)",
+            "title": "Epic: task-first asset management for small governments (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7300"
           },
           {
             "number": 7301,
-            "title": "feat: asset profiles, task contracts and recurring programmes (rc.3)",
+            "title": "feat: asset profiles, task contracts and recurring programmes (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7301"
           },
           {
-            "number": 7302,
-            "title": "test: integrated asset management demo and evaluation scenario (rc.3)",
-            "url": "https://github.com/honua-io/honua-server/issues/7302"
-          },
-          {
             "number": 7333,
-            "title": "feat: Open311 GeoReport v2 API for public service requests (rc.3)",
+            "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
           },
           {
@@ -8796,7 +8456,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -8825,7 +8485,7 @@
           },
           {
             "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2026.2); experimental truth-only posture in 2026.1",
+            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
             "url": "https://github.com/honua-io/honua-server/issues/3250"
           },
           {
@@ -9693,21 +9353,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -9736,27 +9381,27 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -9785,6 +9430,21 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "label": "cap/import"
@@ -9830,21 +9490,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -9873,27 +9518,27 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -9922,6 +9567,21 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "label": "cap/import"
@@ -9967,21 +9627,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -10010,27 +9655,27 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 1716,
-            "title": "test: live Amazon Redshift integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1716"
-          },
-          {
-            "number": 1717,
-            "title": "test: live Snowflake integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1717"
-          },
-          {
-            "number": 1718,
-            "title": "test: live Databricks integration coverage in nightly CI",
-            "url": "https://github.com/honua-io/honua-server/issues/1718"
-          },
-          {
             "number": 2445,
             "title": "Drag-and-drop data upload \u2192 instant styled map",
             "url": "https://github.com/honua-io/honua-server/issues/2445"
@@ -10059,6 +9704,21 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3451,
+            "title": "feat(scene): add governed long-tail model import profiles beyond glTF and OBJ",
+            "url": "https://github.com/honua-io/honua-server/issues/3451"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
+          },
+          {
+            "number": 3457,
+            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
+            "url": "https://github.com/honua-io/honua-server/issues/3457"
           }
         ],
         "label": "cap/import"
@@ -10159,11 +9819,6 @@
         "count": 10,
         "refs": [
           {
-            "number": 3498,
-            "title": "feat(studio): versioned server-owned contracts for the seven stub package families (query, analysis, report, form, workflow, gp, etl)",
-            "url": "https://github.com/honua-io/honua-server/issues/3498"
-          },
-          {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
@@ -10207,17 +9862,17 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
+          },
+          {
+            "number": 9720,
+            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
+            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3498,
-            "title": "feat(studio): versioned server-owned contracts for the seven stub package families (query, analysis, report, form, workflow, gp, etl)",
-            "url": "https://github.com/honua-io/honua-server/issues/3498"
-          },
-          {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
@@ -10261,6 +9916,11 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
+          },
+          {
+            "number": 9720,
+            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
+            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "label": "cap/control-plane"
@@ -12546,11 +12206,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -12576,11 +12231,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
-          },
-          {
             "number": 4620,
             "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
             "url": "https://github.com/honua-io/honua-server/issues/4620"
@@ -12589,17 +12239,22 @@
             "number": 4621,
             "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
             "url": "https://github.com/honua-io/honua-server/issues/4621"
+          },
+          {
+            "number": 4717,
+            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
+            "url": "https://github.com/honua-io/honua-server/issues/4717"
+          },
+          {
+            "number": 6893,
+            "title": "Agent rollback on non-Compose targets: surface restore-readiness at proposal time; 409 instead of 200 Failed",
+            "url": "https://github.com/honua-io/honua-server/issues/6893"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -12625,11 +12280,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
-          },
-          {
             "number": 4620,
             "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
             "url": "https://github.com/honua-io/honua-server/issues/4620"
@@ -12638,6 +12288,16 @@
             "number": 4621,
             "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
             "url": "https://github.com/honua-io/honua-server/issues/4621"
+          },
+          {
+            "number": 4717,
+            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
+            "url": "https://github.com/honua-io/honua-server/issues/4717"
+          },
+          {
+            "number": 6893,
+            "title": "Agent rollback on non-Compose targets: surface restore-readiness at proposal time; 409 instead of 200 Failed",
+            "url": "https://github.com/honua-io/honua-server/issues/6893"
           }
         ],
         "label": "cap/ops"
@@ -17147,11 +16807,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -17177,11 +16832,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
-          },
-          {
             "number": 4620,
             "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
             "url": "https://github.com/honua-io/honua-server/issues/4620"
@@ -17190,17 +16840,22 @@
             "number": 4621,
             "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
             "url": "https://github.com/honua-io/honua-server/issues/4621"
+          },
+          {
+            "number": 4717,
+            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
+            "url": "https://github.com/honua-io/honua-server/issues/4717"
+          },
+          {
+            "number": 6893,
+            "title": "Agent rollback on non-Compose targets: surface restore-readiness at proposal time; 409 instead of 200 Failed",
+            "url": "https://github.com/honua-io/honua-server/issues/6893"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2457,
-            "title": "Epic: Operate slice 2 \u2014 ask\u2013explain\u2013fix on the paved path (serving-plane findings, LLM seat, truthful rollback, self-operating demo)",
-            "url": "https://github.com/honua-io/honua-server/issues/2457"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -17226,11 +16881,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 3462,
-            "title": "perf(scene): fault and load certify origin cache, range, and revision SLOs",
-            "url": "https://github.com/honua-io/honua-server/issues/3462"
-          },
-          {
             "number": 4620,
             "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
             "url": "https://github.com/honua-io/honua-server/issues/4620"
@@ -17239,6 +16889,16 @@
             "number": 4621,
             "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
             "url": "https://github.com/honua-io/honua-server/issues/4621"
+          },
+          {
+            "number": 4717,
+            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
+            "url": "https://github.com/honua-io/honua-server/issues/4717"
+          },
+          {
+            "number": 6893,
+            "title": "Agent rollback on non-Compose targets: surface restore-readiness at proposal time; 409 instead of 200 Failed",
+            "url": "https://github.com/honua-io/honua-server/issues/6893"
           }
         ],
         "label": "cap/ops"
@@ -17605,6 +17265,16 @@
         ],
         "categoryRefs": [
           {
+            "number": 3269,
+            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
+            "url": "https://github.com/honua-io/honua-server/issues/3269"
+          },
+          {
+            "number": 3276,
+            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
+            "url": "https://github.com/honua-io/honua-server/issues/3276"
+          },
+          {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
             "url": "https://github.com/honua-io/honua-server/issues/3443"
@@ -17613,16 +17283,6 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
-          },
-          {
-            "number": 3450,
-            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
-            "url": "https://github.com/honua-io/honua-server/issues/3450"
-          },
-          {
-            "number": 3452,
-            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
-            "url": "https://github.com/honua-io/honua-server/issues/3452"
           }
         ],
         "label": "cap/process"
@@ -17672,6 +17332,16 @@
         "count": 4,
         "refs": [
           {
+            "number": 3269,
+            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
+            "url": "https://github.com/honua-io/honua-server/issues/3269"
+          },
+          {
+            "number": 3276,
+            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
+            "url": "https://github.com/honua-io/honua-server/issues/3276"
+          },
+          {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
             "url": "https://github.com/honua-io/honua-server/issues/3443"
@@ -17680,22 +17350,22 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
-          },
-          {
-            "number": 3450,
-            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
-            "url": "https://github.com/honua-io/honua-server/issues/3450"
-          },
-          {
-            "number": 3452,
-            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
-            "url": "https://github.com/honua-io/honua-server/issues/3452"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
+            "number": 3269,
+            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
+            "url": "https://github.com/honua-io/honua-server/issues/3269"
+          },
+          {
+            "number": 3276,
+            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
+            "url": "https://github.com/honua-io/honua-server/issues/3276"
+          },
+          {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
             "url": "https://github.com/honua-io/honua-server/issues/3443"
@@ -17704,16 +17374,6 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
-          },
-          {
-            "number": 3450,
-            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
-            "url": "https://github.com/honua-io/honua-server/issues/3450"
-          },
-          {
-            "number": 3452,
-            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
-            "url": "https://github.com/honua-io/honua-server/issues/3452"
           }
         ],
         "label": "cap/process"
@@ -17940,6 +17600,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -17948,11 +17613,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18002,6 +17662,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18010,11 +17675,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -18026,6 +17686,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18034,11 +17699,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18153,6 +17813,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18161,11 +17826,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18222,6 +17882,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18230,11 +17895,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -18246,6 +17906,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18254,11 +17919,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18314,6 +17974,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18322,11 +17987,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "categoryLevel": true,
@@ -18338,6 +17998,11 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
+            "number": 3270,
+            "title": "feat(raster): Postgres-backed IZarrStore so Zarr registrations survive restart",
+            "url": "https://github.com/honua-io/honua-server/issues/3270"
+          },
+          {
             "number": 3272,
             "title": "feat(stac): expose registered rasters and COGs as STAC items with COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3272"
@@ -18346,11 +18011,6 @@
             "number": 3273,
             "title": "feat(raster): authenticated Range routes for registered and GP-produced COG assets",
             "url": "https://github.com/honua-io/honua-server/issues/3273"
-          },
-          {
-            "number": 3277,
-            "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
-            "url": "https://github.com/honua-io/honua-server/issues/3277"
           }
         ],
         "label": "cap/raster"
@@ -18908,11 +18568,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -18926,6 +18581,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -18957,11 +18617,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -18975,6 +18630,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -19060,11 +18720,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -19078,6 +18733,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -19109,11 +18769,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -19127,6 +18782,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -21622,11 +21282,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -21640,6 +21295,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -21671,11 +21331,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -21689,6 +21344,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -21796,11 +21456,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -21814,6 +21469,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -21845,11 +21505,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -21863,6 +21518,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -21954,11 +21614,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -21972,6 +21627,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -22003,11 +21663,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -22021,6 +21676,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -22114,11 +21774,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -22132,6 +21787,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -22163,11 +21823,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -22181,6 +21836,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -24546,11 +24206,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24564,6 +24219,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -24595,11 +24255,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24613,6 +24268,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -24699,11 +24359,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24717,6 +24372,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -24748,11 +24408,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24766,6 +24421,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -24859,11 +24519,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24877,6 +24532,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -24908,11 +24568,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -24926,6 +24581,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -25012,11 +24672,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -25030,6 +24685,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -25061,11 +24721,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -25079,6 +24734,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -25165,11 +24825,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -25183,6 +24838,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -25214,11 +24874,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -25232,6 +24887,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -27596,11 +27256,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -27614,6 +27269,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -27645,11 +27305,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -27663,6 +27318,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -27795,11 +27455,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -27813,6 +27468,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -29671,11 +29331,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -29689,6 +29344,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -29720,11 +29380,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -29738,6 +29393,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -32135,11 +31795,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32153,6 +31808,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -32184,11 +31844,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32202,6 +31857,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -32291,11 +31951,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32309,6 +31964,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -32340,11 +32000,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32358,6 +32013,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -32444,11 +32104,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32462,6 +32117,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -32493,11 +32153,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32511,6 +32166,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -32619,11 +32279,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32637,6 +32292,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -32668,11 +32328,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32686,6 +32341,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -32759,11 +32419,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32777,6 +32432,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -32808,11 +32468,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -32826,6 +32481,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -35166,11 +34826,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -35184,6 +34839,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -35215,11 +34875,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -35233,6 +34888,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -35322,11 +34982,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -35340,6 +34995,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -35371,11 +35031,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -35389,6 +35044,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -37736,11 +37396,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -37754,6 +37409,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -37785,11 +37445,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -37803,6 +37458,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -40140,11 +39800,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -40158,6 +39813,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -40189,11 +39849,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -40207,6 +39862,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -40335,11 +39995,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -40353,6 +40008,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -40384,11 +40044,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -40402,6 +40057,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -42774,11 +42434,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -42792,6 +42447,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -42823,11 +42483,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -42841,6 +42496,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -45195,11 +44855,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -45213,6 +44868,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -45244,11 +44904,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -45262,6 +44917,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -45335,11 +44995,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -45353,6 +45008,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "categoryLevel": true,
@@ -45384,11 +45044,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4440"
           },
           {
-            "number": 5122,
-            "title": "feat(sensorthings): serve Locations, HistoricalLocations and FeaturesOfInterest so STA carries geometry (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/5122"
-          },
-          {
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
@@ -45402,6 +45057,11 @@
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
           }
         ],
         "label": "cap/serve"
@@ -45733,13 +45393,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 2,
         "refs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
@@ -45754,11 +45409,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
@@ -45814,13 +45464,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 2,
         "refs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
@@ -45835,11 +45480,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
@@ -45897,13 +45537,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 2,
         "refs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
@@ -45918,11 +45553,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 2439,
-            "title": "Epic: outcome-based Studio starter recipes for configurable map apps",
-            "url": "https://github.com/honua-io/honua-server/issues/2439"
-          },
           {
             "number": 2441,
             "title": "Military symbology rendering (MIL-STD-2525 / APP-6)",
