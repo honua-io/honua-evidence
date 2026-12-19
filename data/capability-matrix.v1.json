@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-19T12:35:13Z",
+  "generatedAt": "2026-12-19T16:11:47Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-19T12:34:55Z",
+      "fetchedAt": "2026-12-19T16:11:31Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-19T12:34:55Z",
+      "observedAt": "2026-12-19T16:11:31Z",
       "ageDays": 0,
-      "sourceAgeDays": 6,
+      "sourceAgeDays": 7,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-19T12:34:56Z",
-      "sourceVersion": "f7199dfde5aa@2026-12-18T16:56:09Z",
+      "fetchedAt": "2026-12-19T16:11:32Z",
+      "sourceVersion": "cb05178def01@2026-12-19T16:03:23Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-19T12:34:56Z",
+      "observedAt": "2026-12-19T16:11:32Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-19T12:34:56Z",
+      "fetchedAt": "2026-12-19T16:11:32Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-19T12:34:56Z",
+      "fetchedAt": "2026-12-19T16:11:32Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-19T12:34:56Z",
+      "observedAt": "2026-12-19T16:11:32Z",
       "ageDays": 0,
       "sourceAgeDays": 6,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-19T12:34:56Z",
+      "fetchedAt": "2026-12-19T16:11:33Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-19T12:34:56Z",
+      "observedAt": "2026-12-19T16:11:33Z",
       "ageDays": 0,
       "sourceAgeDays": 8,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-19T12:34:58Z",
+      "fetchedAt": "2026-12-19T16:11:34Z",
       "sourceVersion": "3b27b2342478@2026-12-19T10:56:13Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T10:56:13Z",
@@ -79,16 +79,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-19T12:35:13Z",
+      "fetchedAt": "2026-12-19T16:11:47Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-19T12:35:13Z",
+      "observedAt": "2026-12-19T16:11:47Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-19T12:34:58Z",
+      "fetchedAt": "2026-12-19T16:11:34Z",
       "sourceVersion": "c70908f6bdc4@2026-12-19T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-19T12:34:58Z",
+      "fetchedAt": "2026-12-19T16:11:34Z",
       "sourceVersion": "3b7219999266@2026-12-19T12:28:56Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T12:28:56Z",
@@ -5327,7 +5327,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 1726,
@@ -5363,11 +5363,6 @@
             "number": 11154,
             "title": "Concurrency: document and test field-level merge for partial updates on every protocol",
             "url": "https://github.com/honua-io/honua-server/issues/11154"
-          },
-          {
-            "number": 11256,
-            "title": "fix(publishing): fix schema-drift & editor-tracking field-type bugs and lock extent invariants",
-            "url": "https://github.com/honua-io/honua-server/issues/11256"
           }
         ],
         "categoryLevel": true,
@@ -5407,11 +5402,6 @@
             "number": 11154,
             "title": "Concurrency: document and test field-level merge for partial updates on every protocol",
             "url": "https://github.com/honua-io/honua-server/issues/11154"
-          },
-          {
-            "number": 11256,
-            "title": "fix(publishing): fix schema-drift & editor-tracking field-type bugs and lock extent invariants",
-            "url": "https://github.com/honua-io/honua-server/issues/11256"
           }
         ],
         "label": "cap/editing"
@@ -5459,7 +5449,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 1726,
@@ -5495,11 +5485,6 @@
             "number": 11154,
             "title": "Concurrency: document and test field-level merge for partial updates on every protocol",
             "url": "https://github.com/honua-io/honua-server/issues/11154"
-          },
-          {
-            "number": 11256,
-            "title": "fix(publishing): fix schema-drift & editor-tracking field-type bugs and lock extent invariants",
-            "url": "https://github.com/honua-io/honua-server/issues/11256"
           }
         ],
         "categoryLevel": true,
@@ -5539,11 +5524,6 @@
             "number": 11154,
             "title": "Concurrency: document and test field-level merge for partial updates on every protocol",
             "url": "https://github.com/honua-io/honua-server/issues/11154"
-          },
-          {
-            "number": 11256,
-            "title": "fix(publishing): fix schema-drift & editor-tracking field-type bugs and lock extent invariants",
-            "url": "https://github.com/honua-io/honua-server/issues/11256"
           }
         ],
         "label": "cap/editing"
@@ -18761,7 +18741,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         }
       ],
@@ -18928,7 +18908,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.173979+00:00"
+            "runDate": "2026-12-19T13:02:40.384525+00:00"
           }
         },
         {
@@ -18937,7 +18917,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:50.818245+00:00"
+            "runDate": "2026-12-19T13:04:55.897513+00:00"
           }
         },
         {
@@ -21497,7 +21477,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.594389+00:00"
+            "runDate": "2026-12-19T13:02:40.682441+00:00"
           }
         }
       ],
@@ -21671,7 +21651,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.644398+00:00"
+            "runDate": "2026-12-19T13:02:40.715405+00:00"
           }
         }
       ],
@@ -21830,7 +21810,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.793198+00:00"
+            "runDate": "2026-12-19T13:02:40.778484+00:00"
           }
         }
       ],
@@ -21990,7 +21970,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:21.377Z"
+            "runDate": "2026-12-19T13:03:30.106Z"
           }
         },
         {
@@ -21999,7 +21979,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.308410+00:00"
+            "runDate": "2026-12-19T13:02:40.469147+00:00"
           }
         },
         {
@@ -22008,7 +21988,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:50.818245+00:00"
+            "runDate": "2026-12-19T13:04:55.897513+00:00"
           }
         },
         {
@@ -24437,7 +24417,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.795946+00:00"
+            "runDate": "2026-12-19T13:02:40.780128+00:00"
           }
         }
       ],
@@ -24590,7 +24570,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:46.988204+00:00"
+            "runDate": "2026-12-19T13:02:40.910778+00:00"
           }
         }
       ],
@@ -24897,7 +24877,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:47.127319+00:00"
+            "runDate": "2026-12-19T13:02:40.996998+00:00"
           }
         }
       ],
@@ -25049,8 +25029,8 @@
           "protocol": "odata",
           "freshness": {
             "state": "fresh",
-            "ageDays": 1,
-            "runDate": "2026-12-16T18:56:11Z"
+            "ageDays": 0,
+            "runDate": "2026-12-19T14:09:50Z"
           }
         },
         {
@@ -29580,7 +29560,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:17.631Z"
+            "runDate": "2026-12-19T13:03:26.761Z"
           }
         },
         {
@@ -29588,8 +29568,8 @@
           "protocol": "ogc-features",
           "freshness": {
             "state": "fresh",
-            "ageDays": -1,
-            "runDate": "2026-12-18T13:47:28.419671+00:00"
+            "ageDays": 0,
+            "runDate": "2026-12-19T13:04:06.983459+00:00"
           }
         },
         {
@@ -29598,7 +29578,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:50.818245+00:00"
+            "runDate": "2026-12-19T13:04:55.897513+00:00"
           }
         },
         {
@@ -32052,7 +32032,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:17.420Z"
+            "runDate": "2026-12-19T13:03:26.580Z"
           }
         },
         {
@@ -32061,7 +32041,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         }
       ],
@@ -32208,7 +32188,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:57.893709+00:00"
+            "runDate": "2026-12-19T13:03:26.633455+00:00"
           }
         }
       ],
@@ -32369,7 +32349,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         }
       ],
@@ -32676,7 +32656,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:13.919590+00:00"
+            "runDate": "2026-12-19T13:04:23.721827+00:00"
           }
         }
       ],
@@ -35099,7 +35079,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         }
       ],
@@ -35255,7 +35235,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:28.856Z"
+            "runDate": "2026-12-19T13:03:36.432Z"
           }
         }
       ],
@@ -37693,7 +37673,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:50.818245+00:00"
+            "runDate": "2026-12-19T13:04:55.897513+00:00"
           }
         }
       ],
@@ -40127,7 +40107,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:18.231Z"
+            "runDate": "2026-12-19T13:03:27.291Z"
           }
         },
         {
@@ -40135,8 +40115,8 @@
           "protocol": "wfs",
           "freshness": {
             "state": "fresh",
-            "ageDays": -1,
-            "runDate": "2026-12-18T13:47:28.419945+00:00"
+            "ageDays": 0,
+            "runDate": "2026-12-19T13:04:06.983685+00:00"
           }
         },
         {
@@ -40145,7 +40125,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:50.818245+00:00"
+            "runDate": "2026-12-19T13:04:55.897513+00:00"
           }
         }
       ],
@@ -40308,7 +40288,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:16.820Z"
+            "runDate": "2026-12-19T13:03:26.026Z"
           }
         },
         {
@@ -40317,7 +40297,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         },
         {
@@ -40325,8 +40305,8 @@
           "protocol": "wms",
           "freshness": {
             "state": "fresh",
-            "ageDays": -1,
-            "runDate": "2026-12-18T13:47:28.420679+00:00"
+            "ageDays": 0,
+            "runDate": "2026-12-19T13:04:06.984099+00:00"
           }
         }
       ],
@@ -42763,7 +42743,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:46:15.546Z"
+            "runDate": "2026-12-19T13:03:24.962Z"
           }
         },
         {
@@ -42772,7 +42752,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-18T13:45:41.122Z"
+            "runDate": "2026-12-19T13:04:19.595Z"
           }
         },
         {
@@ -42780,8 +42760,8 @@
           "protocol": "wmts",
           "freshness": {
             "state": "fresh",
-            "ageDays": -1,
-            "runDate": "2026-12-18T13:47:28.420759+00:00"
+            "ageDays": 0,
+            "runDate": "2026-12-19T13:04:06.984143+00:00"
           }
         }
       ],
