@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-20T12:38:20Z",
+  "generatedAt": "2026-12-20T12:40:58Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-20T12:38:06Z",
+      "fetchedAt": "2026-12-20T12:40:41Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:38:06Z",
+      "observedAt": "2026-12-20T12:40:41Z",
       "ageDays": 0,
       "sourceAgeDays": 7,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-20T12:38:06Z",
+      "fetchedAt": "2026-12-20T12:40:42Z",
       "sourceVersion": "cb05178def01@2026-12-19T16:03:23Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:38:06Z",
+      "observedAt": "2026-12-20T12:40:42Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-20T12:38:06Z",
+      "fetchedAt": "2026-12-20T12:40:42Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-20T12:38:07Z",
+      "fetchedAt": "2026-12-20T12:40:42Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:38:07Z",
+      "observedAt": "2026-12-20T12:40:42Z",
       "ageDays": 0,
       "sourceAgeDays": 7,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-20T12:38:07Z",
+      "fetchedAt": "2026-12-20T12:40:43Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:38:07Z",
+      "observedAt": "2026-12-20T12:40:43Z",
       "ageDays": 0,
       "sourceAgeDays": 9,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-20T12:38:08Z",
+      "fetchedAt": "2026-12-20T12:40:44Z",
       "sourceVersion": "3b27b2342478@2026-12-20T10:59:38Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-20T10:59:38Z",
@@ -79,16 +79,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-20T12:38:20Z",
+      "fetchedAt": "2026-12-20T12:40:58Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:38:20Z",
+      "observedAt": "2026-12-20T12:40:58Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-20T12:38:08Z",
+      "fetchedAt": "2026-12-20T12:40:44Z",
       "sourceVersion": "89a64b1d5f72@2026-12-19T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-20T12:38:08Z",
+      "fetchedAt": "2026-12-20T12:40:44Z",
       "sourceVersion": "3b7219999266@2026-12-20T12:35:46Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-20T12:35:46Z",
@@ -1047,23 +1047,11 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
-        "refs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "count": 0,
+        "refs": [],
         "categoryLevel": true,
         "keyRefs": [],
-        "categoryRefs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "categoryRefs": [],
         "label": "cap/alerts"
       }
     },
@@ -1115,23 +1103,11 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
-        "refs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "count": 0,
+        "refs": [],
         "categoryLevel": true,
         "keyRefs": [],
-        "categoryRefs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "categoryRefs": [],
         "label": "cap/alerts"
       }
     },
@@ -1174,23 +1150,11 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
-        "refs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "count": 0,
+        "refs": [],
         "categoryLevel": true,
         "keyRefs": [],
-        "categoryRefs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "categoryRefs": [],
         "label": "cap/alerts"
       }
     },
@@ -1241,23 +1205,11 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
-        "refs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "count": 0,
+        "refs": [],
         "categoryLevel": true,
         "keyRefs": [],
-        "categoryRefs": [
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
-          }
-        ],
+        "categoryRefs": [],
         "label": "cap/alerts"
       }
     },
@@ -45645,7 +45597,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
@@ -45661,11 +45613,6 @@
             "number": 3033,
             "title": "feat: live camera/video feed observations for common-operating-picture workflows",
             "url": "https://github.com/honua-io/honua-server/issues/3033"
-          },
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
           }
         ],
         "categoryLevel": true,
@@ -45685,11 +45632,6 @@
             "number": 3033,
             "title": "feat: live camera/video feed observations for common-operating-picture workflows",
             "url": "https://github.com/honua-io/honua-server/issues/3033"
-          },
-          {
-            "number": 3881,
-            "title": "test(alerts): qualify mutation-to-stream-to-alert handoff with checkpoint failover",
-            "url": "https://github.com/honua-io/honua-server/issues/3881"
           }
         ],
         "label": "cap/streaming"
