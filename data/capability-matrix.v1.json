@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-21T17:42:19Z",
+  "generatedAt": "2026-12-21T20:52:24Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-21T17:42:04Z",
-      "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
+      "fetchedAt": "2026-12-21T20:52:05Z",
+      "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T17:42:04Z",
+      "observedAt": "2026-12-21T20:52:05Z",
       "ageDays": 0,
-      "sourceAgeDays": 9,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-21T17:42:04Z",
-      "sourceVersion": "2e6bdcbfcf98@2026-12-21T17:39:27Z",
+      "fetchedAt": "2026-12-21T20:52:05Z",
+      "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T17:42:04Z",
+      "observedAt": "2026-12-21T20:52:05Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-21T17:42:04Z",
+      "fetchedAt": "2026-12-21T20:52:05Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-21T17:42:04Z",
+      "fetchedAt": "2026-12-21T20:52:06Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T17:42:04Z",
+      "observedAt": "2026-12-21T20:52:06Z",
       "ageDays": 0,
       "sourceAgeDays": 9,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-21T17:42:05Z",
+      "fetchedAt": "2026-12-21T20:52:06Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T17:42:05Z",
+      "observedAt": "2026-12-21T20:52:06Z",
       "ageDays": 0,
       "sourceAgeDays": 10,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-21T17:42:06Z",
+      "fetchedAt": "2026-12-21T20:52:08Z",
       "sourceVersion": "3b27b2342478@2026-12-21T13:11:06Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T13:11:06Z",
@@ -79,16 +79,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-21T17:42:19Z",
+      "fetchedAt": "2026-12-21T20:52:24Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T17:42:19Z",
+      "observedAt": "2026-12-21T20:52:24Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-21T17:42:06Z",
+      "fetchedAt": "2026-12-21T20:52:08Z",
       "sourceVersion": "89a64b1d5f72@2026-12-19T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-21T17:42:06Z",
+      "fetchedAt": "2026-12-21T20:52:08Z",
       "sourceVersion": "1bb028a3f1e5@2026-12-21T15:44:05Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T15:44:05Z",
@@ -330,7 +330,7 @@
       "noSurface": {
         "capability": "ai.agent-operations",
         "reasonCode": "cross-cutting-gate",
-        "reason": "Validation-layer gate applied across several existing MCP/spec routes rather than a distinct route of its own; see ai.spec-apply and ai.grounding for the gated route surfaces.",
+        "reason": "Validation-layer gate applied across several existing MCP/spec routes rather than a distinct route of its own; see ai.spec-apply for the gated route surface.",
         "category": "Ai",
         "edition": "Pro"
       },
@@ -364,7 +364,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 4715,
@@ -375,11 +375,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -409,11 +404,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -470,7 +460,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 4715,
@@ -481,11 +471,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -515,113 +500,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
-          },
-          {
-            "number": 7534,
-            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
-            "url": "https://github.com/honua-io/honua-server/issues/7534"
-          },
-          {
-            "number": 9999,
-            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
-            "url": "https://github.com/honua-io/honua-server/issues/9999"
-          },
-          {
-            "number": 10001,
-            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
-            "url": "https://github.com/honua-io/honua-server/issues/10001"
-          }
-        ],
-        "label": "cap/ai"
-      }
-    },
-    {
-      "key": "ai.grounding",
-      "displayName": "Spec Grounding Mutations",
-      "category": "AI",
-      "edition": "Pro",
-      "entryCount": 2,
-      "provingTestCount": 20,
-      "maturity": {
-        "implemented": 2
-      },
-      "noSurface": null,
-      "cite": [],
-      "parity": [],
-      "esriAssess": [],
-      "interop": [],
-      "geobench": [],
-      "geobenchResults": [],
-      "dr": [],
-      "liveCanary": [],
-      "sdks": {
-        "js": {
-          "status": "producer-missing"
-        },
-        "dotnet": {
-          "status": "not-covered"
-        },
-        "python": {
-          "status": "not-covered"
-        }
-      },
-      "samples": [],
-      "openIssues": {
-        "count": 6,
-        "refs": [
-          {
-            "number": 4715,
-            "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
-            "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
-          },
-          {
-            "number": 7534,
-            "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
-            "url": "https://github.com/honua-io/honua-server/issues/7534"
-          },
-          {
-            "number": 9999,
-            "title": "Epic: Semantic Entity Layer & Vertical App Templates (311, Asset Inspection, Cadastral)",
-            "url": "https://github.com/honua-io/honua-server/issues/9999"
-          },
-          {
-            "number": 10001,
-            "title": "feat(semantic): W2 deterministic semantic query compiler (Entity 360 + spatial buffer joins), REST API, and MCP tools",
-            "url": "https://github.com/honua-io/honua-server/issues/10001"
-          }
-        ],
-        "categoryLevel": true,
-        "keyRefs": [],
-        "categoryRefs": [
-          {
-            "number": 4715,
-            "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
-            "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -687,7 +565,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 4715,
@@ -698,11 +576,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -732,11 +605,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -794,7 +662,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 4715,
@@ -805,11 +673,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -839,11 +702,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -900,7 +758,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 4715,
@@ -911,11 +769,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -945,11 +798,6 @@
             "number": 4716,
             "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
             "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 7534,
@@ -12183,7 +12031,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -12209,11 +12057,6 @@
             "number": 3459,
             "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
             "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 6984,
@@ -12253,11 +12096,6 @@
             "number": 3459,
             "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
             "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 6984,
@@ -16838,7 +16676,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -16864,11 +16702,6 @@
             "number": 3459,
             "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
             "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 6984,
@@ -16908,11 +16741,6 @@
             "number": 3459,
             "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
             "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
-            "number": 4717,
-            "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
-            "url": "https://github.com/honua-io/honua-server/issues/4717"
           },
           {
             "number": 6984,
