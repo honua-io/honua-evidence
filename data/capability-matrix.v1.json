@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-20T12:40:58Z",
+  "generatedAt": "2026-12-21T09:29:47Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-20T12:40:41Z",
+      "fetchedAt": "2026-12-21T09:29:29Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:40:41Z",
+      "observedAt": "2026-12-21T09:29:29Z",
       "ageDays": 0,
-      "sourceAgeDays": 7,
+      "sourceAgeDays": 8,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-20T12:40:42Z",
-      "sourceVersion": "cb05178def01@2026-12-19T16:03:23Z",
+      "fetchedAt": "2026-12-21T09:29:30Z",
+      "sourceVersion": "dad042fa486f@2026-12-21T08:00:42Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:40:42Z",
+      "observedAt": "2026-12-21T09:29:30Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-20T12:40:42Z",
+      "fetchedAt": "2026-12-21T09:29:30Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-20T12:40:42Z",
+      "fetchedAt": "2026-12-21T09:29:31Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:40:42Z",
+      "observedAt": "2026-12-21T09:29:31Z",
       "ageDays": 0,
-      "sourceAgeDays": 7,
+      "sourceAgeDays": 8,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-20T12:40:43Z",
+      "fetchedAt": "2026-12-21T09:29:31Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:40:43Z",
+      "observedAt": "2026-12-21T09:29:31Z",
       "ageDays": 0,
-      "sourceAgeDays": 9,
+      "sourceAgeDays": 10,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-20T12:40:44Z",
+      "fetchedAt": "2026-12-21T09:29:32Z",
       "sourceVersion": "3b27b2342478@2026-12-20T10:59:38Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-20T10:59:38Z",
@@ -79,25 +79,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-20T12:40:58Z",
+      "fetchedAt": "2026-12-21T09:29:47Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-20T12:40:58Z",
+      "observedAt": "2026-12-21T09:29:47Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-20T12:40:44Z",
+      "fetchedAt": "2026-12-21T09:29:34Z",
       "sourceVersion": "89a64b1d5f72@2026-12-19T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T00:00:00Z",
-      "ageDays": 1,
-      "sourceAgeDays": 1,
+      "ageDays": 2,
+      "sourceAgeDays": 2,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-20T12:40:44Z",
+      "fetchedAt": "2026-12-21T09:29:34Z",
       "sourceVersion": "3b7219999266@2026-12-20T12:35:46Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-20T12:35:46Z",
@@ -144,10 +144,10 @@
       "displayName": "Admin Control Plane",
       "category": "ControlPlane",
       "edition": "Community",
-      "entryCount": 421,
-      "provingTestCount": 2212,
+      "entryCount": 433,
+      "provingTestCount": 2283,
       "maturity": {
-        "implemented": 419,
+        "implemented": 431,
         "experimental": 2
       },
       "noSurface": null,
@@ -199,7 +199,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 9,
         "refs": [
           {
             "number": 6221,
@@ -220,11 +220,6 @@
             "number": 6931,
             "title": "feat(admin): read and author publication overrides",
             "url": "https://github.com/honua-io/honua-server/issues/6931"
-          },
-          {
-            "number": 6932,
-            "title": "feat(admin): read and set service settings caps",
-            "url": "https://github.com/honua-io/honua-server/issues/6932"
           },
           {
             "number": 6980,
@@ -274,11 +269,6 @@
             "number": 6931,
             "title": "feat(admin): read and author publication overrides",
             "url": "https://github.com/honua-io/honua-server/issues/6931"
-          },
-          {
-            "number": 6932,
-            "title": "feat(admin): read and set service settings caps",
-            "url": "https://github.com/honua-io/honua-server/issues/6932"
           },
           {
             "number": 6980,
@@ -1413,7 +1403,7 @@
       "category": "Analytics",
       "edition": "Community",
       "entryCount": 13,
-      "provingTestCount": 22,
+      "provingTestCount": 23,
       "maturity": {
         "implemented": 13
       },
@@ -5234,10 +5224,10 @@
       "displayName": "Branch Versioning",
       "category": "Editing",
       "edition": "Pro",
-      "entryCount": 20,
-      "provingTestCount": 97,
+      "entryCount": 23,
+      "provingTestCount": 106,
       "maturity": {
-        "experimental": 20
+        "experimental": 23
       },
       "noSurface": null,
       "cite": [],
@@ -5365,7 +5355,7 @@
       "category": "Editing",
       "edition": "Pro",
       "entryCount": 6,
-      "provingTestCount": 239,
+      "provingTestCount": 251,
       "maturity": {
         "implemented": 6
       },
@@ -5663,10 +5653,10 @@
       "displayName": "Offline/Field Sync",
       "category": "FieldOps",
       "edition": "Pro",
-      "entryCount": 19,
-      "provingTestCount": 228,
+      "entryCount": 20,
+      "provingTestCount": 244,
       "maturity": {
-        "preview": 19
+        "preview": 20
       },
       "noSurface": null,
       "cite": [],
@@ -5894,7 +5884,7 @@
       "category": "Geocoding",
       "edition": "Enterprise",
       "entryCount": 4,
-      "provingTestCount": 26,
+      "provingTestCount": 27,
       "maturity": {
         "implemented": 4
       },
@@ -6012,7 +6002,7 @@
       "category": "Geocoding",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 68,
+      "provingTestCount": 69,
       "maturity": {
         "implemented": 12
       },
@@ -8862,7 +8852,7 @@
       "category": "Identity",
       "edition": "Community",
       "entryCount": 25,
-      "provingTestCount": 136,
+      "provingTestCount": 137,
       "maturity": {
         "implemented": 25
       },
@@ -9054,7 +9044,7 @@
       "category": "Identity",
       "edition": "Enterprise",
       "entryCount": 4,
-      "provingTestCount": 40,
+      "provingTestCount": 42,
       "maturity": {
         "implemented": 4
       },
@@ -9808,7 +9798,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 9,
         "refs": [
           {
             "number": 6221,
@@ -9829,11 +9819,6 @@
             "number": 6931,
             "title": "feat(admin): read and author publication overrides",
             "url": "https://github.com/honua-io/honua-server/issues/6931"
-          },
-          {
-            "number": 6932,
-            "title": "feat(admin): read and set service settings caps",
-            "url": "https://github.com/honua-io/honua-server/issues/6932"
           },
           {
             "number": 6980,
@@ -9883,11 +9868,6 @@
             "number": 6931,
             "title": "feat(admin): read and author publication overrides",
             "url": "https://github.com/honua-io/honua-server/issues/6931"
-          },
-          {
-            "number": 6932,
-            "title": "feat(admin): read and set service settings caps",
-            "url": "https://github.com/honua-io/honua-server/issues/6932"
           },
           {
             "number": 6980,
@@ -17152,7 +17132,7 @@
       "category": "Process",
       "edition": "Community",
       "entryCount": 21,
-      "provingTestCount": 262,
+      "provingTestCount": 264,
       "maturity": {
         "preview": 21
       },
@@ -18868,7 +18848,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 50,
-      "provingTestCount": 778,
+      "provingTestCount": 801,
       "maturity": {
         "implemented": 50
       },
@@ -21628,7 +21608,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 48,
-      "provingTestCount": 175,
+      "provingTestCount": 187,
       "maturity": {
         "implemented": 48
       },
@@ -21946,7 +21926,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 577,
+      "provingTestCount": 589,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -24868,7 +24848,7 @@
       "category": "Serve",
       "edition": "Enterprise",
       "entryCount": 16,
-      "provingTestCount": 68,
+      "provingTestCount": 73,
       "maturity": {
         "implemented": 16
       },
@@ -25021,7 +25001,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 30,
-      "provingTestCount": 297,
+      "provingTestCount": 320,
       "maturity": {
         "implemented": 30
       },
@@ -29551,7 +29531,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 20,
-      "provingTestCount": 495,
+      "provingTestCount": 523,
       "maturity": {
         "implemented": 20
       },
@@ -32348,7 +32328,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 13,
-      "provingTestCount": 85,
+      "provingTestCount": 88,
       "maturity": {
         "implemented": 13
       },
@@ -32663,7 +32643,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 203,
+      "provingTestCount": 206,
       "maturity": {
         "implemented": 11
       },
@@ -35250,7 +35230,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 155,
+      "provingTestCount": 158,
       "maturity": {
         "implemented": 11
       },
@@ -40116,7 +40096,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 241,
+      "provingTestCount": 256,
       "maturity": {
         "implemented": 2
       },
@@ -40310,10 +40290,10 @@
       "displayName": "WMS 1.3",
       "category": "Serve",
       "edition": "Community",
-      "entryCount": 1,
-      "provingTestCount": 41,
+      "entryCount": 2,
+      "provingTestCount": 46,
       "maturity": {
-        "implemented": 1
+        "implemented": 2
       },
       "noSurface": null,
       "cite": [
@@ -42773,10 +42753,10 @@
       "displayName": "WMTS 1.0",
       "category": "Serve",
       "edition": "Community",
-      "entryCount": 1,
-      "provingTestCount": 19,
+      "entryCount": 2,
+      "provingTestCount": 23,
       "maturity": {
-        "preview": 1
+        "preview": 2
       },
       "noSurface": null,
       "cite": [
@@ -45559,7 +45539,7 @@
       "category": "Streaming",
       "edition": "Pro",
       "entryCount": 7,
-      "provingTestCount": 168,
+      "provingTestCount": 175,
       "maturity": {
         "experimental": 7
       },
@@ -45893,7 +45873,7 @@
       "category": "Temporal",
       "edition": "Community",
       "entryCount": 1,
-      "provingTestCount": 20,
+      "provingTestCount": 21,
       "maturity": {
         "implemented": 1
       },
@@ -45992,7 +45972,7 @@
       "category": "Temporal",
       "edition": "Pro",
       "entryCount": 2,
-      "provingTestCount": 23,
+      "provingTestCount": 24,
       "maturity": {
         "implemented": 2
       },
