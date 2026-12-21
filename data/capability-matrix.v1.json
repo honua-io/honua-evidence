@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-21T15:51:32Z",
+  "generatedAt": "2026-12-21T17:40:45Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-21T15:51:15Z",
+      "fetchedAt": "2026-12-21T17:40:27Z",
       "sourceVersion": "7c3a991e9b9d@2026-12-12T13:48:17Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T15:51:15Z",
+      "observedAt": "2026-12-21T17:40:27Z",
       "ageDays": 0,
       "sourceAgeDays": 9,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-21T15:51:15Z",
-      "sourceVersion": "dad042fa486f@2026-12-21T08:00:42Z",
+      "fetchedAt": "2026-12-21T17:40:27Z",
+      "sourceVersion": "2e6bdcbfcf98@2026-12-21T17:39:27Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T15:51:15Z",
+      "observedAt": "2026-12-21T17:40:27Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-21T15:51:16Z",
+      "fetchedAt": "2026-12-21T17:40:27Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-21T15:51:16Z",
+      "fetchedAt": "2026-12-21T17:40:28Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T15:51:16Z",
+      "observedAt": "2026-12-21T17:40:28Z",
       "ageDays": 0,
-      "sourceAgeDays": 8,
+      "sourceAgeDays": 9,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-21T15:51:16Z",
+      "fetchedAt": "2026-12-21T17:40:29Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T15:51:16Z",
+      "observedAt": "2026-12-21T17:40:29Z",
       "ageDays": 0,
       "sourceAgeDays": 10,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-21T15:51:18Z",
+      "fetchedAt": "2026-12-21T17:40:30Z",
       "sourceVersion": "3b27b2342478@2026-12-21T13:11:06Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T13:11:06Z",
@@ -79,16 +79,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-21T15:51:32Z",
+      "fetchedAt": "2026-12-21T17:40:45Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T15:51:32Z",
+      "observedAt": "2026-12-21T17:40:45Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-21T15:51:18Z",
+      "fetchedAt": "2026-12-21T17:40:30Z",
       "sourceVersion": "89a64b1d5f72@2026-12-19T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-19T00:00:00Z",
@@ -97,7 +97,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-21T15:51:18Z",
+      "fetchedAt": "2026-12-21T17:40:30Z",
       "sourceVersion": "1bb028a3f1e5@2026-12-21T15:44:05Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T15:44:05Z",
@@ -125,7 +125,6 @@
     "open-issues: honua-io/honua-server#6914: 'Capability Key(s)' field references unknown capability key 'cap/raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6914: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6978: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#6980: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6982: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6983: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6984: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -133,6 +132,7 @@
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7006: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#7013: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7017: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -145,7 +145,7 @@
       "category": "ControlPlane",
       "edition": "Community",
       "entryCount": 433,
-      "provingTestCount": 2283,
+      "provingTestCount": 2284,
       "maturity": {
         "implemented": 431,
         "experimental": 2
@@ -199,7 +199,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 7,
         "refs": [
           {
             "number": 6221,
@@ -222,11 +222,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/6931"
           },
           {
-            "number": 6980,
-            "title": "feat(limits): persist rate-limit policies and share counters across tasks",
-            "url": "https://github.com/honua-io/honua-server/issues/6980"
-          },
-          {
             "number": 7017,
             "title": "feat(catalog): export the catalog and register a custom CRS",
             "url": "https://github.com/honua-io/honua-server/issues/7017"
@@ -240,11 +235,6 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
-          },
-          {
-            "number": 9720,
-            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
-            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "categoryLevel": true,
@@ -271,11 +261,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/6931"
           },
           {
-            "number": 6980,
-            "title": "feat(limits): persist rate-limit policies and share counters across tasks",
-            "url": "https://github.com/honua-io/honua-server/issues/6980"
-          },
-          {
             "number": 7017,
             "title": "feat(catalog): export the catalog and register a custom CRS",
             "url": "https://github.com/honua-io/honua-server/issues/7017"
@@ -289,11 +274,6 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
-          },
-          {
-            "number": 9720,
-            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
-            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "label": "cap/control-plane"
@@ -9060,7 +9040,7 @@
       "category": "Identity",
       "edition": "Enterprise",
       "entryCount": 4,
-      "provingTestCount": 42,
+      "provingTestCount": 45,
       "maturity": {
         "implemented": 4
       },
@@ -9142,7 +9122,7 @@
       "category": "Identity",
       "edition": "Enterprise",
       "entryCount": 17,
-      "provingTestCount": 40,
+      "provingTestCount": 42,
       "maturity": {
         "implemented": 17
       },
@@ -9356,11 +9336,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9394,6 +9369,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "categoryLevel": true,
@@ -9405,11 +9385,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9443,6 +9418,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "label": "cap/import"
@@ -9493,11 +9473,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9531,6 +9506,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "categoryLevel": true,
@@ -9542,11 +9522,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9580,6 +9555,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "label": "cap/import"
@@ -9630,11 +9610,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9668,6 +9643,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "categoryLevel": true,
@@ -9679,11 +9659,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2445"
           },
           {
-            "number": 2452,
-            "title": "feat(bigquery): BigQuery read-only feature-store provider (REST, Metadata-v2 bindable, predicates, statistics, live lane)",
-            "url": "https://github.com/honua-io/honua-server/issues/2452"
-          },
-          {
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
@@ -9717,6 +9692,11 @@
             "number": 3457,
             "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
             "url": "https://github.com/honua-io/honua-server/issues/3457"
+          },
+          {
+            "number": 3458,
+            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
+            "url": "https://github.com/honua-io/honua-server/issues/3458"
           }
         ],
         "label": "cap/import"
@@ -9814,7 +9794,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 7,
         "refs": [
           {
             "number": 6221,
@@ -9837,11 +9817,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/6931"
           },
           {
-            "number": 6980,
-            "title": "feat(limits): persist rate-limit policies and share counters across tasks",
-            "url": "https://github.com/honua-io/honua-server/issues/6980"
-          },
-          {
             "number": 7017,
             "title": "feat(catalog): export the catalog and register a custom CRS",
             "url": "https://github.com/honua-io/honua-server/issues/7017"
@@ -9855,11 +9830,6 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
-          },
-          {
-            "number": 9720,
-            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
-            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "categoryLevel": true,
@@ -9886,11 +9856,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/6931"
           },
           {
-            "number": 6980,
-            "title": "feat(limits): persist rate-limit policies and share counters across tasks",
-            "url": "https://github.com/honua-io/honua-server/issues/6980"
-          },
-          {
             "number": 7017,
             "title": "feat(catalog): export the catalog and register a custom CRS",
             "url": "https://github.com/honua-io/honua-server/issues/7017"
@@ -9904,11 +9869,6 @@
             "number": 7856,
             "title": "One operation definition feeds API, MCP tool, approval, audit and undo",
             "url": "https://github.com/honua-io/honua-server/issues/7856"
-          },
-          {
-            "number": 9720,
-            "title": "chore(multi-tenancy): add tenant_id scoping to cloud_raster_catalog, IZarrStore, and global honua.* control-plane tables",
-            "url": "https://github.com/honua-io/honua-server/issues/9720"
           }
         ],
         "label": "cap/control-plane"
@@ -12223,7 +12183,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 3099,
@@ -12251,16 +12211,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 4620,
-            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
-            "url": "https://github.com/honua-io/honua-server/issues/4620"
-          },
-          {
-            "number": 4621,
-            "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
-            "url": "https://github.com/honua-io/honua-server/issues/4621"
-          },
-          {
             "number": 4717,
             "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
             "url": "https://github.com/honua-io/honua-server/issues/4717"
@@ -12269,6 +12219,11 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 7013,
+            "title": "feat(ops): record a sampled request log with the layer and the caller",
+            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "categoryLevel": true,
@@ -12300,16 +12255,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 4620,
-            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
-            "url": "https://github.com/honua-io/honua-server/issues/4620"
-          },
-          {
-            "number": 4621,
-            "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
-            "url": "https://github.com/honua-io/honua-server/issues/4621"
-          },
-          {
             "number": 4717,
             "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
             "url": "https://github.com/honua-io/honua-server/issues/4717"
@@ -12318,6 +12263,11 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 7013,
+            "title": "feat(ops): record a sampled request log with the layer and the caller",
+            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "label": "cap/ops"
@@ -16888,7 +16838,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 3099,
@@ -16916,16 +16866,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 4620,
-            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
-            "url": "https://github.com/honua-io/honua-server/issues/4620"
-          },
-          {
-            "number": 4621,
-            "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
-            "url": "https://github.com/honua-io/honua-server/issues/4621"
-          },
-          {
             "number": 4717,
             "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
             "url": "https://github.com/honua-io/honua-server/issues/4717"
@@ -16934,6 +16874,11 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 7013,
+            "title": "feat(ops): record a sampled request log with the layer and the caller",
+            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "categoryLevel": true,
@@ -16965,16 +16910,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3459"
           },
           {
-            "number": 4620,
-            "title": "feat(deploy): extend protection with service SLOs and segmented regression analysis",
-            "url": "https://github.com/honua-io/honua-server/issues/4620"
-          },
-          {
-            "number": 4621,
-            "title": "feat(releases): qualify snapshot restore and compensation for data-changing releases",
-            "url": "https://github.com/honua-io/honua-server/issues/4621"
-          },
-          {
             "number": 4717,
             "title": "operate: per-layer and per-tool agent usage and refusal telemetry",
             "url": "https://github.com/honua-io/honua-server/issues/4717"
@@ -16983,6 +16918,11 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 7013,
+            "title": "feat(ops): record a sampled request log with the layer and the caller",
+            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "label": "cap/ops"
@@ -18106,7 +18046,7 @@
       "category": "Routing",
       "edition": "Pro",
       "entryCount": 34,
-      "provingTestCount": 134,
+      "provingTestCount": 143,
       "maturity": {
         "implemented": 34
       },
@@ -18314,7 +18254,7 @@
       "category": "Scene",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 42,
+      "provingTestCount": 44,
       "maturity": {
         "deferred": 9
       },
@@ -18633,11 +18573,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -18676,17 +18611,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -18725,6 +18660,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -18785,11 +18725,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -18828,17 +18763,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -18877,6 +18812,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -21379,11 +21319,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21422,17 +21357,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21471,6 +21406,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -21553,11 +21493,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21596,17 +21531,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21645,6 +21580,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -21711,11 +21651,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21754,17 +21689,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21803,6 +21738,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -21871,11 +21811,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21914,17 +21849,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -21963,6 +21898,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -21974,7 +21914,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 589,
+      "provingTestCount": 590,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -24335,11 +24275,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24378,17 +24313,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24427,6 +24362,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -24488,11 +24428,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24531,17 +24466,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24580,6 +24515,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -24648,11 +24588,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24691,17 +24626,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24740,6 +24675,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -24801,11 +24741,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24844,17 +24779,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24893,6 +24828,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -24954,11 +24894,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -24997,17 +24932,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -25046,6 +24981,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -27417,11 +27357,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -27460,17 +27395,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -27509,6 +27444,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -27616,11 +27556,6 @@
         ],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -27659,6 +27594,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -29492,11 +29432,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -29535,17 +29470,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -29584,6 +29519,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -31988,11 +31928,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32031,17 +31966,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32080,6 +32015,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -32144,11 +32084,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32187,17 +32122,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32236,6 +32171,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -32297,11 +32237,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32340,17 +32275,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32389,6 +32324,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -32472,11 +32412,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32515,17 +32450,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32564,6 +32499,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -32612,11 +32552,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32655,17 +32590,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -32704,6 +32639,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -35051,11 +34991,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -35094,17 +35029,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -35143,6 +35078,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -35207,11 +35147,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -35250,17 +35185,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -35299,6 +35234,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -37653,11 +37593,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -37696,17 +37631,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -37745,6 +37680,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -40089,11 +40029,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -40132,17 +40067,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -40181,6 +40116,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -40284,11 +40224,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -40327,17 +40262,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -40376,6 +40311,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -42755,11 +42695,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -42798,17 +42733,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -42847,6 +42782,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -45208,11 +45148,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -45251,17 +45186,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -45300,6 +45235,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
@@ -45348,11 +45288,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -45391,17 +45326,17 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 2435,
-            "title": "Promote Federated Query (cross-source) to GA",
-            "url": "https://github.com/honua-io/honua-server/issues/2435"
-          },
-          {
             "number": 3461,
             "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
             "url": "https://github.com/honua-io/honua-server/issues/3461"
@@ -45440,6 +45375,11 @@
             "number": 6983,
             "title": "feat(layers): turn one protocol off on one layer",
             "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
           }
         ],
         "label": "cap/serve"
