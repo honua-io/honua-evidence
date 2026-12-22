@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-22T06:13:21Z",
+  "generatedAt": "2026-12-22T09:28:35Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-22T06:13:06Z",
+      "fetchedAt": "2026-12-22T09:28:12Z",
       "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T06:13:06Z",
+      "observedAt": "2026-12-22T09:28:12Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-22T06:13:06Z",
+      "fetchedAt": "2026-12-22T09:28:13Z",
       "sourceVersion": "39513cdc4d78@2026-12-22T04:22:23Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T06:13:06Z",
+      "observedAt": "2026-12-22T09:28:13Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-22T06:13:07Z",
-      "sourceVersion": null,
-      "status": "missing",
-      "detail": "fetch failed: HTTP Error 404: Not Found"
+      "fetchedAt": "2026-12-22T09:28:14Z",
+      "sourceVersion": "a66bf8bf3d0d@2026-12-22T09:13:16Z",
+      "freshnessBasis": "fetch",
+      "observedAt": "2026-12-22T09:28:14Z",
+      "ageDays": 0,
+      "sourceAgeDays": 0,
+      "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-22T06:13:07Z",
-      "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
+      "fetchedAt": "2026-12-22T09:28:14Z",
+      "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T06:13:07Z",
+      "observedAt": "2026-12-22T09:28:14Z",
       "ageDays": 0,
-      "sourceAgeDays": 9,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-22T06:13:08Z",
+      "fetchedAt": "2026-12-22T09:28:15Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T06:13:08Z",
+      "observedAt": "2026-12-22T09:28:15Z",
       "ageDays": 0,
-      "sourceAgeDays": 10,
+      "sourceAgeDays": 11,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-22T06:13:09Z",
+      "fetchedAt": "2026-12-22T09:28:17Z",
       "sourceVersion": "3b27b2342478@2026-12-21T13:11:06Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T13:11:06Z",
@@ -79,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-22T06:13:21Z",
+      "fetchedAt": "2026-12-22T09:28:35Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T06:13:21Z",
+      "observedAt": "2026-12-22T09:28:35Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-22T06:13:09Z",
+      "fetchedAt": "2026-12-22T09:28:18Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -97,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-22T06:13:09Z",
+      "fetchedAt": "2026-12-22T09:28:18Z",
       "sourceVersion": "1bb028a3f1e5@2026-12-21T15:44:05Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T15:44:05Z",
@@ -171,7 +174,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "createAdminClient"
+          ],
+          "evidence": [
+            "packages/sdk/test/admin-client.test.ts"
+          ],
+          "note": "Service listings."
         },
         "dotnet": {
           "status": "covered",
@@ -290,7 +301,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -334,7 +345,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -439,7 +450,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -531,7 +542,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -636,7 +647,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -733,7 +744,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -833,7 +844,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -888,7 +899,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -940,7 +951,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -991,7 +1002,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -1042,7 +1053,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -1138,7 +1149,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1236,7 +1247,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1328,7 +1339,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1426,7 +1437,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1525,7 +1536,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1617,7 +1628,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1709,7 +1720,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1801,7 +1812,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1898,7 +1909,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -1990,7 +2001,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2092,7 +2103,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2168,7 +2179,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2212,7 +2223,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2256,7 +2267,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2300,7 +2311,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2344,7 +2355,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2388,7 +2399,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2432,7 +2443,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2480,7 +2491,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -2542,7 +2553,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -4791,7 +4802,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -4884,7 +4895,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -4928,7 +4939,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -4972,7 +4983,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -5016,7 +5027,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -5062,7 +5073,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -5186,7 +5197,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "HonuaSource"
+          ],
+          "evidence": [
+            "packages/sdk/test/wire-protocols.test.ts"
+          ],
+          "note": "FeatureServer edits."
         },
         "dotnet": {
           "status": "covered",
@@ -5308,7 +5327,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -5375,7 +5394,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -5475,7 +5494,16 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "createReplica",
+            "syncReplica"
+          ],
+          "evidence": [
+            "packages/sdk/test/replica-downloads.test.ts"
+          ],
+          "note": "Replica creation and synchronization."
         },
         "dotnet": {
           "status": "covered",
@@ -5586,7 +5614,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -5643,7 +5671,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "parseGeoParquetMetadata"
+          ],
+          "evidence": [
+            "packages/sdk/test/geoparquet-v2.test.ts"
+          ],
+          "note": "Metadata parsing."
         },
         "dotnet": {
           "status": "partial",
@@ -5695,7 +5731,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -5761,7 +5797,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -8086,7 +8122,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8157,7 +8193,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8222,7 +8258,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -8318,7 +8354,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -8400,7 +8436,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -8482,7 +8518,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8584,7 +8620,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8677,7 +8713,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8770,7 +8806,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -8863,7 +8899,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -8945,7 +8981,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -9027,7 +9063,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -9257,7 +9293,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -9394,7 +9430,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -9535,7 +9571,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -9579,7 +9615,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -11966,7 +12002,15 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "createAdminClient"
+          ],
+          "evidence": [
+            "packages/sdk/test/admin-client.test.ts"
+          ],
+          "note": "Readiness."
         },
         "dotnet": {
           "status": "not-covered"
@@ -16611,7 +16655,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -16731,7 +16775,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -16801,7 +16845,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -16853,7 +16897,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -16911,7 +16955,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -17111,7 +17155,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -17206,7 +17250,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17250,7 +17294,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17294,7 +17338,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17334,7 +17378,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "registerCogProtocol"
+          ],
+          "evidence": [
+            "packages/sdk/test/cog-protocol.test.ts"
+          ],
+          "note": "COG protocol reader."
         },
         "dotnet": {
           "status": "covered",
@@ -17445,7 +17497,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17527,7 +17579,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "openZarrStore"
+          ],
+          "evidence": [
+            "packages/sdk/test/analytics-and-transports.test.ts"
+          ],
+          "note": "Zarr store reader."
         },
         "dotnet": {
           "status": "covered",
@@ -17658,7 +17718,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17747,7 +17807,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -17845,7 +17905,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "route"
+          ],
+          "evidence": [
+            "packages/sdk/test/round6-subpaths.test.ts"
+          ],
+          "note": "Route requests."
         },
         "dotnet": {
           "status": "covered",
@@ -17915,7 +17983,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -18047,7 +18115,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -18191,7 +18259,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -18323,7 +18391,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -18479,7 +18547,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -20940,7 +21008,17 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "createHonua",
+            "queryAll"
+          ],
+          "evidence": [
+            "packages/sdk/test/wire-protocols.test.ts",
+            "packages/sdk/test/sdk-contract.test.ts"
+          ],
+          "note": "FeatureServer layer queries."
         },
         "dotnet": {
           "status": "covered",
@@ -21231,7 +21309,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -21405,7 +21483,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -21564,7 +21642,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -24027,7 +24105,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -24187,7 +24265,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -24340,7 +24418,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -24488,7 +24566,17 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "callGrpcWebUnary",
+            "queryAll"
+          ],
+          "evidence": [
+            "packages/sdk/test/analytics-and-transports.test.ts",
+            "packages/sdk/test/grpc-web-source.test.ts"
+          ],
+          "note": "Unary gRPC-Web QueryFeatures with paging, count and extent."
         },
         "dotnet": {
           "status": "covered",
@@ -24647,7 +24735,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -27100,7 +27188,17 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "queryODataCollection",
+            "queryAll"
+          ],
+          "evidence": [
+            "packages/sdk/test/analytics-and-transports.test.ts",
+            "packages/sdk/test/sdk-contract.test.ts"
+          ],
+          "note": "OData collection reads with composite keys and exact Int64 identifiers."
         },
         "dotnet": {
           "status": "not-covered"
@@ -27253,7 +27351,15 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "fetchCoverageSubset"
+          ],
+          "evidence": [
+            "packages/sdk/test/analytics-and-transports.test.ts"
+          ],
+          "note": "Coverage subset requests."
         },
         "dotnet": {
           "status": "covered",
@@ -29196,7 +29302,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -31650,7 +31756,15 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "createHonua"
+          ],
+          "evidence": [
+            "packages/sdk/test/remote-page-continuations.test.ts"
+          ],
+          "note": "Collection items and continuation links."
         },
         "dotnet": {
           "status": "covered",
@@ -31843,7 +31957,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -31990,7 +32104,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -32151,7 +32265,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -32316,7 +32430,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -34731,7 +34845,15 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "partial",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "openStaticCatalog"
+          ],
+          "evidence": [
+            "packages/sdk/test/cloud-native.test.ts"
+          ],
+          "note": "Static catalog reads."
         },
         "dotnet": {
           "status": "covered",
@@ -34897,7 +35019,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -37326,7 +37448,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -39782,7 +39904,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -39978,15 +40100,24 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
-        },
-        "dotnet": {
           "status": "partial",
           "sinceVersion": "unreleased",
           "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsClient"
+            "createHonua"
           ],
-          "note": "WFS 2.0 read/query only (GetCapabilitiesAsync, DescribeFeatureTypeAsync, GetFeaturesAsync, hits-only count, auto-paging). No WFS-T Transaction (insert/update/delete) support ships in this SDK."
+          "evidence": [
+            "packages/sdk/test/wire-protocols-wfs.test.ts"
+          ],
+          "note": "WFS reads."
+        },
+        "dotnet": {
+          "status": "covered",
+          "sinceVersion": "unreleased",
+          "entrypoints": [
+            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsClient.GetFeaturesAsync",
+            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsTransactionClient.TransactionAsync",
+            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsTransactionClient.SendRawTransactionAsync"
+          ]
         },
         "python": {
           "status": "covered",
@@ -42434,7 +42565,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -44902,7 +45033,7 @@
       ],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45052,7 +45183,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -45188,7 +45319,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45256,7 +45387,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45322,7 +45453,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45384,7 +45515,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45468,7 +45599,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -45534,7 +45665,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "partial",
@@ -45601,7 +45732,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45678,7 +45809,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -45718,7 +45849,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -45765,7 +45896,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "covered",
@@ -45817,7 +45948,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
@@ -45861,7 +45992,7 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "producer-missing"
+          "status": "not-covered"
         },
         "dotnet": {
           "status": "not-covered"
