@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-22T14:24:53Z",
+  "generatedAt": "2026-12-22T17:56:56Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-22T14:24:38Z",
+      "fetchedAt": "2026-12-22T17:56:36Z",
       "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:38Z",
+      "observedAt": "2026-12-22T17:56:36Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-22T14:24:38Z",
-      "sourceVersion": "f14acf8df596@2026-12-22T09:23:45Z",
+      "fetchedAt": "2026-12-22T17:56:37Z",
+      "sourceVersion": "4c2986776523@2026-12-22T17:29:14Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:38Z",
+      "observedAt": "2026-12-22T17:56:37Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-22T14:24:39Z",
+      "fetchedAt": "2026-12-22T17:56:38Z",
       "sourceVersion": "a66bf8bf3d0d@2026-12-22T09:13:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:39Z",
+      "observedAt": "2026-12-22T17:56:38Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-22T14:24:39Z",
+      "fetchedAt": "2026-12-22T17:56:38Z",
       "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:39Z",
+      "observedAt": "2026-12-22T17:56:38Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-22T14:24:40Z",
+      "fetchedAt": "2026-12-22T17:56:39Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:40Z",
+      "observedAt": "2026-12-22T17:56:39Z",
       "ageDays": 0,
       "sourceAgeDays": 11,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-22T14:24:40Z",
+      "fetchedAt": "2026-12-22T17:56:40Z",
       "sourceVersion": "3b27b2342478@2026-12-22T12:54:48Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-22T12:54:48Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-22T14:24:53Z",
+      "fetchedAt": "2026-12-22T17:56:56Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T14:24:53Z",
+      "observedAt": "2026-12-22T17:56:56Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-22T14:24:41Z",
+      "fetchedAt": "2026-12-22T17:56:41Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-22T14:24:41Z",
+      "fetchedAt": "2026-12-22T17:56:41Z",
       "sourceVersion": "4c7999c90aa3@2026-12-22T14:18:50Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-22T14:18:50Z",
@@ -148,7 +148,7 @@
       "category": "ControlPlane",
       "edition": "Community",
       "entryCount": 434,
-      "provingTestCount": 2326,
+      "provingTestCount": 2330,
       "maturity": {
         "implemented": 432,
         "experimental": 2
@@ -18284,7 +18284,7 @@
       "category": "Scene",
       "edition": "Enterprise",
       "entryCount": 1,
-      "provingTestCount": 12,
+      "provingTestCount": 13,
       "maturity": {
         "experimental": 1
       },
@@ -18577,7 +18577,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         }
       ],
@@ -18744,7 +18744,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.378910+00:00"
+            "runDate": "2026-12-22T14:59:51.810406+00:00"
           }
         },
         {
@@ -18753,7 +18753,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:33.071859+00:00"
+            "runDate": "2026-12-22T14:58:23.284796+00:00"
           }
         },
         {
@@ -21347,7 +21347,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.683741+00:00"
+            "runDate": "2026-12-22T14:59:52.110771+00:00"
           }
         }
       ],
@@ -21500,7 +21500,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 48,
-      "provingTestCount": 187,
+      "provingTestCount": 198,
       "maturity": {
         "implemented": 48
       },
@@ -21521,7 +21521,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.719934+00:00"
+            "runDate": "2026-12-22T14:59:52.146899+00:00"
           }
         }
       ],
@@ -21680,7 +21680,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.825252+00:00"
+            "runDate": "2026-12-22T14:59:52.251774+00:00"
           }
         }
       ],
@@ -21840,7 +21840,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:17.301Z"
+            "runDate": "2026-12-22T14:57:39.997Z"
           }
         },
         {
@@ -21849,7 +21849,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.474775+00:00"
+            "runDate": "2026-12-22T14:59:51.904767+00:00"
           }
         },
         {
@@ -21858,7 +21858,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:33.071859+00:00"
+            "runDate": "2026-12-22T14:58:23.284796+00:00"
           }
         },
         {
@@ -24311,7 +24311,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.827812+00:00"
+            "runDate": "2026-12-22T14:59:52.253841+00:00"
           }
         }
       ],
@@ -24464,7 +24464,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:29.966405+00:00"
+            "runDate": "2026-12-22T14:59:52.384701+00:00"
           }
         }
       ],
@@ -24781,7 +24781,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:30.062657+00:00"
+            "runDate": "2026-12-22T14:59:52.477286+00:00"
           }
         }
       ],
@@ -29506,7 +29506,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:13.717Z"
+            "runDate": "2026-12-22T14:57:36.587Z"
           }
         },
         {
@@ -29514,8 +29514,8 @@
           "protocol": "ogc-features",
           "freshness": {
             "state": "fresh",
-            "ageDays": 0,
-            "runDate": "2026-12-21T16:45:50.595869+00:00"
+            "ageDays": -1,
+            "runDate": "2026-12-22T15:04:18.922185+00:00"
           }
         },
         {
@@ -29524,7 +29524,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:33.071859+00:00"
+            "runDate": "2026-12-22T14:58:23.284796+00:00"
           }
         },
         {
@@ -32010,7 +32010,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:13.493Z"
+            "runDate": "2026-12-22T14:57:36.396Z"
           }
         },
         {
@@ -32019,7 +32019,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         }
       ],
@@ -32166,7 +32166,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:43:26.453057+00:00"
+            "runDate": "2026-12-22T14:57:04.430229+00:00"
           }
         }
       ],
@@ -32327,7 +32327,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         }
       ],
@@ -32634,7 +32634,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:11.174436+00:00"
+            "runDate": "2026-12-22T14:59:33.964297+00:00"
           }
         }
       ],
@@ -35089,7 +35089,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         }
       ],
@@ -35245,7 +35245,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:24.286Z"
+            "runDate": "2026-12-22T14:57:46.319Z"
           }
         }
       ],
@@ -37707,7 +37707,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:33.071859+00:00"
+            "runDate": "2026-12-22T14:58:23.284796+00:00"
           }
         }
       ],
@@ -40128,7 +40128,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 267,
+      "provingTestCount": 269,
       "maturity": {
         "implemented": 2
       },
@@ -40165,7 +40165,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:14.292Z"
+            "runDate": "2026-12-22T14:57:37.120Z"
           }
         },
         {
@@ -40173,8 +40173,8 @@
           "protocol": "wfs",
           "freshness": {
             "state": "fresh",
-            "ageDays": 0,
-            "runDate": "2026-12-21T16:45:50.596187+00:00"
+            "ageDays": -1,
+            "runDate": "2026-12-22T15:04:18.922579+00:00"
           }
         },
         {
@@ -40183,7 +40183,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:33.071859+00:00"
+            "runDate": "2026-12-22T14:58:23.284796+00:00"
           }
         }
       ],
@@ -40355,7 +40355,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:12.898Z"
+            "runDate": "2026-12-22T14:57:35.883Z"
           }
         },
         {
@@ -40364,7 +40364,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         },
         {
@@ -40372,8 +40372,8 @@
           "protocol": "wms",
           "freshness": {
             "state": "fresh",
-            "ageDays": 0,
-            "runDate": "2026-12-21T16:45:50.597086+00:00"
+            "ageDays": -1,
+            "runDate": "2026-12-22T15:04:18.923520+00:00"
           }
         }
       ],
@@ -42834,7 +42834,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:11.778Z"
+            "runDate": "2026-12-22T14:57:34.754Z"
           }
         },
         {
@@ -42843,7 +42843,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-21T16:44:00.755Z"
+            "runDate": "2026-12-22T14:55:47.248Z"
           }
         },
         {
@@ -42851,8 +42851,8 @@
           "protocol": "wmts",
           "freshness": {
             "state": "fresh",
-            "ageDays": 0,
-            "runDate": "2026-12-21T16:45:50.597209+00:00"
+            "ageDays": -1,
+            "runDate": "2026-12-22T15:04:18.923659+00:00"
           }
         }
       ],
@@ -46045,7 +46045,7 @@
       "category": "Temporal",
       "edition": "Pro",
       "entryCount": 2,
-      "provingTestCount": 25,
+      "provingTestCount": 26,
       "maturity": {
         "implemented": 2
       },
