@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-21T23:07:09Z",
+  "generatedAt": "2026-12-22T01:18:13Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,49 +28,49 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-21T23:06:50Z",
+      "fetchedAt": "2026-12-22T01:17:56Z",
       "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T23:06:50Z",
+      "observedAt": "2026-12-22T01:17:56Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-21T23:06:51Z",
-      "sourceVersion": "532e4453ceb0@2026-12-21T22:08:39Z",
+      "fetchedAt": "2026-12-22T01:17:56Z",
+      "sourceVersion": "5458b3ae8b14@2026-12-22T01:14:57Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T23:06:51Z",
+      "observedAt": "2026-12-22T01:17:56Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-21T23:06:51Z",
+      "fetchedAt": "2026-12-22T01:17:56Z",
       "sourceVersion": null,
       "status": "missing",
       "detail": "fetch failed: HTTP Error 404: Not Found"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-21T23:06:52Z",
+      "fetchedAt": "2026-12-22T01:17:57Z",
       "sourceVersion": "0ebe9899ed0b@2026-12-12T16:14:19Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T23:06:52Z",
+      "observedAt": "2026-12-22T01:17:57Z",
       "ageDays": 0,
       "sourceAgeDays": 9,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-21T23:06:52Z",
+      "fetchedAt": "2026-12-22T01:17:57Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T23:06:52Z",
+      "observedAt": "2026-12-22T01:17:57Z",
       "ageDays": 0,
       "sourceAgeDays": 10,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-21T23:06:53Z",
+      "fetchedAt": "2026-12-22T01:17:59Z",
       "sourceVersion": "3b27b2342478@2026-12-21T13:11:06Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T13:11:06Z",
@@ -79,25 +79,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-21T23:07:09Z",
+      "fetchedAt": "2026-12-22T01:18:13Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-21T23:07:09Z",
+      "observedAt": "2026-12-22T01:18:13Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-21T23:06:54Z",
-      "sourceVersion": "89a64b1d5f72@2026-12-19T00:00:00Z",
+      "fetchedAt": "2026-12-22T01:17:59Z",
+      "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-19T00:00:00Z",
-      "ageDays": 2,
-      "sourceAgeDays": 2,
+      "observedAt": "2026-12-21T00:00:00Z",
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-21T23:06:54Z",
+      "fetchedAt": "2026-12-22T01:17:59Z",
       "sourceVersion": "1bb028a3f1e5@2026-12-21T15:44:05Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T15:44:05Z",
@@ -5414,7 +5414,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 7300,
@@ -5430,11 +5430,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7545,
-            "title": "scoped change feed for field devices",
-            "url": "https://github.com/honua-io/honua-server/issues/7545"
           },
           {
             "number": 7546,
@@ -5464,11 +5459,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7545,
-            "title": "scoped change feed for field devices",
-            "url": "https://github.com/honua-io/honua-server/issues/7545"
           },
           {
             "number": 7546,
@@ -5531,7 +5521,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 7300,
@@ -5547,11 +5537,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7545,
-            "title": "scoped change feed for field devices",
-            "url": "https://github.com/honua-io/honua-server/issues/7545"
           },
           {
             "number": 7546,
@@ -5581,11 +5566,6 @@
             "number": 7333,
             "title": "feat: Open311 GeoReport v2 API for public service requests (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/7333"
-          },
-          {
-            "number": 7545,
-            "title": "scoped change feed for field devices",
-            "url": "https://github.com/honua-io/honua-server/issues/7545"
           },
           {
             "number": 7546,
@@ -12031,7 +12011,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -12067,11 +12047,6 @@
             "number": 7013,
             "title": "feat(ops): record a sampled request log with the layer and the caller",
             "url": "https://github.com/honua-io/honua-server/issues/7013"
-          },
-          {
-            "number": 11559,
-            "title": "test(observability): replace 25 ms/capture wall-clock assertion in OpsHealthRollupSamplerTests with deterministic reservoir bounds",
-            "url": "https://github.com/honua-io/honua-server/issues/11559"
           }
         ],
         "categoryLevel": true,
@@ -12111,11 +12086,6 @@
             "number": 7013,
             "title": "feat(ops): record a sampled request log with the layer and the caller",
             "url": "https://github.com/honua-io/honua-server/issues/7013"
-          },
-          {
-            "number": 11559,
-            "title": "test(observability): replace 25 ms/capture wall-clock assertion in OpsHealthRollupSamplerTests with deterministic reservoir bounds",
-            "url": "https://github.com/honua-io/honua-server/issues/11559"
           }
         ],
         "label": "cap/ops"
@@ -16686,7 +16656,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 8,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -16722,11 +16692,6 @@
             "number": 7013,
             "title": "feat(ops): record a sampled request log with the layer and the caller",
             "url": "https://github.com/honua-io/honua-server/issues/7013"
-          },
-          {
-            "number": 11559,
-            "title": "test(observability): replace 25 ms/capture wall-clock assertion in OpsHealthRollupSamplerTests with deterministic reservoir bounds",
-            "url": "https://github.com/honua-io/honua-server/issues/11559"
           }
         ],
         "categoryLevel": true,
@@ -16766,11 +16731,6 @@
             "number": 7013,
             "title": "feat(ops): record a sampled request log with the layer and the caller",
             "url": "https://github.com/honua-io/honua-server/issues/7013"
-          },
-          {
-            "number": 11559,
-            "title": "test(observability): replace 25 ms/capture wall-clock assertion in OpsHealthRollupSamplerTests with deterministic reservoir bounds",
-            "url": "https://github.com/honua-io/honua-server/issues/11559"
           }
         ],
         "label": "cap/ops"
@@ -18539,7 +18499,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         }
       ],
@@ -18706,7 +18666,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.384525+00:00"
+            "runDate": "2026-12-21T16:43:29.378910+00:00"
           }
         },
         {
@@ -18715,7 +18675,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:55.897513+00:00"
+            "runDate": "2026-12-21T16:44:33.071859+00:00"
           }
         },
         {
@@ -21291,7 +21251,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.682441+00:00"
+            "runDate": "2026-12-21T16:43:29.683741+00:00"
           }
         }
       ],
@@ -21465,7 +21425,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.715405+00:00"
+            "runDate": "2026-12-21T16:43:29.719934+00:00"
           }
         }
       ],
@@ -21624,7 +21584,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.778484+00:00"
+            "runDate": "2026-12-21T16:43:29.825252+00:00"
           }
         }
       ],
@@ -21784,7 +21744,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:30.106Z"
+            "runDate": "2026-12-21T16:44:17.301Z"
           }
         },
         {
@@ -21793,7 +21753,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.469147+00:00"
+            "runDate": "2026-12-21T16:43:29.474775+00:00"
           }
         },
         {
@@ -21802,7 +21762,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:55.897513+00:00"
+            "runDate": "2026-12-21T16:44:33.071859+00:00"
           }
         },
         {
@@ -24247,7 +24207,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.780128+00:00"
+            "runDate": "2026-12-21T16:43:29.827812+00:00"
           }
         }
       ],
@@ -24400,7 +24360,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.910778+00:00"
+            "runDate": "2026-12-21T16:43:29.966405+00:00"
           }
         }
       ],
@@ -24707,7 +24667,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:02:40.996998+00:00"
+            "runDate": "2026-12-21T16:43:30.062657+00:00"
           }
         }
       ],
@@ -24860,7 +24820,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T14:09:50Z"
+            "runDate": "2026-12-21T18:12:58Z"
           }
         },
         {
@@ -29406,7 +29366,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:26.761Z"
+            "runDate": "2026-12-21T16:44:13.717Z"
           }
         },
         {
@@ -29415,7 +29375,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:06.983459+00:00"
+            "runDate": "2026-12-21T16:45:50.595869+00:00"
           }
         },
         {
@@ -29424,7 +29384,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:55.897513+00:00"
+            "runDate": "2026-12-21T16:44:33.071859+00:00"
           }
         },
         {
@@ -31894,7 +31854,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:26.580Z"
+            "runDate": "2026-12-21T16:44:13.493Z"
           }
         },
         {
@@ -31903,7 +31863,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         }
       ],
@@ -32050,7 +32010,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:26.633455+00:00"
+            "runDate": "2026-12-21T16:43:26.453057+00:00"
           }
         }
       ],
@@ -32211,7 +32171,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         }
       ],
@@ -32518,7 +32478,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:23.721827+00:00"
+            "runDate": "2026-12-21T16:44:11.174436+00:00"
           }
         }
       ],
@@ -34957,7 +34917,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         }
       ],
@@ -35113,7 +35073,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:36.432Z"
+            "runDate": "2026-12-21T16:44:24.286Z"
           }
         }
       ],
@@ -37567,7 +37527,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:55.897513+00:00"
+            "runDate": "2026-12-21T16:44:33.071859+00:00"
           }
         }
       ],
@@ -40017,7 +39977,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:27.291Z"
+            "runDate": "2026-12-21T16:44:14.292Z"
           }
         },
         {
@@ -40026,7 +39986,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:06.983685+00:00"
+            "runDate": "2026-12-21T16:45:50.596187+00:00"
           }
         },
         {
@@ -40035,7 +39995,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:55.897513+00:00"
+            "runDate": "2026-12-21T16:44:33.071859+00:00"
           }
         }
       ],
@@ -40198,7 +40158,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:26.026Z"
+            "runDate": "2026-12-21T16:44:12.898Z"
           }
         },
         {
@@ -40207,7 +40167,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         },
         {
@@ -40216,7 +40176,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:06.984099+00:00"
+            "runDate": "2026-12-21T16:45:50.597086+00:00"
           }
         }
       ],
@@ -42669,7 +42629,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:03:24.962Z"
+            "runDate": "2026-12-21T16:44:11.778Z"
           }
         },
         {
@@ -42678,7 +42638,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:19.595Z"
+            "runDate": "2026-12-21T16:44:00.755Z"
           }
         },
         {
@@ -42687,7 +42647,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-19T13:04:06.984143+00:00"
+            "runDate": "2026-12-21T16:45:50.597209+00:00"
           }
         }
       ],
@@ -45477,7 +45437,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
@@ -45493,16 +45453,6 @@
             "number": 3033,
             "title": "feat: live camera/video feed observations for common-operating-picture workflows",
             "url": "https://github.com/honua-io/honua-server/issues/3033"
-          },
-          {
-            "number": 11560,
-            "title": "test(streaming): replace fixed 1.5s settle window in OutOfOrder delivery tests with sentinel frame",
-            "url": "https://github.com/honua-io/honua-server/issues/11560"
-          },
-          {
-            "number": 11561,
-            "title": "test(streaming): await connected status frame and match published event in Sse_FreshConnect_DeliversFirstLiveEvent",
-            "url": "https://github.com/honua-io/honua-server/issues/11561"
           }
         ],
         "categoryLevel": true,
@@ -45522,16 +45472,6 @@
             "number": 3033,
             "title": "feat: live camera/video feed observations for common-operating-picture workflows",
             "url": "https://github.com/honua-io/honua-server/issues/3033"
-          },
-          {
-            "number": 11560,
-            "title": "test(streaming): replace fixed 1.5s settle window in OutOfOrder delivery tests with sentinel frame",
-            "url": "https://github.com/honua-io/honua-server/issues/11560"
-          },
-          {
-            "number": 11561,
-            "title": "test(streaming): await connected status frame and match published event in Sse_FreshConnect_DeliversFirstLiveEvent",
-            "url": "https://github.com/honua-io/honua-server/issues/11561"
           }
         ],
         "label": "cap/streaming"
