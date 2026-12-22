@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-22T17:56:56Z",
+  "generatedAt": "2026-12-22T21:40:24Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-22T17:56:36Z",
-      "sourceVersion": "726b77941fa8@2026-12-21T20:51:16Z",
+      "fetchedAt": "2026-12-22T21:40:05Z",
+      "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:36Z",
+      "observedAt": "2026-12-22T21:40:05Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-22T17:56:37Z",
-      "sourceVersion": "4c2986776523@2026-12-22T17:29:14Z",
+      "fetchedAt": "2026-12-22T21:40:05Z",
+      "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:37Z",
+      "observedAt": "2026-12-22T21:40:05Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-22T17:56:38Z",
+      "fetchedAt": "2026-12-22T21:40:06Z",
       "sourceVersion": "a66bf8bf3d0d@2026-12-22T09:13:16Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:38Z",
+      "observedAt": "2026-12-22T21:40:06Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-22T17:56:38Z",
+      "fetchedAt": "2026-12-22T21:40:07Z",
       "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:38Z",
+      "observedAt": "2026-12-22T21:40:07Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-22T17:56:39Z",
+      "fetchedAt": "2026-12-22T21:40:07Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:39Z",
+      "observedAt": "2026-12-22T21:40:07Z",
       "ageDays": 0,
       "sourceAgeDays": 11,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-22T17:56:40Z",
+      "fetchedAt": "2026-12-22T21:40:09Z",
       "sourceVersion": "3b27b2342478@2026-12-22T12:54:48Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-22T12:54:48Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-22T17:56:56Z",
+      "fetchedAt": "2026-12-22T21:40:24Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T17:56:56Z",
+      "observedAt": "2026-12-22T21:40:24Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-22T17:56:41Z",
+      "fetchedAt": "2026-12-22T21:40:09Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-22T17:56:41Z",
+      "fetchedAt": "2026-12-22T21:40:09Z",
       "sourceVersion": "4c7999c90aa3@2026-12-22T14:18:50Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-22T14:18:50Z",
@@ -147,10 +147,10 @@
       "displayName": "Admin Control Plane",
       "category": "ControlPlane",
       "edition": "Community",
-      "entryCount": 434,
-      "provingTestCount": 2330,
+      "entryCount": 438,
+      "provingTestCount": 2375,
       "maturity": {
-        "implemented": 432,
+        "implemented": 436,
         "experimental": 2
       },
       "noSurface": null,
@@ -210,17 +210,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
-          },
-          {
-            "number": 6927,
-            "title": "feat(admin): author layer extrusion and lifecycle status",
-            "url": "https://github.com/honua-io/honua-server/issues/6927"
           },
           {
             "number": 6928,
@@ -250,11 +245,6 @@
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
-          },
-          {
-            "number": 6927,
-            "title": "feat(admin): author layer extrusion and lifecycle status",
-            "url": "https://github.com/honua-io/honua-server/issues/6927"
           },
           {
             "number": 6928,
@@ -5190,7 +5180,7 @@
       "category": "Editing",
       "edition": "Pro",
       "entryCount": 6,
-      "provingTestCount": 252,
+      "provingTestCount": 258,
       "maturity": {
         "implemented": 6
       },
@@ -5387,7 +5377,7 @@
       "category": "FieldOps",
       "edition": "Community",
       "entryCount": 39,
-      "provingTestCount": 192,
+      "provingTestCount": 197,
       "maturity": {
         "implemented": 39
       },
@@ -5487,7 +5477,7 @@
       "category": "FieldOps",
       "edition": "Pro",
       "entryCount": 20,
-      "provingTestCount": 251,
+      "provingTestCount": 261,
       "maturity": {
         "preview": 20
       },
@@ -8982,7 +8972,7 @@
       "category": "Identity",
       "edition": "Enterprise",
       "entryCount": 17,
-      "provingTestCount": 44,
+      "provingTestCount": 47,
       "maturity": {
         "implemented": 17
       },
@@ -9063,10 +9053,10 @@
       "displayName": "File Import",
       "category": "Import",
       "edition": "Community",
-      "entryCount": 85,
-      "provingTestCount": 409,
+      "entryCount": 90,
+      "provingTestCount": 451,
       "maturity": {
-        "implemented": 85
+        "implemented": 90
       },
       "noSurface": null,
       "cite": [],
@@ -9654,17 +9644,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 6,
+        "count": 5,
         "refs": [
           {
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
-          },
-          {
-            "number": 6927,
-            "title": "feat(admin): author layer extrusion and lifecycle status",
-            "url": "https://github.com/honua-io/honua-server/issues/6927"
           },
           {
             "number": 6928,
@@ -9694,11 +9679,6 @@
             "number": 6221,
             "title": "feat(gp): `honua-gp.yaml` descriptor, immutable release lock, `release` command, and admission-time release pinning for Kubernetes Jobs and AWS Batch",
             "url": "https://github.com/honua-io/honua-server/issues/6221"
-          },
-          {
-            "number": 6927,
-            "title": "feat(admin): author layer extrusion and lifecycle status",
-            "url": "https://github.com/honua-io/honua-server/issues/6927"
           },
           {
             "number": 6928,
@@ -17180,7 +17160,7 @@
       "category": "Process",
       "edition": "Community",
       "entryCount": 10,
-      "provingTestCount": 210,
+      "provingTestCount": 211,
       "maturity": {
         "preview": 10
       },
@@ -17604,7 +17584,7 @@
       "category": "Raster",
       "edition": "Pro",
       "entryCount": 14,
-      "provingTestCount": 38,
+      "provingTestCount": 39,
       "maturity": {
         "implemented": 14
       },
@@ -18008,7 +17988,7 @@
       "category": "Scene",
       "edition": "Enterprise",
       "entryCount": 1,
-      "provingTestCount": 7,
+      "provingTestCount": 8,
       "maturity": {
         "experimental": 1
       },
@@ -18140,7 +18120,7 @@
       "category": "Scene",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 44,
+      "provingTestCount": 53,
       "maturity": {
         "deferred": 9
       },
@@ -18284,7 +18264,7 @@
       "category": "Scene",
       "edition": "Enterprise",
       "entryCount": 1,
-      "provingTestCount": 13,
+      "provingTestCount": 15,
       "maturity": {
         "experimental": 1
       },
@@ -18411,14 +18391,146 @@
       }
     },
     {
+      "key": "serve.3d-geovolumes",
+      "displayName": "OGC API - 3D GeoVolumes",
+      "category": "Serve",
+      "edition": "Community",
+      "entryCount": 5,
+      "provingTestCount": 24,
+      "maturity": {
+        "experimental": 5
+      },
+      "noSurface": null,
+      "cite": [],
+      "parity": [],
+      "esriAssess": [],
+      "interop": [],
+      "geobench": [],
+      "geobenchResults": [],
+      "dr": [],
+      "liveCanary": [],
+      "sdks": {
+        "js": {
+          "status": "not-covered"
+        },
+        "dotnet": {
+          "status": "not-covered"
+        },
+        "python": {
+          "status": "not-covered"
+        }
+      },
+      "samples": [],
+      "openIssues": {
+        "count": 9,
+        "refs": [
+          {
+            "number": 3461,
+            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
+            "url": "https://github.com/honua-io/honua-server/issues/3461"
+          },
+          {
+            "number": 3469,
+            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
+            "url": "https://github.com/honua-io/honua-server/issues/3469"
+          },
+          {
+            "number": 3471,
+            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
+            "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 5190,
+            "title": "feat: support one geoid and compound CRS height transform",
+            "url": "https://github.com/honua-io/honua-server/issues/5190"
+          },
+          {
+            "number": 6914,
+            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
+            "url": "https://github.com/honua-io/honua-server/issues/6914"
+          },
+          {
+            "number": 6982,
+            "title": "feat(layers): let a layer stay requestable and leave the catalog",
+            "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
+          }
+        ],
+        "categoryLevel": true,
+        "keyRefs": [],
+        "categoryRefs": [
+          {
+            "number": 3461,
+            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
+            "url": "https://github.com/honua-io/honua-server/issues/3461"
+          },
+          {
+            "number": 3469,
+            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
+            "url": "https://github.com/honua-io/honua-server/issues/3469"
+          },
+          {
+            "number": 3471,
+            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
+            "url": "https://github.com/honua-io/honua-server/issues/3471"
+          },
+          {
+            "number": 4440,
+            "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
+            "url": "https://github.com/honua-io/honua-server/issues/4440"
+          },
+          {
+            "number": 5190,
+            "title": "feat: support one geoid and compound CRS height transform",
+            "url": "https://github.com/honua-io/honua-server/issues/5190"
+          },
+          {
+            "number": 6914,
+            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
+            "url": "https://github.com/honua-io/honua-server/issues/6914"
+          },
+          {
+            "number": 6982,
+            "title": "feat(layers): let a layer stay requestable and leave the catalog",
+            "url": "https://github.com/honua-io/honua-server/issues/6982"
+          },
+          {
+            "number": 6983,
+            "title": "feat(layers): turn one protocol off on one layer",
+            "url": "https://github.com/honua-io/honua-server/issues/6983"
+          },
+          {
+            "number": 7003,
+            "title": "feat(wms): draw labels and icons on GetMap",
+            "url": "https://github.com/honua-io/honua-server/issues/7003"
+          }
+        ],
+        "label": "cap/serve"
+      }
+    },
+    {
       "key": "serve.3d-tiles-scene",
       "displayName": "3D Tiles Scene Serving",
       "category": "Serve",
       "edition": "Community",
-      "entryCount": 15,
-      "provingTestCount": 107,
+      "entryCount": 16,
+      "provingTestCount": 152,
       "maturity": {
-        "experimental": 15
+        "experimental": 16
       },
       "noSurface": null,
       "cite": [],
@@ -18714,7 +18826,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 50,
-      "provingTestCount": 811,
+      "provingTestCount": 820,
       "maturity": {
         "implemented": 50
       },
@@ -21818,7 +21930,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 593,
+      "provingTestCount": 596,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -24766,9 +24878,9 @@
       "category": "Serve",
       "edition": "Enterprise",
       "entryCount": 16,
-      "provingTestCount": 73,
+      "provingTestCount": 77,
       "maturity": {
-        "implemented": 16
+        "experimental": 16
       },
       "noSurface": null,
       "cite": [],
@@ -24919,7 +25031,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 30,
-      "provingTestCount": 318,
+      "provingTestCount": 321,
       "maturity": {
         "implemented": 30
       },
@@ -29483,7 +29595,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 20,
-      "provingTestCount": 526,
+      "provingTestCount": 533,
       "maturity": {
         "implemented": 20
       },
@@ -35229,10 +35341,10 @@
       "displayName": "Vector Tiles (MVT/TileJSON/PMTiles)",
       "category": "Serve",
       "edition": "Community",
-      "entryCount": 11,
-      "provingTestCount": 157,
+      "entryCount": 12,
+      "provingTestCount": 166,
       "maturity": {
-        "implemented": 11
+        "implemented": 12
       },
       "noSurface": null,
       "cite": [],
@@ -40128,7 +40240,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 269,
+      "provingTestCount": 274,
       "maturity": {
         "implemented": 2
       },
@@ -45829,7 +45941,7 @@
       "category": "Styling",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 96,
+      "provingTestCount": 104,
       "maturity": {
         "implemented": 9
       },
