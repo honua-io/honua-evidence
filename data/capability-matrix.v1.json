@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-22T21:40:24Z",
+  "generatedAt": "2026-12-23T12:35:05Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,79 +28,79 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-22T21:40:05Z",
+      "fetchedAt": "2026-12-23T12:34:48Z",
       "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:05Z",
+      "observedAt": "2026-12-23T12:34:48Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-22T21:40:05Z",
+      "fetchedAt": "2026-12-23T12:34:48Z",
       "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:05Z",
+      "observedAt": "2026-12-23T12:34:48Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-22T21:40:06Z",
-      "sourceVersion": "a66bf8bf3d0d@2026-12-22T09:13:16Z",
+      "fetchedAt": "2026-12-23T12:34:49Z",
+      "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:06Z",
+      "observedAt": "2026-12-23T12:34:49Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-22T21:40:07Z",
+      "fetchedAt": "2026-12-23T12:34:50Z",
       "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:07Z",
+      "observedAt": "2026-12-23T12:34:50Z",
       "ageDays": 0,
-      "sourceAgeDays": 0,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-22T21:40:07Z",
+      "fetchedAt": "2026-12-23T12:34:50Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:07Z",
+      "observedAt": "2026-12-23T12:34:50Z",
       "ageDays": 0,
-      "sourceAgeDays": 11,
+      "sourceAgeDays": 12,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-22T21:40:09Z",
-      "sourceVersion": "3b27b2342478@2026-12-22T12:54:48Z",
+      "fetchedAt": "2026-12-23T12:34:51Z",
+      "sourceVersion": "3b27b2342478@2026-12-23T12:29:43Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-22T12:54:48Z",
+      "observedAt": "2026-12-23T12:29:43Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-22T21:40:24Z",
+      "fetchedAt": "2026-12-23T12:35:05Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-22T21:40:24Z",
+      "observedAt": "2026-12-23T12:35:05Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-22T21:40:09Z",
+      "fetchedAt": "2026-12-23T12:34:52Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
-      "ageDays": 1,
-      "sourceAgeDays": 1,
+      "ageDays": 2,
+      "sourceAgeDays": 2,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-22T21:40:09Z",
+      "fetchedAt": "2026-12-23T12:34:52Z",
       "sourceVersion": "4c7999c90aa3@2026-12-22T14:18:50Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-22T14:18:50Z",
@@ -134,6 +134,7 @@
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7006: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#7008: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7013: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -2104,13 +2105,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 2,
         "refs": [
-          {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
           {
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
@@ -2125,11 +2121,6 @@
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
-          {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
           {
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
@@ -9099,7 +9090,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -9113,7 +9104,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -9129,7 +9120,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -9145,7 +9136,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -9159,7 +9150,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -9173,7 +9164,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -9221,9 +9212,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "categoryLevel": true,
@@ -9270,9 +9261,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "label": "cap/import"
@@ -9358,9 +9349,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "categoryLevel": true,
@@ -9407,9 +9398,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "label": "cap/import"
@@ -9495,9 +9486,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "categoryLevel": true,
@@ -9544,9 +9535,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3458,
-            "title": "feat(upload): S3 multipart and resume adapter for canonical upload sessions",
-            "url": "https://github.com/honua-io/honua-server/issues/3458"
+            "number": 3459,
+            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
+            "url": "https://github.com/honua-io/honua-server/issues/3459"
           }
         ],
         "label": "cap/import"
@@ -17928,12 +17919,12 @@
           "status": "partial",
           "sinceVersion": "unreleased",
           "entrypoints": [
-            "route"
+            "createRouter"
           ],
           "evidence": [
-            "packages/sdk/test/round6-subpaths.test.ts"
+            "packages/sdk/test/routing.test.ts"
           ],
-          "note": "Route requests."
+          "note": "Travel-time areas. No route requests."
         },
         "dotnet": {
           "status": "covered",
@@ -18425,11 +18416,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18468,17 +18454,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18517,6 +18503,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -18571,11 +18562,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18614,17 +18600,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18663,6 +18649,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -18723,11 +18714,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18766,17 +18752,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -18815,6 +18801,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -21209,7 +21200,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21223,7 +21214,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21237,7 +21228,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21251,7 +21242,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21265,7 +21256,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21281,7 +21272,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21297,7 +21288,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21313,7 +21304,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -21327,7 +21318,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -21335,11 +21326,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21378,17 +21364,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21427,6 +21413,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -21501,7 +21492,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -21509,11 +21500,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21552,17 +21538,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21601,6 +21587,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -21667,11 +21658,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21710,17 +21696,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21759,6 +21745,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -21827,11 +21818,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21870,17 +21856,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -21919,6 +21905,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -24299,11 +24290,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24342,17 +24328,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24391,6 +24377,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -24452,11 +24443,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24495,17 +24481,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24544,6 +24530,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -24612,11 +24603,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24655,17 +24641,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24704,6 +24690,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -24775,11 +24766,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24818,17 +24804,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24867,6 +24853,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -24928,11 +24919,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -24971,17 +24957,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -25020,6 +25006,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -27401,7 +27392,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -27409,11 +27400,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -27452,17 +27438,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -27501,6 +27487,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -27616,11 +27607,6 @@
         ],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -27659,6 +27645,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -29492,11 +29483,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -29535,17 +29521,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -29584,6 +29570,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -31982,7 +31973,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         },
         {
@@ -31996,7 +31987,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -32004,11 +31995,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32047,17 +32033,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32096,6 +32082,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -32160,11 +32151,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32203,17 +32189,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32252,6 +32238,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -32313,11 +32304,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32356,17 +32342,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32405,6 +32391,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -32480,7 +32471,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -32488,11 +32479,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32531,17 +32517,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32580,6 +32566,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -32628,11 +32619,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32671,17 +32657,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -32720,6 +32706,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -35075,7 +35066,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -35083,11 +35074,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -35126,17 +35112,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -35175,6 +35161,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -35239,11 +35230,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -35282,17 +35268,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -35331,6 +35317,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -37685,7 +37676,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -37693,11 +37684,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -37736,17 +37722,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -37785,6 +37771,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -40137,11 +40128,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -40180,17 +40166,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -40229,6 +40215,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -40341,11 +40332,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -40384,17 +40370,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -40433,6 +40419,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -42812,7 +42803,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-22T12:53:55.323Z"
+            "at": "2026-12-23T12:28:50.442Z"
           }
         }
       ],
@@ -42820,11 +42811,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -42863,17 +42849,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -42912,6 +42898,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -45281,11 +45272,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -45324,17 +45310,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -45373,6 +45359,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
@@ -45421,11 +45412,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -45464,17 +45450,17 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3461,
-            "title": "feat(scene): qualify S3/CDN and protected nested-asset delivery",
-            "url": "https://github.com/honua-io/honua-server/issues/3461"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -45513,6 +45499,11 @@
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
+          },
+          {
+            "number": 7008,
+            "title": "feat(data): publish database views and parameterized SQL",
+            "url": "https://github.com/honua-io/honua-server/issues/7008"
           }
         ],
         "label": "cap/serve"
