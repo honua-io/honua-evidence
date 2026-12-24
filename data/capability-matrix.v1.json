@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-24T06:00:23Z",
+  "generatedAt": "2026-12-24T12:44:08Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,70 +28,70 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-24T06:00:03Z",
+      "fetchedAt": "2026-12-24T12:43:52Z",
       "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:03Z",
+      "observedAt": "2026-12-24T12:43:52Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-24T06:00:04Z",
+      "fetchedAt": "2026-12-24T12:43:53Z",
       "sourceVersion": "6e7855927f65@2026-12-24T05:59:38Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:04Z",
+      "observedAt": "2026-12-24T12:43:53Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-24T06:00:04Z",
+      "fetchedAt": "2026-12-24T12:43:53Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:04Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
-      "status": "fresh"
-    },
-    "sdk-dotnet": {
-      "fetchedAt": "2026-12-24T06:00:05Z",
-      "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:05Z",
+      "observedAt": "2026-12-24T12:43:53Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
+    "sdk-dotnet": {
+      "fetchedAt": "2026-12-24T12:43:53Z",
+      "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
+      "freshnessBasis": "fetch",
+      "observedAt": "2026-12-24T12:43:53Z",
+      "ageDays": 0,
+      "sourceAgeDays": 2,
+      "status": "fresh"
+    },
     "sdk-python": {
-      "fetchedAt": "2026-12-24T06:00:05Z",
+      "fetchedAt": "2026-12-24T12:43:54Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:05Z",
+      "observedAt": "2026-12-24T12:43:54Z",
       "ageDays": 0,
-      "sourceAgeDays": 12,
+      "sourceAgeDays": 13,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-24T06:00:06Z",
-      "sourceVersion": "3b27b2342478@2026-12-23T12:29:43Z",
+      "fetchedAt": "2026-12-24T12:43:55Z",
+      "sourceVersion": "3b27b2342478@2026-12-24T12:41:53Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-23T12:29:43Z",
+      "observedAt": "2026-12-24T12:41:53Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-24T06:00:23Z",
+      "fetchedAt": "2026-12-24T12:44:08Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-24T06:00:23Z",
+      "observedAt": "2026-12-24T12:44:08Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-24T06:00:07Z",
+      "fetchedAt": "2026-12-24T12:43:55Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-24T06:00:07Z",
+      "fetchedAt": "2026-12-24T12:43:55Z",
       "sourceVersion": "fc3b5d2a79f5@2026-12-23T14:02:24Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-23T14:02:24Z",
@@ -1882,12 +1882,17 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
+        "count": 2,
         "refs": [
           {
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
             "url": "https://github.com/honua-io/honua-server/issues/6978"
+          },
+          {
+            "number": 12102,
+            "title": "After an update or rollback the CDN can serve tiles of the other release for up to a day",
+            "url": "https://github.com/honua-io/honua-server/issues/12102"
           }
         ],
         "categoryLevel": true,
@@ -1897,6 +1902,11 @@
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
             "url": "https://github.com/honua-io/honua-server/issues/6978"
+          },
+          {
+            "number": 12102,
+            "title": "After an update or rollback the CDN can serve tiles of the other release for up to a day",
+            "url": "https://github.com/honua-io/honua-server/issues/12102"
           }
         ],
         "label": "cap/caching"
@@ -8843,7 +8853,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -8857,7 +8867,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -8873,7 +8883,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -8889,7 +8899,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -8903,7 +8913,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -8917,7 +8927,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -11781,7 +11791,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -11807,6 +11817,16 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 12100,
+            "title": "A long import or export holds back a rolling update and can make it fail after three hours",
+            "url": "https://github.com/honua-io/honua-server/issues/12100"
+          },
+          {
+            "number": 12101,
+            "title": "Operations notices: unnamed alarms, repeated crash emails, wrong database and Batch ratings, alarms closed while still on",
+            "url": "https://github.com/honua-io/honua-server/issues/12101"
           }
         ],
         "categoryLevel": true,
@@ -11836,6 +11856,16 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 12100,
+            "title": "A long import or export holds back a rolling update and can make it fail after three hours",
+            "url": "https://github.com/honua-io/honua-server/issues/12100"
+          },
+          {
+            "number": 12101,
+            "title": "Operations notices: unnamed alarms, repeated crash emails, wrong database and Batch ratings, alarms closed while still on",
+            "url": "https://github.com/honua-io/honua-server/issues/12101"
           }
         ],
         "label": "cap/ops"
@@ -16438,7 +16468,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 7,
         "refs": [
           {
             "number": 3099,
@@ -16464,6 +16494,16 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 12100,
+            "title": "A long import or export holds back a rolling update and can make it fail after three hours",
+            "url": "https://github.com/honua-io/honua-server/issues/12100"
+          },
+          {
+            "number": 12101,
+            "title": "Operations notices: unnamed alarms, repeated crash emails, wrong database and Batch ratings, alarms closed while still on",
+            "url": "https://github.com/honua-io/honua-server/issues/12101"
           }
         ],
         "categoryLevel": true,
@@ -16493,6 +16533,16 @@
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
+          },
+          {
+            "number": 12100,
+            "title": "A long import or export holds back a rolling update and can make it fail after three hours",
+            "url": "https://github.com/honua-io/honua-server/issues/12100"
+          },
+          {
+            "number": 12101,
+            "title": "Operations notices: unnamed alarms, repeated crash emails, wrong database and Batch ratings, alarms closed while still on",
+            "url": "https://github.com/honua-io/honua-server/issues/12101"
           }
         ],
         "label": "cap/ops"
@@ -20945,7 +20995,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -20959,7 +21009,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -20973,7 +21023,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -20987,7 +21037,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -21001,7 +21051,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -21017,7 +21067,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -21033,7 +21083,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -21049,7 +21099,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -21063,7 +21113,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -21237,7 +21287,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -27153,7 +27203,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -31742,7 +31792,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         },
         {
@@ -31756,7 +31806,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -32240,7 +32290,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -34843,7 +34893,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -37461,7 +37511,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
@@ -42604,7 +42654,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-23T12:28:50.442Z"
+            "at": "2026-12-24T12:40:59.597Z"
           }
         }
       ],
