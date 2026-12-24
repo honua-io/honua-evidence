@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-23T14:13:53Z",
+  "generatedAt": "2026-12-24T06:00:23Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-23T14:13:35Z",
+      "fetchedAt": "2026-12-24T06:00:03Z",
       "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:35Z",
+      "observedAt": "2026-12-24T06:00:03Z",
       "ageDays": 0,
-      "sourceAgeDays": 0,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-23T14:13:36Z",
-      "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
+      "fetchedAt": "2026-12-24T06:00:04Z",
+      "sourceVersion": "6e7855927f65@2026-12-24T05:59:38Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:36Z",
+      "observedAt": "2026-12-24T06:00:04Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-23T14:13:36Z",
+      "fetchedAt": "2026-12-24T06:00:04Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:36Z",
+      "observedAt": "2026-12-24T06:00:04Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-23T14:13:37Z",
+      "fetchedAt": "2026-12-24T06:00:05Z",
       "sourceVersion": "a0f3a367cfab@2026-12-22T09:26:28Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:37Z",
+      "observedAt": "2026-12-24T06:00:05Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-23T14:13:37Z",
+      "fetchedAt": "2026-12-24T06:00:05Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:37Z",
+      "observedAt": "2026-12-24T06:00:05Z",
       "ageDays": 0,
       "sourceAgeDays": 12,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-23T14:13:38Z",
+      "fetchedAt": "2026-12-24T06:00:06Z",
       "sourceVersion": "3b27b2342478@2026-12-23T12:29:43Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-23T12:29:43Z",
@@ -82,25 +82,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-23T14:13:53Z",
+      "fetchedAt": "2026-12-24T06:00:23Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-23T14:13:53Z",
+      "observedAt": "2026-12-24T06:00:23Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-23T14:13:39Z",
+      "fetchedAt": "2026-12-24T06:00:07Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
-      "ageDays": 2,
-      "sourceAgeDays": 2,
+      "ageDays": 3,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-23T14:13:39Z",
+      "fetchedAt": "2026-12-24T06:00:07Z",
       "sourceVersion": "fc3b5d2a79f5@2026-12-23T14:02:24Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-23T14:02:24Z",
@@ -125,19 +125,16 @@
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/discovery' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#6914: 'Capability Key(s)' field references unknown capability key 'cap/raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#6914: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6978: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6982: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6983: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6984: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7006: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7008: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7013: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#7016: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7017: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7534: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
@@ -148,10 +145,10 @@
       "displayName": "Admin Control Plane",
       "category": "ControlPlane",
       "edition": "Community",
-      "entryCount": 438,
-      "provingTestCount": 2375,
+      "entryCount": 439,
+      "provingTestCount": 2405,
       "maturity": {
-        "implemented": 436,
+        "implemented": 437,
         "experimental": 2
       },
       "noSurface": null,
@@ -518,7 +515,7 @@
       "category": "AI",
       "edition": "Community",
       "entryCount": 4,
-      "provingTestCount": 195,
+      "provingTestCount": 199,
       "maturity": {
         "implemented": 4
       },
@@ -1029,7 +1026,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 1,
-      "provingTestCount": 13,
+      "provingTestCount": 14,
       "maturity": {
         "implemented": 1
       },
@@ -1059,22 +1056,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1096,16 +1083,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2437"
           },
           {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -1125,7 +1102,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 1,
-      "provingTestCount": 17,
+      "provingTestCount": 18,
       "maturity": {
         "implemented": 1
       },
@@ -1157,22 +1134,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1192,16 +1159,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1249,22 +1206,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1286,16 +1233,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2437"
           },
           {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -1315,7 +1252,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 1,
-      "provingTestCount": 11,
+      "provingTestCount": 12,
       "maturity": {
         "implemented": 1
       },
@@ -1347,22 +1284,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1384,16 +1311,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2437"
           },
           {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -1413,7 +1330,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 4,
-      "provingTestCount": 39,
+      "provingTestCount": 41,
       "maturity": {
         "implemented": 4
       },
@@ -1446,22 +1363,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1481,16 +1388,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1538,22 +1435,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1573,16 +1460,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1630,22 +1507,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1665,16 +1532,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1722,22 +1579,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1759,16 +1606,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/2437"
           },
           {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
-          },
-          {
             "number": 3469,
             "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
             "url": "https://github.com/honua-io/honua-server/issues/3469"
@@ -1788,7 +1625,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 1,
-      "provingTestCount": 12,
+      "provingTestCount": 13,
       "maturity": {
         "implemented": 1
       },
@@ -1819,22 +1656,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1854,16 +1681,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1911,22 +1728,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -1946,16 +1753,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -2009,22 +1806,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -2044,16 +1831,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -2105,17 +1882,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
           {
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
             "url": "https://github.com/honua-io/honua-server/issues/6978"
-          },
-          {
-            "number": 7006,
-            "title": "feat(tiles): cache classic WMTS and make seed write the tiles it renders",
-            "url": "https://github.com/honua-io/honua-server/issues/7006"
           }
         ],
         "categoryLevel": true,
@@ -2125,11 +1897,6 @@
             "number": 6978,
             "title": "feat(tiles): make the tile-cache byte cap an operator control",
             "url": "https://github.com/honua-io/honua-server/issues/6978"
-          },
-          {
-            "number": 7006,
-            "title": "feat(tiles): cache classic WMTS and make seed write the tiles it renders",
-            "url": "https://github.com/honua-io/honua-server/issues/7006"
           }
         ],
         "label": "cap/caching"
@@ -4817,7 +4584,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 3,
         "refs": [
           {
             "number": 2451,
@@ -4828,11 +4595,6 @@
             "number": 3408,
             "title": "refactor(capabilities): separate definition, effective availability, release maturity, and certification",
             "url": "https://github.com/honua-io/honua-server/issues/3408"
-          },
-          {
-            "number": 3413,
-            "title": "feat(warehouse): credential-free effective source capability and availability contract",
-            "url": "https://github.com/honua-io/honua-server/issues/3413"
           },
           {
             "number": 7091,
@@ -4852,11 +4614,6 @@
             "number": 3408,
             "title": "refactor(capabilities): separate definition, effective availability, release maturity, and certification",
             "url": "https://github.com/honua-io/honua-server/issues/3408"
-          },
-          {
-            "number": 3413,
-            "title": "feat(warehouse): credential-free effective source capability and availability contract",
-            "url": "https://github.com/honua-io/honua-server/issues/3413"
           },
           {
             "number": 7091,
@@ -5179,7 +4936,7 @@
       "category": "Editing",
       "edition": "Pro",
       "entryCount": 6,
-      "provingTestCount": 258,
+      "provingTestCount": 261,
       "maturity": {
         "implemented": 6
       },
@@ -5309,7 +5066,7 @@
       "category": "Enrichment",
       "edition": "Pro",
       "entryCount": 7,
-      "provingTestCount": 39,
+      "provingTestCount": 40,
       "maturity": {
         "implemented": 7
       },
@@ -5476,7 +5233,7 @@
       "category": "FieldOps",
       "edition": "Pro",
       "entryCount": 20,
-      "provingTestCount": 261,
+      "provingTestCount": 270,
       "maturity": {
         "preview": 20
       },
@@ -5831,7 +5588,7 @@
       "category": "Geocoding",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 71,
+      "provingTestCount": 72,
       "maturity": {
         "implemented": 12
       },
@@ -8282,22 +8039,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 3,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -8317,16 +8064,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3250,
-            "title": "Epic: Warehouse providers \u2014 evidence to GA (2027.1); experimental truth-only posture in 2026.1",
-            "url": "https://github.com/honua-io/honua-server/issues/3250"
-          },
-          {
-            "number": 3415,
-            "title": "feat(warehouse): server-authored execution plan and explain contract for governed sources",
-            "url": "https://github.com/honua-io/honua-server/issues/3415"
           },
           {
             "number": 3469,
@@ -8434,7 +8171,7 @@
       "category": "Identity",
       "edition": "Enterprise",
       "entryCount": 13,
-      "provingTestCount": 37,
+      "provingTestCount": 39,
       "maturity": {
         "experimental": 13
       },
@@ -8516,7 +8253,7 @@
       "category": "Identity",
       "edition": "Pro",
       "entryCount": 9,
-      "provingTestCount": 51,
+      "provingTestCount": 52,
       "maturity": {
         "implemented": 9
       },
@@ -9061,7 +8798,7 @@
       "category": "Import",
       "edition": "Community",
       "entryCount": 90,
-      "provingTestCount": 451,
+      "provingTestCount": 454,
       "maturity": {
         "implemented": 90
       },
@@ -9228,9 +8965,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "categoryLevel": true,
@@ -9277,9 +9014,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "label": "cap/import"
@@ -9365,9 +9102,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "categoryLevel": true,
@@ -9414,9 +9151,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "label": "cap/import"
@@ -9502,9 +9239,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "categoryLevel": true,
@@ -9551,9 +9288,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3457"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
           }
         ],
         "label": "cap/import"
@@ -9717,7 +9454,7 @@
       "category": "Ops",
       "edition": "Community",
       "entryCount": 22,
-      "provingTestCount": 107,
+      "provingTestCount": 112,
       "maturity": {
         "implemented": 22
       },
@@ -12044,7 +11781,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 5,
         "refs": [
           {
             "number": 3099,
@@ -12067,19 +11804,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3454"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
-          },
-          {
-            "number": 7013,
-            "title": "feat(ops): record a sampled request log with the layer and the caller",
-            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "categoryLevel": true,
@@ -12106,19 +11833,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3454"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
-          },
-          {
-            "number": 7013,
-            "title": "feat(ops): record a sampled request log with the layer and the caller",
-            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "label": "cap/ops"
@@ -16721,7 +16438,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 7,
+        "count": 5,
         "refs": [
           {
             "number": 3099,
@@ -16744,19 +16461,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3454"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
-          },
-          {
-            "number": 7013,
-            "title": "feat(ops): record a sampled request log with the layer and the caller",
-            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "categoryLevel": true,
@@ -16783,19 +16490,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/3454"
           },
           {
-            "number": 3459,
-            "title": "test(upload): recovery, cleanup, quota, security, and exact-client qualification",
-            "url": "https://github.com/honua-io/honua-server/issues/3459"
-          },
-          {
             "number": 6984,
             "title": "feat(ops): add a time-boxed log-level override",
             "url": "https://github.com/honua-io/honua-server/issues/6984"
-          },
-          {
-            "number": 7013,
-            "title": "feat(ops): record a sampled request log with the layer and the caller",
-            "url": "https://github.com/honua-io/honua-server/issues/7013"
           }
         ],
         "label": "cap/ops"
@@ -16933,7 +16630,7 @@
       "category": "Printing",
       "edition": "Pro",
       "entryCount": 13,
-      "provingTestCount": 30,
+      "provingTestCount": 32,
       "maturity": {
         "implemented": 13
       },
@@ -16985,7 +16682,7 @@
       "category": "Process",
       "edition": "Community",
       "entryCount": 21,
-      "provingTestCount": 264,
+      "provingTestCount": 266,
       "maturity": {
         "preview": 21
       },
@@ -17162,11 +16859,6 @@
         ],
         "categoryRefs": [
           {
-            "number": 3269,
-            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
-            "url": "https://github.com/honua-io/honua-server/issues/3269"
-          },
-          {
             "number": 3276,
             "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/3276"
@@ -17180,6 +16872,11 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
+          },
+          {
+            "number": 3450,
+            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
+            "url": "https://github.com/honua-io/honua-server/issues/3450"
           }
         ],
         "label": "cap/process"
@@ -17229,11 +16926,6 @@
         "count": 4,
         "refs": [
           {
-            "number": 3269,
-            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
-            "url": "https://github.com/honua-io/honua-server/issues/3269"
-          },
-          {
             "number": 3276,
             "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/3276"
@@ -17247,17 +16939,17 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
+          },
+          {
+            "number": 3450,
+            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
+            "url": "https://github.com/honua-io/honua-server/issues/3450"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3269,
-            "title": "feat(mcp): implement geospatial-mcp analysis-profile verbs over IGeoprocessingJobService",
-            "url": "https://github.com/honua-io/honua-server/issues/3269"
-          },
-          {
             "number": 3276,
             "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
             "url": "https://github.com/honua-io/honua-server/issues/3276"
@@ -17271,6 +16963,11 @@
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
+          },
+          {
+            "number": 3450,
+            "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
+            "url": "https://github.com/honua-io/honua-server/issues/3450"
           }
         ],
         "label": "cap/process"
@@ -17615,7 +17312,7 @@
       "category": "Raster",
       "edition": "Pro",
       "entryCount": 14,
-      "provingTestCount": 39,
+      "provingTestCount": 44,
       "maturity": {
         "implemented": 14
       },
@@ -17935,7 +17632,7 @@
       "category": "Routing",
       "edition": "Pro",
       "entryCount": 34,
-      "provingTestCount": 147,
+      "provingTestCount": 148,
       "maturity": {
         "implemented": 34
       },
@@ -18476,11 +18173,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18499,6 +18191,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -18525,11 +18222,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18548,6 +18240,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -18622,11 +18319,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18645,6 +18337,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -18671,11 +18368,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18694,6 +18386,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -18720,7 +18417,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         }
       ],
@@ -18774,11 +18471,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18797,6 +18489,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -18823,11 +18520,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -18846,6 +18538,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -18857,7 +18554,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 50,
-      "provingTestCount": 820,
+      "provingTestCount": 846,
       "maturity": {
         "implemented": 50
       },
@@ -18887,7 +18584,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:51.810406+00:00"
+            "runDate": "2026-12-23T14:51:17.826833+00:00"
           }
         },
         {
@@ -18896,7 +18593,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:58:23.284796+00:00"
+            "runDate": "2026-12-23T14:50:22.885965+00:00"
           }
         },
         {
@@ -21394,11 +21091,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21417,6 +21109,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -21443,11 +21140,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21466,6 +21158,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -21498,7 +21195,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.110771+00:00"
+            "runDate": "2026-12-23T14:51:18.229915+00:00"
           }
         }
       ],
@@ -21568,11 +21265,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21591,6 +21283,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -21617,11 +21314,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21640,6 +21332,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -21672,7 +21369,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.146899+00:00"
+            "runDate": "2026-12-23T14:51:18.276950+00:00"
           }
         }
       ],
@@ -21726,11 +21423,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21749,6 +21441,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -21775,11 +21472,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21798,6 +21490,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -21809,7 +21506,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 143,
-      "provingTestCount": 501,
+      "provingTestCount": 502,
       "maturity": {
         "implemented": 139,
         "preview": 4
@@ -21831,7 +21528,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.251774+00:00"
+            "runDate": "2026-12-23T14:51:18.377020+00:00"
           }
         }
       ],
@@ -21886,11 +21583,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21909,6 +21601,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -21935,11 +21632,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -21958,6 +21650,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -21969,7 +21666,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 596,
+      "provingTestCount": 602,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -21991,7 +21688,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:39.997Z"
+            "runDate": "2026-12-23T14:51:35.242Z"
           }
         },
         {
@@ -22000,7 +21697,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:51.904767+00:00"
+            "runDate": "2026-12-23T14:51:17.947868+00:00"
           }
         },
         {
@@ -22009,7 +21706,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:58:23.284796+00:00"
+            "runDate": "2026-12-23T14:50:22.885965+00:00"
           }
         },
         {
@@ -24366,11 +24063,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24389,6 +24081,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -24415,11 +24112,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24438,6 +24130,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -24449,7 +24146,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 21,
-      "provingTestCount": 146,
+      "provingTestCount": 147,
       "maturity": {
         "implemented": 21
       },
@@ -24470,7 +24167,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.253841+00:00"
+            "runDate": "2026-12-23T14:51:18.380336+00:00"
           }
         }
       ],
@@ -24519,11 +24216,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24542,6 +24234,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -24568,11 +24265,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24591,6 +24283,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -24602,7 +24299,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 64,
+      "provingTestCount": 65,
       "maturity": {
         "implemented": 9
       },
@@ -24623,7 +24320,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.384701+00:00"
+            "runDate": "2026-12-23T14:51:18.559558+00:00"
           }
         }
       ],
@@ -24679,11 +24376,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24702,6 +24394,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -24728,11 +24425,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24751,6 +24443,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -24842,11 +24539,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24865,6 +24557,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -24891,11 +24588,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -24914,6 +24606,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -24940,7 +24637,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:52.477286+00:00"
+            "runDate": "2026-12-23T14:51:18.694181+00:00"
           }
         }
       ],
@@ -24995,11 +24692,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -25018,6 +24710,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -25044,11 +24741,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -25067,6 +24759,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -25078,7 +24775,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 30,
-      "provingTestCount": 321,
+      "provingTestCount": 327,
       "maturity": {
         "implemented": 30
       },
@@ -25091,9 +24788,9 @@
           "clientLane": "cli",
           "protocol": "odata",
           "freshness": {
-            "state": "fresh",
-            "ageDays": 0,
-            "runDate": "2026-12-21T18:12:58Z"
+            "state": "unknown",
+            "ageDays": null,
+            "runDate": null
           }
         },
         {
@@ -27484,11 +27181,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -27507,6 +27199,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -27533,11 +27230,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -27556,6 +27248,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -27691,11 +27388,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -27714,6 +27406,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -29567,11 +29264,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -29590,6 +29282,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -29616,11 +29313,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -29639,6 +29331,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -29650,7 +29347,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 20,
-      "provingTestCount": 533,
+      "provingTestCount": 549,
       "maturity": {
         "implemented": 20
       },
@@ -29673,7 +29370,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:36.587Z"
+            "runDate": "2026-12-23T14:51:31.260Z"
           }
         },
         {
@@ -29682,7 +29379,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": -1,
-            "runDate": "2026-12-22T15:04:18.922185+00:00"
+            "runDate": "2026-12-23T14:52:40.646686+00:00"
           }
         },
         {
@@ -29691,7 +29388,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:58:23.284796+00:00"
+            "runDate": "2026-12-23T14:50:22.885965+00:00"
           }
         },
         {
@@ -32087,11 +31784,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32110,6 +31802,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -32136,11 +31833,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32159,6 +31851,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -32170,7 +31867,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 162,
+      "provingTestCount": 168,
       "maturity": {
         "implemented": 12
       },
@@ -32185,7 +31882,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:36.396Z"
+            "runDate": "2026-12-23T14:51:31.000Z"
           }
         },
         {
@@ -32194,7 +31891,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         }
       ],
@@ -32243,11 +31940,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32266,6 +31958,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -32292,11 +31989,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32315,6 +32007,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -32341,7 +32038,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:04.430229+00:00"
+            "runDate": "2026-12-23T14:49:13.491855+00:00"
           }
         }
       ],
@@ -32396,11 +32093,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32419,6 +32111,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -32445,11 +32142,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32468,6 +32160,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -32479,7 +32176,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 13,
-      "provingTestCount": 97,
+      "provingTestCount": 99,
       "maturity": {
         "implemented": 13
       },
@@ -32502,7 +32199,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         }
       ],
@@ -32571,11 +32268,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32594,6 +32286,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -32620,11 +32317,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32643,6 +32335,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -32711,11 +32408,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32734,6 +32426,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -32760,11 +32457,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -32783,6 +32475,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -32794,7 +32491,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 206,
+      "provingTestCount": 209,
       "maturity": {
         "implemented": 11
       },
@@ -32809,7 +32506,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:59:33.964297+00:00"
+            "runDate": "2026-12-23T14:49:16.458522+00:00"
           }
         }
       ],
@@ -35174,11 +34871,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -35197,6 +34889,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -35223,11 +34920,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -35246,6 +34938,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -35272,7 +34969,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         }
       ],
@@ -35330,11 +35027,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -35353,6 +35045,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -35379,11 +35076,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -35402,6 +35094,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -35413,7 +35110,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 166,
+      "provingTestCount": 174,
       "maturity": {
         "implemented": 12
       },
@@ -35428,7 +35125,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:46.319Z"
+            "runDate": "2026-12-23T14:51:43.130Z"
           }
         }
       ],
@@ -37792,11 +37489,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -37815,6 +37507,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -37841,11 +37538,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -37864,6 +37556,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -37898,7 +37595,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:58:23.284796+00:00"
+            "runDate": "2026-12-23T14:50:22.885965+00:00"
           }
         }
       ],
@@ -40244,11 +39941,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -40267,6 +39959,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -40293,11 +39990,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -40316,6 +40008,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -40327,7 +40024,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 274,
+      "provingTestCount": 285,
       "maturity": {
         "implemented": 2
       },
@@ -40364,7 +40061,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:37.120Z"
+            "runDate": "2026-12-23T14:51:31.971Z"
           }
         },
         {
@@ -40373,7 +40070,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": -1,
-            "runDate": "2026-12-22T15:04:18.922579+00:00"
+            "runDate": "2026-12-23T14:52:40.647012+00:00"
           }
         },
         {
@@ -40382,7 +40079,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:58:23.284796+00:00"
+            "runDate": "2026-12-23T14:50:22.885965+00:00"
           }
         }
       ],
@@ -40448,11 +40145,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -40471,6 +40163,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -40497,11 +40194,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -40520,6 +40212,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -40554,7 +40251,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:35.883Z"
+            "runDate": "2026-12-23T14:51:30.313Z"
           }
         },
         {
@@ -40563,7 +40260,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         },
         {
@@ -40572,7 +40269,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": -1,
-            "runDate": "2026-12-22T15:04:18.923520+00:00"
+            "runDate": "2026-12-23T14:52:40.647915+00:00"
           }
         }
       ],
@@ -42935,11 +42632,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -42958,6 +42650,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -42984,11 +42681,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -43007,6 +42699,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -43018,7 +42715,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 26,
+      "provingTestCount": 27,
       "maturity": {
         "preview": 2
       },
@@ -43041,7 +42738,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:57:34.754Z"
+            "runDate": "2026-12-23T14:51:28.956Z"
           }
         },
         {
@@ -43050,7 +42747,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-22T14:55:47.248Z"
+            "runDate": "2026-12-23T14:49:46.034Z"
           }
         },
         {
@@ -43059,7 +42756,7 @@
           "freshness": {
             "state": "fresh",
             "ageDays": -1,
-            "runDate": "2026-12-22T15:04:18.923659+00:00"
+            "runDate": "2026-12-23T14:52:40.648017+00:00"
           }
         }
       ],
@@ -45404,11 +45101,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -45427,6 +45119,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -45453,11 +45150,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -45476,6 +45168,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -45544,11 +45241,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -45567,6 +45259,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "categoryLevel": true,
@@ -45593,11 +45290,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/5190"
           },
           {
-            "number": 6914,
-            "title": "feat(tiles): built-in OGC 2D tile matrix set catalogue (opt-in)",
-            "url": "https://github.com/honua-io/honua-server/issues/6914"
-          },
-          {
             "number": 6982,
             "title": "feat(layers): let a layer stay requestable and leave the catalog",
             "url": "https://github.com/honua-io/honua-server/issues/6982"
@@ -45616,6 +45308,11 @@
             "number": 7008,
             "title": "feat(data): publish database views and parameterized SQL",
             "url": "https://github.com/honua-io/honua-server/issues/7008"
+          },
+          {
+            "number": 7016,
+            "title": "feat(i18n): select service text with the request language",
+            "url": "https://github.com/honua-io/honua-server/issues/7016"
           }
         ],
         "label": "cap/serve"
@@ -45911,7 +45608,7 @@
       "category": "Styling",
       "edition": "Pro",
       "entryCount": 2,
-      "provingTestCount": 28,
+      "provingTestCount": 29,
       "maturity": {
         "implemented": 2
       },
