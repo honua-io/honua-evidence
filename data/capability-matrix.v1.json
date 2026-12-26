@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-26T13:26:21Z",
+  "generatedAt": "2026-12-26T13:30:00Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,43 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-26T13:25:59Z",
+      "fetchedAt": "2026-12-26T13:29:41Z",
       "sourceVersion": "0c1b7ab39585@2026-12-22T21:30:43Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:25:59Z",
+      "observedAt": "2026-12-26T13:29:41Z",
       "ageDays": 0,
       "sourceAgeDays": 3,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-26T13:25:59Z",
+      "fetchedAt": "2026-12-26T13:29:41Z",
       "sourceVersion": "e65ed850ae79@2026-12-24T23:04:12Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:25:59Z",
+      "observedAt": "2026-12-26T13:29:41Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-26T13:26:00Z",
-      "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:26:00Z",
-      "ageDays": 0,
-      "sourceAgeDays": 3,
-      "status": "fresh"
+      "fetchedAt": "2026-12-26T13:29:41Z",
+      "sourceVersion": null,
+      "status": "missing",
+      "detail": "fetch failed: HTTP Error 503: Backend.max_conn reached"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-26T13:26:00Z",
-      "sourceVersion": "3a3fc6747488@2026-12-24T18:39:48Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:26:00Z",
-      "ageDays": 0,
-      "sourceAgeDays": 1,
-      "status": "fresh"
+      "fetchedAt": "2026-12-26T13:29:41Z",
+      "sourceVersion": null,
+      "status": "missing",
+      "detail": "fetch failed: HTTP Error 503: Backend.max_conn reached"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-26T13:26:01Z",
-      "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:26:01Z",
-      "ageDays": 0,
-      "sourceAgeDays": 15,
-      "status": "fresh"
+      "fetchedAt": "2026-12-26T13:29:41Z",
+      "sourceVersion": null,
+      "status": "missing",
+      "detail": "fetch failed: HTTP Error 503: Backend.max_conn reached"
     },
     "samples": {
-      "fetchedAt": "2026-12-26T13:26:02Z",
+      "fetchedAt": "2026-12-26T13:29:43Z",
       "sourceVersion": "3b27b2342478@2026-12-26T11:53:18Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-26T11:53:18Z",
@@ -82,16 +73,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-26T13:26:21Z",
+      "fetchedAt": "2026-12-26T13:30:00Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-26T13:26:21Z",
+      "observedAt": "2026-12-26T13:30:00Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-26T13:26:03Z",
+      "fetchedAt": "2026-12-26T13:29:43Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +91,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-26T13:26:03Z",
+      "fetchedAt": "2026-12-26T13:29:43Z",
       "sourceVersion": "f11e7f57ba2a@2026-12-26T13:25:26Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-26T13:25:26Z",
@@ -172,38 +163,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createAdminClient"
-          ],
-          "evidence": [
-            "packages/sdk/test/admin-client.test.ts"
-          ],
-          "note": "Service listings."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminConnectionsClient",
-            "Honua.Sdk.Admin.IHonuaAdminServicesClient",
-            "Honua.Sdk.Admin.IHonuaAdminUsersClient",
-            "Honua.Sdk.Admin.IHonuaAdminRolesClient",
-            "Honua.Sdk.Admin.IHonuaAdminConfigClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AsyncHonuaAdminClient",
-            "honua_admin.HonuaAdminClient",
-            "honua_admin.SchedulesClient",
-            "honua_admin.AsyncSchedulesClient",
-            "honua_admin.raw.AsyncRawAdminClient",
-            "honua_admin.raw.RawAdminClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -289,13 +255,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -333,22 +299,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.agent_tools.ToolRegistry",
-            "honua_sdk.agent_tools.HonuaAgentToolkit",
-            "honua_sdk.agent_tools.AgentSafetyPolicy",
-            "honua_sdk.agent_tools.adapters.to_langchain_tools",
-            "honua_sdk.agent_tools.adapters.to_pydantic_ai_tools"
-          ],
-          "note": "Covers client-side governed agent tool schemas, safety policy guardrails, read-only/approval checks, and LangChain/PydanticAI/MCP adapters. Server-side spec apply and natural-language grounding endpoints are not wrapped."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -438,13 +395,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -530,26 +487,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.AI.HonuaAgentToolkit",
-            "Honua.Sdk.AI.Tools.HonuaAgentToolRegistry",
-            "Honua.Sdk.AI.Mcp.IHonuaMcpClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.agent_tools.ToolRegistry.to_mcp_tools",
-            "honua_sdk.agent_tools.adapters.create_mcp_tool_handlers",
-            "honua_sdk.agent_tools.adapters.register_mcp_tools"
-          ],
-          "note": "Covers MCP tool descriptor generation and mounting governed discovery/query tools onto FastMCP or mcp.server.Server instances. A standalone MCP HTTP/SSE client is not yet exposed."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -635,18 +579,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Spec.IHonuaSpecClient.ApplyAsync",
-            "Honua.Sdk.Spec.IHonuaSpecClient.CancelAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -732,17 +671,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Spec.IHonuaSpecClient.GetArtifactAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -832,24 +767,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminAlertsClient"
-          ],
-          "note": "Same generic AlertRuleRequest.TriggerType/Channels passthrough as alerts.threshold; no dwell-duration-specific typed fields or client-side dwell evaluation ships in this SDK."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AlertsClient.create_rule",
-            "honua_admin.AsyncAlertsClient.create_rule",
-            "honua_admin.AlertRuleRequest"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -887,25 +811,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminAlertsClient"
-          ],
-          "note": "Alert-zone CRUD (ListAlertZonesAsync/CreateAlertZoneAsync/etc.) plus generic rule CRUD supports configuring enter/exit zones, but TriggerType remains an opaque string -- the SDK has no typed enter-exit request shape or client-side geofence evaluation for alerting."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AlertsClient.create_zone",
-            "honua_admin.AlertsClient.create_rule",
-            "honua_admin.AsyncAlertsClient.create_zone",
-            "honua_admin.AsyncAlertsClient.create_rule"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -939,20 +851,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AlertsClient",
-            "honua_admin.AsyncAlertsClient",
-            "honua_admin.HonuaAdminClient.alerts",
-            "honua_admin.AsyncHonuaAdminClient.alerts"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -990,24 +895,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminAlertsClient"
-          ],
-          "note": "Generic alert-rule CRUD (CreateAlertRuleAsync/UpdateAlertRuleAsync) passes AlertRuleRequest.TriggerType and Channels through as opaque strings. The SDK ships no typed threshold-specific request/response shape and does not validate threshold semantics client-side."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AlertsClient.create_rule",
-            "honua_admin.AsyncAlertsClient.create_rule",
-            "honua_admin.AlertRuleRequest"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1041,17 +935,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Processes.HonuaGeoprocessingFluentExtensions.BufferAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1117,19 +1007,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geoprocessing.HonuaGeoprocessing.cluster",
-            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.cluster"
-          ],
-          "note": "Managed OGC API Processes clustering (analytics.cluster-managed); FeatureServer clustering not wrapped."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1195,13 +1079,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1267,19 +1151,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geoprocessing.HonuaGeoprocessing.density",
-            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.density"
-          ],
-          "note": "Managed OGC API Processes density binning (analytics.density-managed); FeatureServer density not wrapped."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1345,20 +1223,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.ogc.HonuaOgcFeatures.h3",
-            "honua_sdk.ogc.AsyncHonuaOgcFeatures.h3",
-            "honua_sdk.protocols.GeoServicesFeatureServerClient.query_h3",
-            "honua_sdk.protocols.AsyncGeoServicesFeatureServerClient.query_h3"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1424,13 +1295,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1496,13 +1367,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1568,13 +1439,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1640,18 +1511,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geoprocessing.HonuaGeoprocessing.spatial_join",
-            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.spatial_join"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1717,13 +1583,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1789,19 +1655,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geoprocessing.HonuaGeoprocessing.viewshed",
-            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing.viewshed"
-          ],
-          "note": "OGC API Processes surface.viewshed DEM visibility; scene elevation viewshed endpoint is separate."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1871,13 +1731,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1927,13 +1787,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -1971,13 +1831,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2015,13 +1875,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2059,13 +1919,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2103,13 +1963,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2147,13 +2007,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2191,21 +2051,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.WebhookChannelsClient",
-            "honua_admin.AsyncWebhookChannelsClient",
-            "honua_admin.WebhookDestinationConfig",
-            "honua_admin.HonuaAdminClient.webhooks",
-            "honua_admin.AsyncHonuaAdminClient.webhooks"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2239,13 +2091,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -2301,13 +2153,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4590,20 +4442,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.AsyncHonuaClient.capabilities",
-            "honua_admin.AsyncHonuaAdminClient.get_capabilities",
-            "honua_admin.AsyncHonuaAdminClient.get_capability_flags",
-            "honua_admin.AsyncHonuaAdminClient.check_compatibility"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4673,13 +4518,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4717,13 +4562,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4761,13 +4606,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4805,13 +4650,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4851,25 +4696,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.VersionManagement.IHonuaVersionManagementClient",
-            "Honua.Sdk.GeoServices.VersionManagement.HonuaVersionManagementClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.VersionManagementClient",
-            "honua_sdk.protocols.AsyncVersionManagementClient",
-            "honua_sdk.HonuaClient.version_management",
-            "honua_sdk.AsyncHonuaClient.version_management"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -4975,31 +4808,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "HonuaSource"
-          ],
-          "evidence": [
-            "packages/sdk/test/wire-protocols.test.ts"
-          ],
-          "note": "FeatureServer edits."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.FeatureServer.IHonuaFeatureServerEditClient.ApplyEditsAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesFeatureServerClient.apply_edits",
-            "honua_sdk.AsyncHonuaClient.apply_edits",
-            "honua_sdk.AsyncHonuaClient.apply_edits_result"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5105,18 +4920,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Abstractions.Data.IHonuaEnrichmentDataClient"
-          ],
-          "note": "Honua.Sdk.Abstractions ships IHonuaEnrichmentDataClient as a provider-neutral contract (GetEnrichmentMetadataAsync/EnrichAsync), but this SDK contains no concrete HTTP-backed implementation of it -- no HonuaEnrichmentDataClient class exists in src/ yet."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5172,21 +4982,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Field.Forms.FormValidator",
-            "Honua.Sdk.Field.Forms.FieldFormSchemaMapper",
-            "Honua.Sdk.Field.Forms.CalculatedFieldEvaluator",
-            "Honua.Sdk.Field.Records.RecordWorkflow",
-            "Honua.Sdk.Field.Records.DuplicateDetector"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5272,37 +5074,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createReplica",
-            "syncReplica"
-          ],
-          "evidence": [
-            "packages/sdk/test/replica-downloads.test.ts"
-          ],
-          "note": "Replica creation and synchronization."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Offline.OfflineSyncEngine",
-            "Honua.Sdk.Offline.OfflineDownloadPlanner",
-            "Honua.Sdk.Offline.ReplicaSyncClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.ReplicaSyncClient",
-            "honua_sdk.protocols.AsyncReplicaSyncClient",
-            "honua_sdk.protocols.LocalReplicaStore",
-            "honua_sdk.HonuaClient.replica_sync",
-            "honua_sdk.AsyncHonuaClient.replica_sync"
-          ],
-          "note": "Covers GeoServices FeatureServer replica lifecycle and delta sync (create, extract changes, synchronize, push/pull), SQLite LocalReplicaStore, and gRPC paged replica sync. Disconnected field-form packages and FieldCollection cursors are not wrapped."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5392,26 +5170,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Arrow.HonuaArrowStreamReader",
-            "Honua.Sdk.Arrow.FeatureServerArrowExtensions",
-            "Honua.Sdk.Arrow.OgcFeaturesArrowExtensions"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.HonuaClient.query_arrow",
-            "honua_sdk.AsyncHonuaClient.query_arrow",
-            "honua_sdk.arrow.decode_arrow_ipc",
-            "honua_sdk.geopandas.arrow_to_geodataframe"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5449,34 +5214,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "parseGeoParquetMetadata"
-          ],
-          "evidence": [
-            "packages/sdk/test/geoparquet-v2.test.ts"
-          ],
-          "note": "Metadata parsing."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.IHonuaOgcFeaturesClient.GetItemsStreamAsync",
-            "Honua.Sdk.Geometry.Vector.GeoParquetVectorPayloadReader"
-          ],
-          "note": "Raw GeoParquet download via OGC API Features (OgcFeaturesFormat.Parquet) and a decoder for features and metadata (GeoParquetVectorPayloadReader); this SDK does not write or import GeoParquet."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.HonuaClient.query_parquet",
-            "honua_sdk.AsyncHonuaClient.query_parquet",
-            "honua_sdk.arrow.decode_parquet",
-            "honua_sdk.geopandas.parquet_to_geodataframe"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5510,23 +5254,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.Geocoding.IHonuaGeocodingClient.BatchGeocodeAsync",
-            "Honua.Sdk.Admin.Geocoding.IHonuaBatchGeocodingClient.BatchGeocodeDetailedAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geocoding.HonuaGeocodingClient.batch_geocode",
-            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient.batch_geocode"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -5576,13 +5310,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -7941,22 +7675,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.Geocoding.IHonuaGeocodingClient.ForwardGeocodeAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geocoding.HonuaGeocodingClient.forward_geocode",
-            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient.forward_geocode"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -8012,22 +7737,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.Geocoding.IHonuaGeocodingClient.ReverseGeocodeAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geocoding.HonuaGeocodingClient.reverse_geocode",
-            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient.reverse_geocode"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8077,13 +7793,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8153,13 +7869,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8235,13 +7951,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8317,29 +8033,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminIdentityClient.CreateOidcProviderAsync",
-            "Honua.Sdk.Admin.IHonuaAdminIdentityClient.TestOidcProviderAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.OidcDiscovery",
-            "honua_sdk.OAuth2PkceAuthProvider",
-            "honua_sdk.AsyncOAuth2PkceAuthProvider",
-            "honua_sdk.ClientCredentialsAuthProvider",
-            "honua_sdk.AsyncClientCredentialsAuthProvider",
-            "honua_sdk.DeviceCodeAuthProvider",
-            "honua_sdk.AsyncDeviceCodeAuthProvider"
-          ],
-          "note": "Covers client-side OIDC discovery and OAuth2 Authorization Code + PKCE, Client Credentials, and Device Code auth providers with automatic token refresh. Control-plane OIDC provider registration is only reachable through honua_admin.raw."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8419,18 +8119,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminIdentityClient.ListOidcProvidersAsync",
-            "Honua.Sdk.Admin.IHonuaAdminIdentityClient.GetIdentityProvidersAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8512,24 +8207,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.UpdateAccessAsync",
-            "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.CreatePublicLinkAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.portal.HonuaPortalClient",
-            "honua_sdk.async_portal.AsyncHonuaPortalClient",
-            "honua_sdk.AsyncHonuaClient.portal"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8605,23 +8289,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.ConsoleShare.IHonuaConsoleShareClient.CreateEmbedTokenAsync",
-            "Honua.Sdk.GeoServices.Portal.IHonuaPortalClient.GenerateTokenAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.portal.HonuaPortalClient.generate_token",
-            "honua_sdk.async_portal.AsyncHonuaPortalClient.generate_token"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8697,13 +8371,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8779,13 +8453,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -8861,20 +8535,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.HonuaAdminClient.import_dataset",
-            "honua_admin.AsyncHonuaAdminClient.import_dataset",
-            "honua_admin.HonuaAdminClient.upload_file",
-            "honua_admin.AsyncHonuaAdminClient.upload_file"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -9091,18 +8758,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.HonuaAdminMigrationClientExtensions.ScanMigrationSourceAsync"
-          ],
-          "note": "Covers migration-source scanning and inventory/manifest/parity-evidence/readiness-attestation generation only (sourceKind: \"geoserver\"), producing MigrationSourceInventoryArtifact / MigrationManifestArtifact / MigrationParityEvidenceArtifact / MigrationReadinessAttestation. The SDK has no apply/cutover call that loads a scanned GeoServer source's data or config into Honua."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -9228,18 +8890,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.HonuaAdminMigrationClientExtensions.ScanMigrationSourceAsync"
-          ],
-          "note": "Same as import.geoserver: scan/manifest/parity-evidence/readiness-attestation generation only (sourceKind: \"geoservices\"), no apply/execute call."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -9369,13 +9026,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -9413,25 +9070,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminOpsClient.ListProposalsAsync",
-            "Honua.Sdk.Admin.IHonuaAdminOpsClient.GetProposalAsync",
-            "Honua.Sdk.Admin.IHonuaAdminOpsClient.ApproveProposalAsync",
-            "Honua.Sdk.Admin.IHonuaAdminOpsClient.RejectProposalAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.HonuaAdminClient.proposals",
-            "honua_admin.AsyncHonuaAdminClient.proposals"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -11830,25 +11475,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createAdminClient"
-          ],
-          "evidence": [
-            "packages/sdk/test/admin-client.test.ts"
-          ],
-          "note": "Readiness."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.AsyncHonuaClient.readiness"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -16543,17 +16176,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.IHonuaAdminObservabilityClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -16643,17 +16272,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Abstractions.Plugins.HonuaPluginManifest"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -16713,25 +16338,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.Printing.IHonuaPrintingClient",
-            "Honua.Sdk.GeoServices.Printing.PrintLayoutTemplates"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.PrintingClient.list_templates",
-            "honua_sdk.protocols.AsyncPrintingClient.list_templates",
-            "honua_sdk.HonuaClient.printing",
-            "honua_sdk.AsyncHonuaClient.printing"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -16765,25 +16378,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.Printing.IHonuaPrintingClient",
-            "Honua.Sdk.GeoServices.Printing.PrintOutputFormat"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.PrintingClient.export_map",
-            "honua_sdk.protocols.AsyncPrintingClient.export_map",
-            "honua_sdk.HonuaClient.printing",
-            "honua_sdk.AsyncHonuaClient.printing"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -16823,20 +16424,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Processes.IHonuaProcessesClient.SubmitJobAsync",
-            "Honua.Sdk.Processes.HonuaGeoprocessingFluentExtensions",
-            "Honua.Sdk.Grpc.IHonuaProcessGrpcClient.SubmitJobAsync"
-          ],
-          "note": "Generic job submission/poll/cancel by processId works against any registered geoprocessing tool, and HonuaGeoprocessingFluentExtensions adds typed fluent helpers for buffer, dissolve, and overlay transforms; other GP-backed analytics.* operations remain generic job submission. IHonuaProcessGrpcClient's own doc comments flag that its synchronous ExecutePlanAsync/ExecutePlanStreamAsync methods may return Unimplemented on current Honua Server deployments -- the reliable path is async submit-then-poll."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17023,22 +16617,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Processes.IHonuaProcessesClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geoprocessing.HonuaGeoprocessing",
-            "honua_sdk.geoprocessing.AsyncHonuaGeoprocessing"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17118,13 +16703,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17162,13 +16747,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17206,13 +16791,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17246,35 +16831,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "registerCogProtocol"
-          ],
-          "evidence": [
-            "packages/sdk/test/cog-protocol.test.ts"
-          ],
-          "note": "COG protocol reader."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Cog.IHonuaCogClient",
-            "Honua.Sdk.Cog.HonuaCogClient",
-            "Honua.Sdk.Cog.HonuaCogSession"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.cog.CogSession",
-            "honua_sdk.cog.AsyncCogSession",
-            "honua_sdk.cog.CogClient",
-            "honua_sdk.cog.AsyncCogClient",
-            "honua_sdk.AsyncHonuaClient.cog"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17365,13 +16928,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17447,35 +17010,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "openZarrStore"
-          ],
-          "evidence": [
-            "packages/sdk/test/analytics-and-transports.test.ts"
-          ],
-          "note": "Zarr store reader."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Cog.Zarr.IHonuaZarrClient",
-            "Honua.Sdk.Cog.Zarr.HonuaZarrClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesImageServerClient.multidimensional_info",
-            "honua_sdk.protocols.ZarrClient",
-            "honua_sdk.protocols.AsyncZarrClient",
-            "honua_sdk.HonuaClient.zarr",
-            "honua_sdk.AsyncHonuaClient.zarr"
-          ],
-          "note": "Covers ImageServer multidimensionalInfo queries plus data-plane Zarr datacube PNG tiles and client-side readiness checks (control-plane store registration lives in honua-admin). NetCDF4/HDF5 registration remains outside the client surface."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17586,20 +17127,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesImageServerClient.compute_histograms",
-            "honua_sdk.protocols.GeoServicesImageServerClient.compute_statistics_histograms",
-            "honua_sdk.protocols.GeoServicesImageServerClient.get_samples"
-          ],
-          "note": "mosaic_rule + a single ISO-8601 time instant select a raster temporal mosaic on the ImageServer histogram/statistics/sample analysis operations only. export_image, tile, identify, and query do not accept a typed time/mosaic_rule parameter (only generic extra_params passthrough), so temporal mosaic selection does not extend to raster rendering/export."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17675,23 +17209,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.TerrainClient.terrain_rgb_metadata",
-            "honua_sdk.protocols.TerrainClient.terrain_rgb_tile",
-            "honua_sdk.protocols.AsyncTerrainClient.terrain_rgb_metadata",
-            "honua_sdk.protocols.AsyncTerrainClient.terrain_rgb_tile",
-            "honua_sdk.protocols.decode_terrain_rgb",
-            "honua_sdk.HonuaClient.terrain",
-            "honua_sdk.AsyncHonuaClient.terrain"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17773,33 +17297,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createRouter"
-          ],
-          "evidence": [
-            "packages/sdk/test/routing.test.ts"
-          ],
-          "note": "Travel-time areas. No route requests."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.Routing.HonuaRoutingClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.RoutingClient",
-            "honua_sdk.protocols.AsyncRoutingClient",
-            "honua_sdk.protocols.RoutingClient.closest_facility",
-            "honua_sdk.protocols.AsyncRoutingClient.closest_facility",
-            "honua_sdk.AsyncHonuaClient.routing"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17851,13 +17355,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -17983,25 +17487,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Scenes.HonuaSceneClient.ListScenesAsync",
-            "Honua.Sdk.Scenes.HonuaSceneClient.ListSceneCatalogAsync",
-            "Honua.Sdk.Scenes.HonuaSceneClient.ResolveSceneCatalogAsync",
-            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.SceneClient.list_scenes",
-            "honua_sdk.protocols.SceneClient.get_scene"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -18127,13 +17619,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -18259,13 +17751,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -18391,27 +17883,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Scenes.HonuaSceneClient",
-            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient",
-            "Honua.Sdk.Grpc.IHonuaSceneTileGrpcClient"
-          ],
-          "note": "The REST and gRPC scene clients discover and resolve 3D Tiles endpoints, acquire protected HTTP asset sessions, and fetch/stream tile payloads via gRPC TileService; renderer/display code is explicitly out of scope for this SDK (see AGENTS.md 'Does Not Belong Here')."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.SceneClient",
-            "honua_sdk.protocols.AsyncSceneClient",
-            "honua_sdk.protocols.enumerate_tileset_contents",
-            "honua_sdk.protocols.parse_scene_package_manifest"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -18547,23 +18025,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Abstractions.Data.IHonuaElevationDataClient"
-          ],
-          "note": "Same contract-only situation as enrichment.datasets: IHonuaElevationDataClient (SampleElevationAsync) is a shipped abstraction with no concrete implementing class in this SDK yet."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.ElevationClient",
-            "honua_sdk.protocols.AsyncElevationClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -21048,33 +20516,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createHonua",
-            "queryAll"
-          ],
-          "evidence": [
-            "packages/sdk/test/wire-protocols.test.ts",
-            "packages/sdk/test/sdk-contract.test.ts"
-          ],
-          "note": "FeatureServer layer queries."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.FeatureServer.HonuaFeatureServerClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesFeatureServerClient",
-            "honua_sdk.protocols.AsyncGeoServicesFeatureServerClient",
-            "honua_sdk.AsyncHonuaClient.feature_server"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -21349,24 +20797,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Admin.Geocoding.IHonuaGeocodingClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.geocoding.HonuaGeocodingClient",
-            "honua_sdk.async_geocoding.AsyncHonuaGeocodingClient",
-            "honua_sdk.HonuaClient.geocoder",
-            "honua_sdk.AsyncHonuaClient.geocoder"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -21523,23 +20960,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.GeometryServer.HonuaGeometryServerClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesGeometryServerClient",
-            "honua_sdk.protocols.AsyncGeoServicesGeometryServerClient",
-            "honua_sdk.AsyncHonuaClient.geometry_server"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -21682,24 +21109,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.ImageServer.HonuaImageServerClient",
-            "Honua.Sdk.GeoServices.ImageServer.HonuaImageServerRasterDataClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesImageServerClient",
-            "honua_sdk.protocols.AsyncGeoServicesImageServerClient",
-            "honua_sdk.AsyncHonuaClient.image_server"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -24185,25 +23601,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.MapServer.IHonuaMapServerClient",
-            "Honua.Sdk.GeoServices.MapServer.HonuaMapServerClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.GeoServicesMapServerClient",
-            "honua_sdk.protocols.AsyncGeoServicesMapServerClient",
-            "honua_sdk.AsyncHonuaClient.map_server",
-            "honua_sdk.AsyncHonuaClient.export_map"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -24345,18 +23749,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.AsyncHonuaClient.list_services",
-            "honua_sdk.AsyncHonuaClient.list_service_summaries"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -24498,25 +23897,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.VectorTileServer.IHonuaVectorTileServerClient",
-            "Honua.Sdk.GeoServices.VectorTileServer.HonuaVectorTileServerClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.VectorTileServerClient",
-            "honua_sdk.protocols.AsyncVectorTileServerClient",
-            "honua_sdk.HonuaClient.vector_tiles",
-            "honua_sdk.AsyncHonuaClient.vector_tiles"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -24646,40 +24033,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "callGrpcWebUnary",
-            "queryAll"
-          ],
-          "evidence": [
-            "packages/sdk/test/analytics-and-transports.test.ts",
-            "packages/sdk/test/grpc-web-source.test.ts"
-          ],
-          "note": "Unary gRPC-Web QueryFeatures with paging, count and extent."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Grpc.IHonuaGrpcClient",
-            "Honua.Sdk.Grpc.IHonuaGrpcFeatureClient",
-            "Honua.Sdk.Grpc.IFeatureReplicaPageClient",
-            "Honua.Sdk.Grpc.IHonuaProcessGrpcClient",
-            "Honua.Sdk.Grpc.IHonuaSceneGrpcClient",
-            "Honua.Sdk.Grpc.IHonuaSceneTileGrpcClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.grpc.HonuaGrpcClient",
-            "honua_sdk.grpc.HonuaGrpcAsyncClient",
-            "honua_sdk.grpc.AsyncHonuaGrpcClient",
-            "honua_sdk.HonuaClient.grpc",
-            "honua_sdk.AsyncHonuaClient.grpc"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -24815,24 +24175,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Scenes.HonuaSceneClient"
-          ],
-          "note": "Same as serve.3d-tiles-scene: the scene client resolves the I3S endpoint URL and capability tag (HonuaSceneCapabilities.I3s) only; it does not parse or serve the I3S scene-layer protocol itself."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.SceneClient.resolve_scene",
-            "honua_sdk.protocols.SceneClient.fetch_tile"
-          ],
-          "note": "I3S-tagged scene endpoints resolve and fetch as opaque bytes through the same generic scene-endpoint resolution used for 3D Tiles, but there is no I3S-specific scene-layer-package (.slpk) node/resource-tree parsing -- only the 3D Tiles tileset.json walker (enumerate_tileset_contents) is implemented."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -27308,29 +26657,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "queryODataCollection",
-            "queryAll"
-          ],
-          "evidence": [
-            "packages/sdk/test/analytics-and-transports.test.ts",
-            "packages/sdk/test/sdk-contract.test.ts"
-          ],
-          "note": "OData collection reads with composite keys and exact Int64 identifiers."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.ODataClient",
-            "honua_sdk.protocols.AsyncODataClient"
-          ],
-          "note": "Read/query only (service_document, metadata, layers, features, and pagination helpers). No create/update/delete entity-set operations are implemented, so the write half of 'query and edit features through OData v4' is not covered."
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -27471,33 +26804,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "fetchCoverageSubset"
-          ],
-          "evidence": [
-            "packages/sdk/test/analytics-and-transports.test.ts"
-          ],
-          "note": "Coverage subset requests."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Coverages.IHonuaOgcCoveragesClient",
-            "Honua.Sdk.Coverages.HonuaOgcCoveragesClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.OgcCoveragesClient",
-            "honua_sdk.protocols.AsyncOgcCoveragesClient",
-            "honua_sdk.protocols.OgcCoveragesClient.get_coverage",
-            "honua_sdk.protocols.AsyncOgcCoveragesClient.get_coverage"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -29422,13 +28735,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -31916,34 +31229,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createHonua"
-          ],
-          "evidence": [
-            "packages/sdk/test/remote-page-continuations.test.ts"
-          ],
-          "note": "Collection items and continuation links."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.HonuaOgcFeaturesClient",
-            "Honua.Sdk.OgcFeatures.IHonuaOgcFeaturesEditClient",
-            "Honua.Sdk.OgcFeatures.IHonuaOgcFeaturesPatchClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.ogc.HonuaOgcFeatures",
-            "honua_sdk.ogc.HonuaOgcFeatureCollection",
-            "honua_sdk.ogc.AsyncHonuaOgcFeatures",
-            "honua_sdk.ogc.AsyncHonuaOgcFeatureCollection"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -32117,18 +31409,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.OgcMapsClient",
-            "honua_sdk.protocols.AsyncOgcMapsClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -32264,24 +31551,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Catalogs.Records.HonuaOgcRecordsClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.OgcRecordsClient",
-            "honua_sdk.protocols.OgcRecordsCollectionClient",
-            "honua_sdk.protocols.AsyncOgcRecordsClient",
-            "honua_sdk.protocols.AsyncOgcRecordsCollectionClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -32425,23 +31701,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Tiles.IHonuaOgcTilesClient"
-          ],
-          "note": "IHonuaOgcTilesClient ships in source under Honua.Sdk.OgcFeatures, but OGC API Tiles is not supported or certified in the .NET SDK for the 2026.1 release line (see README.md and docs/compatibility.md)."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.OgcTilesClient.tile",
-            "honua_sdk.protocols.AsyncOgcTilesClient.tile"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -32590,13 +31856,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -35045,30 +34311,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "openStaticCatalog"
-          ],
-          "evidence": [
-            "packages/sdk/test/cloud-native.test.ts"
-          ],
-          "note": "Static catalog reads."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Catalogs.Stac.HonuaStacClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.StacClient",
-            "honua_sdk.protocols.AsyncStacClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -35219,27 +34468,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Coverages.Terrain.IHonuaTerrainClient",
-            "Honua.Sdk.Coverages.Terrain.HonuaTerrainClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.TerrainClient.quantized_mesh_metadata",
-            "honua_sdk.protocols.TerrainClient.quantized_mesh_tile",
-            "honua_sdk.protocols.AsyncTerrainClient.quantized_mesh_metadata",
-            "honua_sdk.protocols.AsyncTerrainClient.quantized_mesh_tile",
-            "honua_sdk.HonuaClient.terrain",
-            "honua_sdk.AsyncHonuaClient.terrain"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -37688,29 +36923,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.VectorTileServer.IHonuaVectorTileServerClient",
-            "Honua.Sdk.Cog.PmTiles.IHonuaPmTilesClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.PmtilesClient",
-            "honua_sdk.protocols.AsyncPmtilesClient",
-            "honua_sdk.HonuaClient.pmtiles",
-            "honua_sdk.AsyncHonuaClient.pmtiles",
-            "honua_sdk.protocols.VectorTileServerClient",
-            "honua_sdk.protocols.AsyncVectorTileServerClient",
-            "honua_sdk.HonuaClient.vector_tiles",
-            "honua_sdk.AsyncHonuaClient.vector_tiles"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -40184,24 +39403,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Coverages.Wcs.IHonuaWcsClient",
-            "Honua.Sdk.Coverages.Wcs.HonuaWcsClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.WcsClient",
-            "honua_sdk.protocols.AsyncWcsClient",
-            "honua_sdk.AsyncHonuaClient.wcs"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -40380,32 +39588,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "createHonua"
-          ],
-          "evidence": [
-            "packages/sdk/test/wire-protocols-wfs.test.ts"
-          ],
-          "note": "WFS reads."
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsClient.GetFeaturesAsync",
-            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsTransactionClient.TransactionAsync",
-            "Honua.Sdk.OgcFeatures.Wfs.IHonuaWfsTransactionClient.SendRawTransactionAsync"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.WfsClient",
-            "honua_sdk.protocols.AsyncWfsClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -42885,23 +42074,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Wms.IHonuaWmsClient",
-            "Honua.Sdk.OgcFeatures.Wms.HonuaWmsClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.WmsClient",
-            "honua_sdk.protocols.AsyncWmsClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [
@@ -45393,23 +44572,13 @@
       ],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Wmts.IHonuaWmtsClient",
-            "Honua.Sdk.OgcFeatures.Wmts.HonuaWmtsClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.WmtsClient",
-            "honua_sdk.protocols.AsyncWmtsClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45543,13 +44712,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45679,25 +44848,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.StaticMap.IHonuaStaticMapClient",
-            "Honua.Sdk.GeoServices.StaticMap.StaticMapRequest"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.StaticMapClient",
-            "honua_sdk.protocols.AsyncStaticMapClient",
-            "honua_sdk.HonuaClient.static_map",
-            "honua_sdk.AsyncHonuaClient.static_map"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45747,23 +44904,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.StaticMap.IHonuaStaticMapClient",
-            "Honua.Sdk.GeoServices.StaticMap.StaticMapRequest"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.StaticMapClient",
-            "honua_sdk.protocols.AsyncStaticMapClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45813,23 +44960,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.GeoServices.StaticMap.IHonuaStaticMapClient",
-            "Honua.Sdk.GeoServices.StaticMap.StaticMapPath"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.StaticMapClient",
-            "honua_sdk.protocols.AsyncStaticMapClient"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45875,25 +45012,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.Abstractions.Features.IHonuaFeatureStreamClient",
-            "Honua.Sdk.OgcFeatures.Streaming.HonuaFeatureStreamClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "partial",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.AsyncFeatureStreamClient",
-            "honua_sdk.AsyncHonuaClient.feature_stream",
-            "honua_sdk.AsyncHonuaClient.realtime"
-          ],
-          "note": "Covers asynchronous WebSocket real-time feature subscriptions, snapshots, reconnect policies, and resume cursors via AsyncFeatureStreamClient. Synchronous streaming and SSE transport fallback are not yet exposed."
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -45959,13 +45084,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46025,18 +45150,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "partial",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Styles.IHonuaOgcStylesClient.ListStylesAsync"
-          ],
-          "note": "Read-only: the OgcStylesList.Default field surfaces which style is the server-declared default. The SDK has no call to designate or change the default style."
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46092,24 +45212,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Styles.IHonuaOgcStylesClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_admin.AsyncHonuaAdminClient.list_styles",
-            "honua_admin.AsyncHonuaAdminClient.get_stylesheet",
-            "honua_admin.AsyncHonuaAdminClient.get_style_metadata",
-            "honua_admin.AsyncHonuaAdminClient.update_style"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46169,13 +45278,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46209,20 +45318,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.HonuaTemporalClient.capabilities",
-            "honua_sdk.protocols.AsyncHonuaTemporalClient.capabilities",
-            "honua_sdk.protocols.HonuaTemporalClient.feature_timeline",
-            "honua_sdk.protocols.AsyncHonuaTemporalClient.feature_timeline"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46256,25 +45358,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "covered",
-          "sinceVersion": "unreleased",
-          "entrypoints": [
-            "Honua.Sdk.OgcFeatures.Temporal.IHonuaTemporalClient",
-            "Honua.Sdk.OgcFeatures.Temporal.HonuaTemporalClient"
-          ]
+          "status": "producer-missing"
         },
         "python": {
-          "status": "covered",
-          "sinceVersion": "unreleased (per-capability first release unverified)",
-          "entrypoints": [
-            "honua_sdk.protocols.HonuaTemporalClient",
-            "honua_sdk.protocols.AsyncHonuaTemporalClient",
-            "honua_sdk.HonuaClient.temporal",
-            "honua_sdk.AsyncHonuaClient.temporal"
-          ]
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46308,13 +45398,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
@@ -46352,13 +45442,13 @@
       "liveCanary": [],
       "sdks": {
         "js": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "dotnet": {
-          "status": "not-covered"
+          "status": "producer-missing"
         },
         "python": {
-          "status": "not-covered"
+          "status": "producer-missing"
         }
       },
       "samples": [],
