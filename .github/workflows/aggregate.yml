@@ -118,10 +118,10 @@ jobs:
             echo "No change to capability ledger."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git -c user.name="honua-evidence-bot" -c user.email="noreply@honua.io" \
-              add -- data/capability-matrix.v1.json
-            git -c user.name="honua-evidence-bot" -c user.email="noreply@honua.io" \
-              commit -m "chore: refresh capability-matrix.v1.json"
+            git config user.name "honua-evidence-bot"
+            git config user.email "noreply@honua.io"
+            git add -- data/capability-matrix.v1.json
+            git commit -m "chore: refresh capability-matrix.v1.json"
             for attempt in 1 2 3; do
               git fetch --quiet origin trunk
               git rebase origin/trunk
@@ -161,6 +161,8 @@ jobs:
           fi
           echo "Using honua-release certification requirements at $REQUIREMENTS_SHA"
           REQUIREMENTS_HTTP_STATUS="$(curl --silent --show-error --location \
+            --retry 4 --retry-delay 5 --retry-all-errors \
+            --connect-timeout 15 --max-time 60 \
             "https://raw.githubusercontent.com/honua-io/honua-release/$REQUIREMENTS_SHA/certification/protocol-certification-requirements.v1.json" \
             --output .aggregate-cache/protocol-certification-requirements.v1.json \
             --write-out '%{http_code}')" || {
@@ -244,6 +246,8 @@ jobs:
           # against clientArtifacts.honua-sdk-dotnet in the manifest at the same immutable
           # revision whose catalog generated the .NET rows.
           MANIFEST_HTTP_STATUS="$(curl --silent --show-error --location \
+            --retry 4 --retry-delay 5 --retry-all-errors \
+            --connect-timeout 15 --max-time 60 \
             "https://raw.githubusercontent.com/honua-io/honua-release/$REQUIREMENTS_SHA/platform-manifest.yaml" \
             --output .aggregate-cache/platform-manifest.yaml \
             --write-out '%{http_code}')" || {
@@ -267,13 +271,13 @@ jobs:
             echo "No change to protocol certification ledger."
             echo "changed=false" >> "$GITHUB_OUTPUT"
           else
-            git -c user.name="honua-evidence-bot" -c user.email="noreply@honua.io" \
-              add -- data/protocol-certification.v1.json data/protocol-certification-summary.v1.json
+            git config user.name "honua-evidence-bot"
+            git config user.email "noreply@honua.io"
+            git add -- data/protocol-certification.v1.json data/protocol-certification-summary.v1.json
             if [ -d data/sha256 ]; then
-              git -c user.name="honua-evidence-bot" -c user.email="noreply@honua.io" add -- data/sha256/
+              git add -- data/sha256/
             fi
-            git -c user.name="honua-evidence-bot" -c user.email="noreply@honua.io" \
-              commit -m "chore: refresh protocol-certification.v1.json"
+            git commit -m "chore: refresh protocol-certification.v1.json"
             # The capability ledger is intentionally pushed earlier so a
             # protocol-producer failure cannot freeze general freshness. A
             # repository_dispatch, PR merge, or operator run can advance
