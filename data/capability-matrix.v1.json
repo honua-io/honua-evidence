@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-27T03:09:19Z",
+  "generatedAt": "2026-12-27T03:39:30Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-27T03:09:05Z",
-      "sourceVersion": "da88889536f7@2026-12-26T18:57:33Z",
+      "fetchedAt": "2026-12-27T03:39:13Z",
+      "sourceVersion": "18c6b6df438c@2026-12-27T03:09:49Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:05Z",
+      "observedAt": "2026-12-27T03:39:13Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-27T03:09:06Z",
+      "fetchedAt": "2026-12-27T03:39:13Z",
       "sourceVersion": "065843401e25@2026-12-27T03:05:18Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:06Z",
+      "observedAt": "2026-12-27T03:39:13Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-27T03:09:06Z",
+      "fetchedAt": "2026-12-27T03:39:14Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:06Z",
+      "observedAt": "2026-12-27T03:39:14Z",
       "ageDays": 0,
       "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-27T03:09:06Z",
+      "fetchedAt": "2026-12-27T03:39:14Z",
       "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:06Z",
+      "observedAt": "2026-12-27T03:39:14Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-27T03:09:07Z",
+      "fetchedAt": "2026-12-27T03:39:15Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:07Z",
+      "observedAt": "2026-12-27T03:39:15Z",
       "ageDays": 0,
       "sourceAgeDays": 15,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-27T03:09:08Z",
+      "fetchedAt": "2026-12-27T03:39:16Z",
       "sourceVersion": "106f502d9979@2026-12-26T21:19:02Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-26T21:19:02Z",
@@ -82,16 +82,16 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-27T03:09:19Z",
+      "fetchedAt": "2026-12-27T03:39:30Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-27T03:09:19Z",
+      "observedAt": "2026-12-27T03:39:30Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-27T03:09:08Z",
+      "fetchedAt": "2026-12-27T03:39:16Z",
       "sourceVersion": "6758afeef77a@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-27T03:09:08Z",
+      "fetchedAt": "2026-12-27T03:39:16Z",
       "sourceVersion": "f11e7f57ba2a@2026-12-26T13:25:26Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-26T13:25:26Z",
@@ -137,6 +137,7 @@
     "open-issues: honua-io/honua-server#7016: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7017: 'Capability Key(s)' field references unknown capability key 'cap/control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7019: 'Capability Key(s)' field references unknown capability key 'cap/extensibility' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
+    "open-issues: honua-io/honua-server#7020: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7534: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored"
   ],
   "capabilities": [
@@ -1056,22 +1057,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1081,16 +1072,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1134,22 +1115,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1159,16 +1130,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1206,22 +1167,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1231,16 +1182,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1284,22 +1225,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1309,16 +1240,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1363,22 +1284,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1388,16 +1299,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1435,22 +1336,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1460,16 +1351,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1507,22 +1388,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1532,16 +1403,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1549,7 +1410,7 @@
     },
     {
       "key": "analytics.slice",
-      "displayName": "Slice/Volumetric Analysis",
+      "displayName": "Slice / Cross-Section Analysis",
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 1,
@@ -1579,22 +1440,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1604,16 +1455,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1656,22 +1497,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1681,16 +1512,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1728,22 +1549,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1753,16 +1564,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -1806,22 +1607,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -1831,16 +1622,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -8088,22 +7869,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 1,
         "refs": [
           {
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "categoryLevel": true,
@@ -8113,16 +7884,6 @@
             "number": 2437,
             "title": "Operations Dashboard \u2014 real-time indicator/gauge/chart views over live layers",
             "url": "https://github.com/honua-io/honua-server/issues/2437"
-          },
-          {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3470,
-            "title": "feat(sql-api): governed read-only SQL execution core for Metadata-v2 PostGIS connections",
-            "url": "https://github.com/honua-io/honua-server/issues/3470"
           }
         ],
         "label": "cap/analytics"
@@ -18279,16 +18040,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18322,22 +18073,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18371,6 +18122,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -18425,16 +18186,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18468,22 +18219,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18517,6 +18268,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -18578,16 +18339,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18621,22 +18372,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -18670,6 +18421,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -21222,16 +20983,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21265,22 +21016,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21314,6 +21065,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -21396,16 +21157,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21439,22 +21190,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21488,6 +21239,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -21554,16 +21315,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21597,22 +21348,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21646,6 +21397,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -21714,16 +21475,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21757,22 +21508,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -21806,6 +21557,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -24218,16 +23979,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24261,22 +24012,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24310,6 +24061,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -24371,16 +24132,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24414,22 +24165,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24463,6 +24214,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -24531,16 +24292,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24574,22 +24325,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24623,6 +24374,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -24694,16 +24455,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24737,22 +24488,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24786,6 +24537,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -24847,16 +24608,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24890,22 +24641,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -24939,6 +24690,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -27360,16 +27121,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -27403,22 +27154,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -27452,6 +27203,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -27567,16 +27328,6 @@
         ],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -27610,6 +27361,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -29443,16 +29204,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -29486,22 +29237,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -29535,6 +29286,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -31987,16 +31748,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32030,22 +31781,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32079,6 +31830,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -32143,16 +31904,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32186,22 +31937,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32235,6 +31986,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -32296,16 +32057,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32339,22 +32090,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32388,6 +32139,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -32471,16 +32232,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32514,22 +32265,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32563,6 +32314,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -32611,16 +32372,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32654,22 +32405,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -32703,6 +32454,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -35098,16 +34859,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -35141,22 +34892,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -35190,6 +34941,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -35254,16 +35015,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -35297,22 +35048,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -35346,6 +35097,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -37740,16 +37501,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -37783,22 +37534,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -37832,6 +37583,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -40216,16 +39977,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -40259,22 +40010,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -40308,6 +40059,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -40420,16 +40181,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -40463,22 +40214,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -40512,6 +40263,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -42931,16 +42692,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -42974,22 +42725,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -43023,6 +42774,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -45424,16 +45185,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -45467,22 +45218,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -45516,6 +45267,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
@@ -45564,16 +45325,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -45607,22 +45358,22 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3469,
-            "title": "Epic: CARTO SQL API v3 compatibility \u2014 governed PostGIS SQL over HTTP",
-            "url": "https://github.com/honua-io/honua-server/issues/3469"
-          },
-          {
-            "number": 3471,
-            "title": "feat(carto): CARTO v3 synchronous SQL query compatibility adapter",
-            "url": "https://github.com/honua-io/honua-server/issues/3471"
-          },
-          {
             "number": 4440,
             "title": "backlog: free Apache-2.0 Excel OData editing add-in in a dedicated repository",
             "url": "https://github.com/honua-io/honua-server/issues/4440"
@@ -45656,6 +45407,16 @@
             "number": 7016,
             "title": "feat(i18n): select service text with the request language",
             "url": "https://github.com/honua-io/honua-server/issues/7016"
+          },
+          {
+            "number": 7020,
+            "title": "feat(data): publish a remote WMS, WMTS, or WFS",
+            "url": "https://github.com/honua-io/honua-server/issues/7020"
+          },
+          {
+            "number": 7149,
+            "title": "Filters per Layer (definition query) with an MCP proposal tool",
+            "url": "https://github.com/honua-io/honua-server/issues/7149"
           }
         ],
         "label": "cap/serve"
