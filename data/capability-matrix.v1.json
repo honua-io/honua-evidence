@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-28T01:00:02Z",
+  "generatedAt": "2026-12-28T14:36:08Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,70 +28,70 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-28T00:59:47Z",
+      "fetchedAt": "2026-12-28T14:35:49Z",
       "sourceVersion": "18c6b6df438c@2026-12-27T03:09:49Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T00:59:47Z",
+      "observedAt": "2026-12-28T14:35:49Z",
       "ageDays": 0,
-      "sourceAgeDays": 0,
+      "sourceAgeDays": 1,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-28T00:59:47Z",
+      "fetchedAt": "2026-12-28T14:35:50Z",
       "sourceVersion": "bb5703fa6dc0@2026-12-27T20:03:47Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T00:59:47Z",
+      "observedAt": "2026-12-28T14:35:50Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-28T00:59:48Z",
+      "fetchedAt": "2026-12-28T14:35:51Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T00:59:48Z",
+      "observedAt": "2026-12-28T14:35:51Z",
       "ageDays": 0,
-      "sourceAgeDays": 4,
+      "sourceAgeDays": 5,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-28T00:59:48Z",
+      "fetchedAt": "2026-12-28T14:35:51Z",
       "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T00:59:48Z",
+      "observedAt": "2026-12-28T14:35:51Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-28T00:59:49Z",
+      "fetchedAt": "2026-12-28T14:35:52Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T00:59:49Z",
+      "observedAt": "2026-12-28T14:35:52Z",
       "ageDays": 0,
-      "sourceAgeDays": 16,
+      "sourceAgeDays": 17,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-28T00:59:50Z",
-      "sourceVersion": "66af9cc3a4ed@2026-12-27T04:00:19Z",
+      "fetchedAt": "2026-12-28T14:35:53Z",
+      "sourceVersion": "66af9cc3a4ed@2026-12-28T14:34:02Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-27T04:00:19Z",
+      "observedAt": "2026-12-28T14:34:02Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-28T01:00:02Z",
+      "fetchedAt": "2026-12-28T14:36:08Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T01:00:02Z",
+      "observedAt": "2026-12-28T14:36:08Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-28T00:59:50Z",
+      "fetchedAt": "2026-12-28T14:35:54Z",
       "sourceVersion": "0c48a31c6d7e@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,12 +100,12 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-28T00:59:50Z",
+      "fetchedAt": "2026-12-28T14:35:54Z",
       "sourceVersion": "bfcb5c433bc9@2026-12-27T13:36:01Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-27T13:36:01Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
+      "ageDays": 1,
+      "sourceAgeDays": 1,
       "status": "fresh"
     }
   },
@@ -118,8 +118,6 @@
     "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'import' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3099: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#3104: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3105: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'process' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -127,11 +125,9 @@
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6978: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6982: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#6983: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6984: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#7008: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7010: 'Capability Key(s)' field references unknown capability key 'cap/editing' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7014: 'Capability Key(s)' field references unknown capability key 'cap/identity' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7016: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -4397,17 +4393,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 3,
+        "count": 2,
         "refs": [
           {
             "number": 2451,
             "title": "CSW (Catalog Service for the Web) endpoint",
             "url": "https://github.com/honua-io/honua-server/issues/2451"
-          },
-          {
-            "number": 3408,
-            "title": "refactor(capabilities): separate definition, effective availability, release maturity, and certification",
-            "url": "https://github.com/honua-io/honua-server/issues/3408"
           },
           {
             "number": 7091,
@@ -4422,11 +4413,6 @@
             "number": 2451,
             "title": "CSW (Catalog Service for the Web) endpoint",
             "url": "https://github.com/honua-io/honua-server/issues/2451"
-          },
-          {
-            "number": 3408,
-            "title": "refactor(capabilities): separate definition, effective availability, release maturity, and certification",
-            "url": "https://github.com/honua-io/honua-server/issues/3408"
           },
           {
             "number": 7091,
@@ -8668,7 +8654,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -8682,7 +8668,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -8698,7 +8684,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -8714,7 +8700,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -8728,7 +8714,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -8742,7 +8728,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -8785,14 +8771,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "categoryLevel": true,
@@ -8834,14 +8820,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "label": "cap/import"
@@ -8922,14 +8908,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "categoryLevel": true,
@@ -8971,14 +8957,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "label": "cap/import"
@@ -9059,14 +9045,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "categoryLevel": true,
@@ -9108,14 +9094,14 @@
             "url": "https://github.com/honua-io/honua-server/issues/3456"
           },
           {
-            "number": 3457,
-            "title": "feat(upload): versioned upload-session API, immutable staged reference, and Local provider",
-            "url": "https://github.com/honua-io/honua-server/issues/3457"
-          },
-          {
             "number": 3463,
             "title": "feat(scene): durable capture-set and photogrammetry worker contract",
             "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3465,
+            "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
+            "url": "https://github.com/honua-io/honua-server/issues/3465"
           }
         ],
         "label": "cap/import"
@@ -11638,7 +11624,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 3099,
@@ -11649,11 +11635,6 @@
             "number": 3300,
             "title": "feat(operate): serving-plane findings v3 \u2014 per-service latency/error, tile-cache hit-rate & seed backlog, pool saturation, slow-query hotspot",
             "url": "https://github.com/honua-io/honua-server/issues/3300"
-          },
-          {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
           },
           {
             "number": 3454,
@@ -11678,11 +11659,6 @@
             "number": 3300,
             "title": "feat(operate): serving-plane findings v3 \u2014 per-service latency/error, tile-cache hit-rate & seed backlog, pool saturation, slow-query hotspot",
             "url": "https://github.com/honua-io/honua-server/issues/3300"
-          },
-          {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
           },
           {
             "number": 3454,
@@ -16359,7 +16335,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 3099,
@@ -16370,11 +16346,6 @@
             "number": 3300,
             "title": "feat(operate): serving-plane findings v3 \u2014 per-service latency/error, tile-cache hit-rate & seed backlog, pool saturation, slow-query hotspot",
             "url": "https://github.com/honua-io/honua-server/issues/3300"
-          },
-          {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
           },
           {
             "number": 3454,
@@ -16399,11 +16370,6 @@
             "number": 3300,
             "title": "feat(operate): serving-plane findings v3 \u2014 per-service latency/error, tile-cache hit-rate & seed backlog, pool saturation, slow-query hotspot",
             "url": "https://github.com/honua-io/honua-server/issues/3300"
-          },
-          {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
           },
           {
             "number": 3454,
@@ -16642,17 +16608,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 13,
+        "count": 10,
         "refs": [
           {
             "number": 3098,
             "title": "raster ingest: move large imports to a durable staged worker pipeline",
             "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
           },
           {
             "number": 2438,
@@ -16668,11 +16629,6 @@
             "number": 3098,
             "title": "raster ingest: move large imports to a durable staged worker pipeline",
             "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
           },
           {
             "number": 3105,
@@ -16693,11 +16649,6 @@
             "number": 3098,
             "title": "raster ingest: move large imports to a durable staged worker pipeline",
             "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
           },
           {
             "number": 3105,
@@ -16718,11 +16669,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
-          },
-          {
             "number": 2438,
             "title": "Raster function chains compiled to durable GP",
             "url": "https://github.com/honua-io/honua-server/issues/2438"
@@ -16736,11 +16682,6 @@
             "number": 3098,
             "title": "raster ingest: move large imports to a durable staged worker pipeline",
             "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
           },
           {
             "number": 3105,
@@ -16761,11 +16702,6 @@
             "number": 3098,
             "title": "raster ingest: move large imports to a durable staged worker pipeline",
             "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
-            "number": 3104,
-            "title": "ops(raster): expose placement, artifact I/O, and Batch cost",
-            "url": "https://github.com/honua-io/honua-server/issues/3104"
           },
           {
             "number": 3105,
@@ -16780,11 +16716,6 @@
         ],
         "categoryRefs": [
           {
-            "number": 3276,
-            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/3276"
-          },
-          {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
             "url": "https://github.com/honua-io/honua-server/issues/3443"
@@ -16798,6 +16729,16 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3452,
+            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
+            "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "label": "cap/process"
@@ -16844,13 +16785,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 5,
         "refs": [
-          {
-            "number": 3276,
-            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/3276"
-          },
           {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
@@ -16865,17 +16801,22 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3452,
+            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
+            "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3276,
-            "title": "Epic: configure and run geoprocessing with AI \u2014 OGC/MCP/JS vertical slice (2027.1)",
-            "url": "https://github.com/honua-io/honua-server/issues/3276"
-          },
-          {
             "number": 3443,
             "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
             "url": "https://github.com/honua-io/honua-server/issues/3443"
@@ -16889,6 +16830,16 @@
             "number": 3450,
             "title": "feat(scene): ingest IFC design models with semantic 3D Tiles metadata",
             "url": "https://github.com/honua-io/honua-server/issues/3450"
+          },
+          {
+            "number": 3452,
+            "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
+            "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "label": "cap/process"
@@ -17136,6 +17087,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "label": "cap/raster"
@@ -17177,7 +17133,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 5,
         "refs": [
           {
             "number": 3099,
@@ -17198,6 +17154,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "categoryLevel": true,
@@ -17222,6 +17183,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "label": "cap/raster"
@@ -17357,6 +17323,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "label": "cap/raster"
@@ -17405,7 +17376,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 5,
         "refs": [
           {
             "number": 3099,
@@ -17426,6 +17397,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "categoryLevel": true,
@@ -17450,6 +17426,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "label": "cap/raster"
@@ -17513,7 +17494,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 4,
+        "count": 5,
         "refs": [
           {
             "number": 3099,
@@ -17534,6 +17515,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "categoryLevel": true,
@@ -17558,6 +17544,11 @@
             "number": 3277,
             "title": "feat(mcp): raster tool family binding \u2014 describe_raster, export_image, identify_raster, submit_raster_process",
             "url": "https://github.com/honua-io/honua-server/issues/3277"
+          },
+          {
+            "number": 3378,
+            "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
+            "url": "https://github.com/honua-io/honua-server/issues/3378"
           }
         ],
         "label": "cap/raster"
@@ -17702,11 +17693,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -17725,6 +17711,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "categoryLevel": true,
@@ -17751,11 +17742,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -17774,6 +17760,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "label": "cap/scene"
@@ -17846,11 +17837,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -17869,6 +17855,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "categoryLevel": true,
@@ -17895,11 +17886,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -17918,6 +17904,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "label": "cap/scene"
@@ -17978,11 +17969,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -18001,6 +17987,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "categoryLevel": true,
@@ -18027,11 +18018,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
-            "number": 3448,
-            "title": "perf(scene): define 3D asset quotas, metering facets, and release SLO evidence",
-            "url": "https://github.com/honua-io/honua-server/issues/3448"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -18050,6 +18036,11 @@
             "number": 3452,
             "title": "feat(terrain): fuse versioned elevation sources into seamless quantized-mesh publications",
             "url": "https://github.com/honua-io/honua-server/issues/3452"
+          },
+          {
+            "number": 3453,
+            "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
+            "url": "https://github.com/honua-io/honua-server/issues/3453"
           }
         ],
         "label": "cap/scene"
@@ -18105,19 +18096,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18133,6 +18114,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -18154,19 +18145,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18182,6 +18163,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -18251,19 +18242,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18279,6 +18260,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -18300,19 +18291,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18328,6 +18309,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -18404,19 +18395,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18432,6 +18413,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -18453,19 +18444,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -18481,6 +18462,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -20915,7 +20906,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -20929,7 +20920,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -20943,7 +20934,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -20957,7 +20948,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -20971,7 +20962,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -20987,7 +20978,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -21003,7 +20994,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -21019,7 +21010,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -21033,7 +21024,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -21056,19 +21047,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21084,6 +21065,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -21105,19 +21096,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21133,6 +21114,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -21207,7 +21198,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -21230,19 +21221,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21258,6 +21239,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -21279,19 +21270,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21307,6 +21288,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -21388,19 +21379,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21416,6 +21397,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -21437,19 +21428,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21465,6 +21446,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -21548,19 +21539,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21576,6 +21557,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -21597,19 +21588,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -21625,6 +21606,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -24060,19 +24051,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24088,6 +24069,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -24109,19 +24100,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24137,6 +24118,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -24213,19 +24204,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24241,6 +24222,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -24262,19 +24253,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24290,6 +24271,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -24373,19 +24364,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24401,6 +24382,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -24422,19 +24413,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24450,6 +24431,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -24536,19 +24527,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24564,6 +24545,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -24585,19 +24576,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24613,6 +24594,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -24689,19 +24680,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24717,6 +24698,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -24738,19 +24729,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -24766,6 +24747,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -27187,7 +27178,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -27210,19 +27201,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -27238,6 +27219,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -27259,19 +27250,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -27287,6 +27268,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -27417,19 +27408,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -27445,6 +27426,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -29293,19 +29284,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -29321,6 +29302,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -29342,19 +29333,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -29370,6 +29351,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -31808,7 +31799,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         },
         {
@@ -31822,7 +31813,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -31845,19 +31836,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -31873,6 +31854,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -31894,19 +31885,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -31922,6 +31903,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -32001,19 +31992,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32029,6 +32010,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -32050,19 +32041,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32078,6 +32059,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -32154,19 +32145,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32182,6 +32163,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -32203,19 +32194,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32231,6 +32212,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -32306,7 +32297,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -32329,19 +32320,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32357,6 +32338,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -32378,19 +32369,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32406,6 +32387,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -32469,19 +32460,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32497,6 +32478,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -32518,19 +32509,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -32546,6 +32527,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -34941,7 +34932,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -34964,19 +34955,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -34992,6 +34973,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -35013,19 +35004,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -35041,6 +35022,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -35120,19 +35111,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -35148,6 +35129,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -35169,19 +35160,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -35197,6 +35178,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -37591,7 +37582,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -37614,19 +37605,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -37642,6 +37623,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -37663,19 +37654,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -37691,6 +37672,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -40098,19 +40089,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -40126,6 +40107,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -40147,19 +40138,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -40175,6 +40156,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -40302,19 +40293,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -40330,6 +40311,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -40351,19 +40342,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -40379,6 +40360,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -42798,7 +42789,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-27T04:00:11.380Z"
+            "at": "2026-12-28T14:32:58.665Z"
           }
         }
       ],
@@ -42821,19 +42812,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -42849,6 +42830,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -42870,19 +42861,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -42898,6 +42879,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -45322,19 +45313,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -45350,6 +45331,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -45371,19 +45362,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -45399,6 +45380,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
@@ -45462,19 +45453,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -45490,6 +45471,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "categoryLevel": true,
@@ -45511,19 +45502,9 @@
             "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
-            "number": 6983,
-            "title": "feat(layers): turn one protocol off on one layer",
-            "url": "https://github.com/honua-io/honua-server/issues/6983"
-          },
-          {
             "number": 7003,
             "title": "feat(wms): draw labels and icons on GetMap",
             "url": "https://github.com/honua-io/honua-server/issues/7003"
-          },
-          {
-            "number": 7008,
-            "title": "feat(data): publish database views and parameterized SQL",
-            "url": "https://github.com/honua-io/honua-server/issues/7008"
           },
           {
             "number": 7016,
@@ -45539,6 +45520,16 @@
             "number": 7149,
             "title": "Filters per Layer (definition query) with an MCP proposal tool",
             "url": "https://github.com/honua-io/honua-server/issues/7149"
+          },
+          {
+            "number": 8270,
+            "title": "Epic: cloud-native Exports, server phase 1",
+            "url": "https://github.com/honua-io/honua-server/issues/8270"
+          },
+          {
+            "number": 8271,
+            "title": "Epic: cloud-native Exports, phase 2",
+            "url": "https://github.com/honua-io/honua-server/issues/8271"
           }
         ],
         "label": "cap/serve"
