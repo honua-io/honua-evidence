@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-28T16:59:58Z",
+  "generatedAt": "2026-12-29T13:43:48Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,79 +28,79 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-28T16:59:44Z",
+      "fetchedAt": "2026-12-29T13:43:30Z",
       "sourceVersion": "18c6b6df438c@2026-12-27T03:09:49Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:44Z",
+      "observedAt": "2026-12-29T13:43:30Z",
       "ageDays": 0,
-      "sourceAgeDays": 1,
+      "sourceAgeDays": 2,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-28T16:59:44Z",
+      "fetchedAt": "2026-12-29T13:43:30Z",
       "sourceVersion": "bb5703fa6dc0@2026-12-27T20:03:47Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:44Z",
-      "ageDays": 0,
-      "sourceAgeDays": 0,
-      "status": "fresh"
-    },
-    "sdk-js": {
-      "fetchedAt": "2026-12-28T16:59:44Z",
-      "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:44Z",
-      "ageDays": 0,
-      "sourceAgeDays": 5,
-      "status": "fresh"
-    },
-    "sdk-dotnet": {
-      "fetchedAt": "2026-12-28T16:59:45Z",
-      "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
-      "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:45Z",
+      "observedAt": "2026-12-29T13:43:30Z",
       "ageDays": 0,
       "sourceAgeDays": 1,
       "status": "fresh"
     },
+    "sdk-js": {
+      "fetchedAt": "2026-12-29T13:43:31Z",
+      "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
+      "freshnessBasis": "fetch",
+      "observedAt": "2026-12-29T13:43:31Z",
+      "ageDays": 0,
+      "sourceAgeDays": 6,
+      "status": "fresh"
+    },
+    "sdk-dotnet": {
+      "fetchedAt": "2026-12-29T13:43:32Z",
+      "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
+      "freshnessBasis": "fetch",
+      "observedAt": "2026-12-29T13:43:32Z",
+      "ageDays": 0,
+      "sourceAgeDays": 2,
+      "status": "fresh"
+    },
     "sdk-python": {
-      "fetchedAt": "2026-12-28T16:59:45Z",
+      "fetchedAt": "2026-12-29T13:43:32Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:45Z",
+      "observedAt": "2026-12-29T13:43:32Z",
       "ageDays": 0,
-      "sourceAgeDays": 17,
+      "sourceAgeDays": 18,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-28T16:59:46Z",
-      "sourceVersion": "66af9cc3a4ed@2026-12-28T14:34:02Z",
+      "fetchedAt": "2026-12-29T13:43:33Z",
+      "sourceVersion": "66af9cc3a4ed@2026-12-29T13:42:48Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-28T14:34:02Z",
+      "observedAt": "2026-12-29T13:42:48Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-28T16:59:57Z",
+      "fetchedAt": "2026-12-29T13:43:48Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-28T16:59:57Z",
+      "observedAt": "2026-12-29T13:43:48Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-28T16:59:46Z",
+      "fetchedAt": "2026-12-29T13:43:34Z",
       "sourceVersion": "0c48a31c6d7e@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
-      "ageDays": 7,
-      "sourceAgeDays": 7,
+      "ageDays": 8,
+      "sourceAgeDays": 8,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-28T16:59:46Z",
+      "fetchedAt": "2026-12-29T13:43:34Z",
       "sourceVersion": "bfcb5c433bc9@2026-12-28T16:55:49Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-28T16:55:49Z",
@@ -115,8 +115,6 @@
     "open-issues: honua-io/honua-server#3033: 'Capability Key(s)' field references unknown capability key 'cap/streaming' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3085: 'Capability Key(s)' field references unknown capability key 'import' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3085: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'import' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#3098: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3099: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#3105: 'Capability Key(s)' field references unknown capability key 'raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6221: 'Capability Key(s)' field references unknown capability key 'control-plane' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -124,7 +122,6 @@
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/discovery' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6913: 'Capability Key(s)' field references unknown capability key 'cap/raster' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6978: 'Capability Key(s)' field references unknown capability key 'cap/caching' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
-    "open-issues: honua-io/honua-server#6982: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#6984: 'Capability Key(s)' field references unknown capability key 'cap/ops' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/serve' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
     "open-issues: honua-io/honua-server#7003: 'Capability Key(s)' field references unknown capability key 'cap/static-map' (not in honua-server's canonical capability-keys.v1.json) -- ignored",
@@ -4401,17 +4398,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 2,
+        "count": 1,
         "refs": [
           {
             "number": 2451,
             "title": "CSW (Catalog Service for the Web) endpoint",
             "url": "https://github.com/honua-io/honua-server/issues/2451"
-          },
-          {
-            "number": 7091,
-            "title": "Public catalog API for services, layers and apps (front door)",
-            "url": "https://github.com/honua-io/honua-server/issues/7091"
           }
         ],
         "categoryLevel": true,
@@ -4421,11 +4413,6 @@
             "number": 2451,
             "title": "CSW (Catalog Service for the Web) endpoint",
             "url": "https://github.com/honua-io/honua-server/issues/2451"
-          },
-          {
-            "number": 7091,
-            "title": "Public catalog API for services, layers and apps (front door)",
-            "url": "https://github.com/honua-io/honua-server/issues/7091"
           }
         ],
         "label": "cap/discovery"
@@ -8670,7 +8657,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -8684,7 +8671,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -8700,7 +8687,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -8716,7 +8703,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -8730,7 +8717,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -8744,12 +8731,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 10,
         "refs": [
           {
             "number": 2445,
@@ -8760,11 +8747,6 @@
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
-          },
-          {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
           },
           {
             "number": 3449,
@@ -8795,6 +8777,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "categoryLevel": true,
@@ -8811,11 +8803,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -8844,6 +8831,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "label": "cap/import"
@@ -8886,7 +8883,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 10,
         "refs": [
           {
             "number": 2445,
@@ -8897,11 +8894,6 @@
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
-          },
-          {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
           },
           {
             "number": 3449,
@@ -8932,6 +8924,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "categoryLevel": true,
@@ -8948,11 +8950,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -8981,6 +8978,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "label": "cap/import"
@@ -9023,7 +9030,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 10,
         "refs": [
           {
             "number": 2445,
@@ -9034,11 +9041,6 @@
             "number": 3099,
             "title": "postgres(raster): benchmark and codify tiled, monolithic, and object-store storage policy",
             "url": "https://github.com/honua-io/honua-server/issues/3099"
-          },
-          {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
           },
           {
             "number": 3449,
@@ -9069,6 +9071,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "categoryLevel": true,
@@ -9085,11 +9097,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/3099"
           },
           {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -9118,6 +9125,16 @@
             "number": 3465,
             "title": "feat(scene): isolated IFC parser profile, georeferencing, and semantic normalization",
             "url": "https://github.com/honua-io/honua-server/issues/3465"
+          },
+          {
+            "number": 6836,
+            "title": "feat(import): authorize a scoped non-admin customer import and publication journey",
+            "url": "https://github.com/honua-io/honua-server/issues/6836"
+          },
+          {
+            "number": 10271,
+            "title": "Replace import: option to update published layers when the coordinate system or geometry kind changes",
+            "url": "https://github.com/honua-io/honua-server/issues/10271"
           }
         ],
         "label": "cap/import"
@@ -16648,13 +16665,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 10,
+        "count": 7,
         "refs": [
-          {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
           {
             "number": 2438,
             "title": "Raster function chains compiled to durable GP",
@@ -16664,11 +16676,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
             "number": 3105,
@@ -16684,11 +16691,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
             "number": 3105,
@@ -16704,11 +16706,6 @@
         "categoryLevel": false,
         "keyRefs": [
           {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
-          },
-          {
             "number": 2438,
             "title": "Raster function chains compiled to durable GP",
             "url": "https://github.com/honua-io/honua-server/issues/2438"
@@ -16717,11 +16714,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
             "number": 3105,
@@ -16737,11 +16729,6 @@
             "number": 3085,
             "title": "Epic: single-engine raster execution on the isolated GDAL worker (PostGIS as serving/storage plane)",
             "url": "https://github.com/honua-io/honua-server/issues/3085"
-          },
-          {
-            "number": 3098,
-            "title": "raster ingest: move large imports to a durable staged worker pipeline",
-            "url": "https://github.com/honua-io/honua-server/issues/3098"
           },
           {
             "number": 3105,
@@ -16755,11 +16742,6 @@
           }
         ],
         "categoryRefs": [
-          {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
           {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
@@ -16779,6 +16761,16 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3464,
+            "title": "feat(scene): reconstruct, publish, and certify a textured reality mesh",
+            "url": "https://github.com/honua-io/honua-server/issues/3464"
           }
         ],
         "label": "cap/process"
@@ -16825,13 +16817,8 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 6,
         "refs": [
-          {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
           {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
@@ -16851,17 +16838,22 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3464,
+            "title": "feat(scene): reconstruct, publish, and certify a textured reality mesh",
+            "url": "https://github.com/honua-io/honua-server/issues/3464"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3443,
-            "title": "feat(upload): durable resumable asset-upload sessions shared by raster and 3D ingest",
-            "url": "https://github.com/honua-io/honua-server/issues/3443"
-          },
-          {
             "number": 3449,
             "title": "feat(scene): reconstruct and tile photogrammetry reality meshes in an isolated worker",
             "url": "https://github.com/honua-io/honua-server/issues/3449"
@@ -16880,6 +16872,16 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3463,
+            "title": "feat(scene): durable capture-set and photogrammetry worker contract",
+            "url": "https://github.com/honua-io/honua-server/issues/3463"
+          },
+          {
+            "number": 3464,
+            "title": "feat(scene): reconstruct, publish, and certify a textured reality mesh",
+            "url": "https://github.com/honua-io/honua-server/issues/3464"
           }
         ],
         "label": "cap/process"
@@ -17132,6 +17134,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "label": "cap/raster"
@@ -17173,7 +17180,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 6,
         "refs": [
           {
             "number": 3099,
@@ -17199,6 +17206,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "categoryLevel": true,
@@ -17228,6 +17240,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "label": "cap/raster"
@@ -17368,6 +17385,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "label": "cap/raster"
@@ -17416,7 +17438,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 6,
         "refs": [
           {
             "number": 3099,
@@ -17442,6 +17464,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "categoryLevel": true,
@@ -17471,6 +17498,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "label": "cap/raster"
@@ -17534,7 +17566,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 6,
         "refs": [
           {
             "number": 3099,
@@ -17560,6 +17592,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "categoryLevel": true,
@@ -17589,6 +17626,11 @@
             "number": 3378,
             "title": "feat(raster): implement Kerchunk reference registration and canonical-client certification",
             "url": "https://github.com/honua-io/honua-server/issues/3378"
+          },
+          {
+            "number": 3383,
+            "title": "feat(stac): extend canonical raster asset projection to durable Zarr roots",
+            "url": "https://github.com/honua-io/honua-server/issues/3383"
           }
         ],
         "label": "cap/raster"
@@ -17652,8 +17694,13 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 1,
+        "count": 2,
         "refs": [
+          {
+            "number": 11503,
+            "title": "feat(routing): OGC API - Routes / RAPI and Route Exchange Model (REM) adapter",
+            "url": "https://github.com/honua-io/honua-server/issues/11503"
+          },
           {
             "number": 11503,
             "title": "feat(routing): OGC API - Routes / RAPI and Route Exchange Model (REM) adapter",
@@ -17662,6 +17709,11 @@
         ],
         "categoryLevel": false,
         "keyRefs": [
+          {
+            "number": 11503,
+            "title": "feat(routing): OGC API - Routes / RAPI and Route Exchange Model (REM) adapter",
+            "url": "https://github.com/honua-io/honua-server/issues/11503"
+          },
           {
             "number": 11503,
             "title": "feat(routing): OGC API - Routes / RAPI and Route Exchange Model (REM) adapter",
@@ -17713,11 +17765,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -17726,11 +17773,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -17756,17 +17798,22 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -17775,11 +17822,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -17805,6 +17847,16 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "label": "cap/scene"
@@ -17857,11 +17909,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -17870,11 +17917,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -17900,17 +17942,22 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -17919,11 +17966,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -17949,6 +17991,16 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "label": "cap/scene"
@@ -17989,11 +18041,6 @@
         "count": 9,
         "refs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -18002,11 +18049,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -18032,17 +18074,22 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "categoryLevel": true,
         "keyRefs": [],
         "categoryRefs": [
           {
-            "number": 3249,
-            "title": "Epic: 3D \u2014 honest, renderable, documented (3D Tiles canonical, I3S renderable, terrain, point cloud)",
-            "url": "https://github.com/honua-io/honua-server/issues/3249"
-          },
-          {
             "number": 3281,
             "title": "feat(scene): I3S per-node geometry paging and textures (full HLOD)",
             "url": "https://github.com/honua-io/honua-server/issues/3281"
@@ -18051,11 +18098,6 @@
             "number": 3283,
             "title": "feat(scene): I3S texture/material definitions and texture route",
             "url": "https://github.com/honua-io/honua-server/issues/3283"
-          },
-          {
-            "number": 3288,
-            "title": "docs(scene): refresh 3D Tiles/terrain/clients docs, retire stale spikes, add cross-surface \"3D in Honua\" guide",
-            "url": "https://github.com/honua-io/honua-server/issues/3288"
           },
           {
             "number": 3449,
@@ -18081,6 +18123,16 @@
             "number": 3453,
             "title": "feat(scene): export immutable 3D Tiles revisions as validated offline archives",
             "url": "https://github.com/honua-io/honua-server/issues/3453"
+          },
+          {
+            "number": 3454,
+            "title": "feat(identity): application-scoped scene grants, origin restrictions, and per-grant usage",
+            "url": "https://github.com/honua-io/honua-server/issues/3454"
+          },
+          {
+            "number": 3456,
+            "title": "test(storage): 2027 Azure Blob qualification for durable uploads and immutable scene origins",
+            "url": "https://github.com/honua-io/honua-server/issues/3456"
           }
         ],
         "label": "cap/scene"
@@ -18118,7 +18170,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -18129,11 +18181,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -18178,11 +18225,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -18264,7 +18306,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -18275,11 +18317,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -18324,11 +18361,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -18417,7 +18449,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -18428,11 +18460,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -18477,11 +18504,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -20954,7 +20976,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -20968,7 +20990,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -20982,7 +21004,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -20996,7 +21018,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -21010,7 +21032,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -21026,7 +21048,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -21042,7 +21064,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -21058,7 +21080,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -21072,12 +21094,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -21088,11 +21110,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21137,11 +21154,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21246,12 +21258,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -21262,11 +21274,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21311,11 +21318,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21409,7 +21411,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -21420,11 +21422,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21469,11 +21466,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21569,7 +21561,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -21580,11 +21572,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -21629,11 +21616,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24089,7 +24071,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -24100,11 +24082,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24149,11 +24126,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24242,7 +24214,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -24253,11 +24225,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24302,11 +24269,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24402,7 +24364,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -24413,11 +24375,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24462,11 +24419,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24565,7 +24517,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -24576,11 +24528,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24625,11 +24572,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24718,7 +24660,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -24729,11 +24671,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -24778,11 +24715,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -27242,12 +27174,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -27258,11 +27190,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -27307,11 +27234,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -27465,11 +27387,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -29330,7 +29247,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -29341,11 +29258,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -29390,11 +29302,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -31871,7 +31778,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         },
         {
@@ -31885,12 +31792,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -31901,11 +31808,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -31950,11 +31852,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32046,7 +31943,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -32057,11 +31954,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32106,11 +31998,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32199,7 +32086,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -32210,11 +32097,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32259,11 +32141,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32369,12 +32246,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -32385,11 +32262,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32434,11 +32306,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32514,7 +32381,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -32525,11 +32392,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -32574,11 +32436,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -35012,12 +34869,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -35028,11 +34885,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -35077,11 +34929,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -35173,7 +35020,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -35184,11 +35031,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -35233,11 +35075,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -37670,12 +37507,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -37686,11 +37523,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -37735,11 +37567,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -40167,7 +39994,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -40178,11 +40005,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -40227,11 +40049,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -40371,7 +40188,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -40382,11 +40199,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -40431,11 +40243,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -42893,12 +42700,12 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-28T14:32:58.665Z"
+            "at": "2026-12-29T13:42:00.885Z"
           }
         }
       ],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -42909,11 +42716,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -42958,11 +42760,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -45407,7 +45204,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -45418,11 +45215,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -45467,11 +45259,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -45547,7 +45334,7 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 9,
+        "count": 8,
         "refs": [
           {
             "number": 4440,
@@ -45558,11 +45345,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
@@ -45607,11 +45389,6 @@
             "number": 5190,
             "title": "feat: support one geoid and compound CRS height transform",
             "url": "https://github.com/honua-io/honua-server/issues/5190"
-          },
-          {
-            "number": 6982,
-            "title": "feat(layers): let a layer stay requestable and leave the catalog",
-            "url": "https://github.com/honua-io/honua-server/issues/6982"
           },
           {
             "number": 7003,
