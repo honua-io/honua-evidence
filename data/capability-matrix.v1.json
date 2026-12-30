@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-30T06:51:30Z",
+  "generatedAt": "2026-12-30T13:03:15Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,70 +28,70 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-30T06:51:16Z",
+      "fetchedAt": "2026-12-30T13:02:55Z",
       "sourceVersion": "ca14e6998150@2026-12-30T06:50:48Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:16Z",
+      "observedAt": "2026-12-30T13:02:55Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-30T06:51:16Z",
+      "fetchedAt": "2026-12-30T13:02:56Z",
       "sourceVersion": "484934ccb76d@2026-12-30T05:25:33Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:16Z",
+      "observedAt": "2026-12-30T13:02:56Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-30T06:51:16Z",
+      "fetchedAt": "2026-12-30T13:02:57Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:16Z",
+      "observedAt": "2026-12-30T13:02:57Z",
       "ageDays": 0,
-      "sourceAgeDays": 6,
+      "sourceAgeDays": 7,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-30T06:51:17Z",
+      "fetchedAt": "2026-12-30T13:02:58Z",
       "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:17Z",
+      "observedAt": "2026-12-30T13:02:58Z",
       "ageDays": 0,
       "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-30T06:51:17Z",
+      "fetchedAt": "2026-12-30T13:02:58Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:17Z",
+      "observedAt": "2026-12-30T13:02:58Z",
       "ageDays": 0,
-      "sourceAgeDays": 18,
+      "sourceAgeDays": 19,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-30T06:51:18Z",
-      "sourceVersion": "66af9cc3a4ed@2026-12-29T13:42:48Z",
+      "fetchedAt": "2026-12-30T13:02:59Z",
+      "sourceVersion": "66af9cc3a4ed@2026-12-30T13:02:28Z",
       "freshnessBasis": "observation",
-      "observedAt": "2026-12-29T13:42:48Z",
+      "observedAt": "2026-12-30T13:02:28Z",
       "ageDays": 0,
       "sourceAgeDays": 0,
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-30T06:51:30Z",
+      "fetchedAt": "2026-12-30T13:03:15Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-30T06:51:30Z",
+      "observedAt": "2026-12-30T13:03:15Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-30T06:51:18Z",
+      "fetchedAt": "2026-12-30T13:03:00Z",
       "sourceVersion": "0c48a31c6d7e@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
@@ -100,7 +100,7 @@
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-30T06:51:18Z",
+      "fetchedAt": "2026-12-30T13:03:00Z",
       "sourceVersion": "bfcb5c433bc9@2026-12-29T15:12:50Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-29T15:12:50Z",
@@ -8624,7 +8624,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -8638,7 +8638,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -8654,7 +8654,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -8670,7 +8670,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -8684,7 +8684,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -8698,7 +8698,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -20981,7 +20981,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -20995,7 +20995,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21009,7 +21009,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21023,7 +21023,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21037,7 +21037,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21053,7 +21053,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21069,7 +21069,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21085,7 +21085,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -21099,7 +21099,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -21264,7 +21264,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -27209,7 +27209,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -31825,7 +31825,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         },
         {
@@ -31839,7 +31839,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -32297,7 +32297,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -34929,7 +34929,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -37577,7 +37577,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
@@ -42793,7 +42793,7 @@
           "lastRun": {
             "outcome": "pass",
             "serverVersion": "2026.1.0-nightly.g8495630+8495630",
-            "at": "2026-12-29T13:42:00.885Z"
+            "at": "2026-12-30T13:01:26.141Z"
           }
         }
       ],
