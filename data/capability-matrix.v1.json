@@ -2,7 +2,7 @@
   "schemaVersion": "2.5.0",
   "generator": "scripts/aggregate.py",
   "trackingIssue": "honua-io/honua-evidence#1",
-  "generatedAt": "2026-12-29T15:15:30Z",
+  "generatedAt": "2026-12-30T05:26:31Z",
   "description": "Phase-B enriched capability evidence matrix. Ingests honua-server's Phase-A capability-matrix.v1.json as a producer snapshot (does not re-derive it) and joins SDK coverage, executable-sample coverage, a known-gaps preview, CITE freshness, and pushed-envelope cross-repo evidence (terraform DR drills, live/canary probes -- issue #8), keyed to honua-server's canonical capability vocabulary. See freshness for per-producer pull status and docs/producer-contracts.md for the pushed-envelope schemas.",
   "sourceArtifacts": {
     "server-keys": "https://raw.githubusercontent.com/honua-io/honua-server/trunk/docs/gis/data/capability-keys.v1.json",
@@ -28,52 +28,52 @@
   ],
   "freshness": {
     "server-keys": {
-      "fetchedAt": "2026-12-29T15:15:13Z",
+      "fetchedAt": "2026-12-30T05:26:17Z",
       "sourceVersion": "18c6b6df438c@2026-12-27T03:09:49Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:13Z",
+      "observedAt": "2026-12-30T05:26:17Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "server-matrix": {
-      "fetchedAt": "2026-12-29T15:15:13Z",
-      "sourceVersion": "bb5703fa6dc0@2026-12-27T20:03:47Z",
+      "fetchedAt": "2026-12-30T05:26:17Z",
+      "sourceVersion": "484934ccb76d@2026-12-30T05:25:33Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:13Z",
+      "observedAt": "2026-12-30T05:26:17Z",
       "ageDays": 0,
-      "sourceAgeDays": 1,
+      "sourceAgeDays": 0,
       "status": "fresh"
     },
     "sdk-js": {
-      "fetchedAt": "2026-12-29T15:15:14Z",
+      "fetchedAt": "2026-12-30T05:26:18Z",
       "sourceVersion": "9545aefa79a2@2026-12-23T10:28:37Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:14Z",
+      "observedAt": "2026-12-30T05:26:18Z",
       "ageDays": 0,
       "sourceAgeDays": 6,
       "status": "fresh"
     },
     "sdk-dotnet": {
-      "fetchedAt": "2026-12-29T15:15:14Z",
+      "fetchedAt": "2026-12-30T05:26:18Z",
       "sourceVersion": "e23bffc51d93@2026-12-26T19:38:00Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:14Z",
+      "observedAt": "2026-12-30T05:26:18Z",
       "ageDays": 0,
-      "sourceAgeDays": 2,
+      "sourceAgeDays": 3,
       "status": "fresh"
     },
     "sdk-python": {
-      "fetchedAt": "2026-12-29T15:15:14Z",
+      "fetchedAt": "2026-12-30T05:26:18Z",
       "sourceVersion": "92c7182c1634@2026-12-11T07:55:55Z",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:14Z",
+      "observedAt": "2026-12-30T05:26:18Z",
       "ageDays": 0,
       "sourceAgeDays": 18,
       "status": "fresh"
     },
     "samples": {
-      "fetchedAt": "2026-12-29T15:15:16Z",
+      "fetchedAt": "2026-12-30T05:26:20Z",
       "sourceVersion": "66af9cc3a4ed@2026-12-29T13:42:48Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-29T13:42:48Z",
@@ -82,25 +82,25 @@
       "status": "fresh"
     },
     "open-issues": {
-      "fetchedAt": "2026-12-29T15:15:30Z",
+      "fetchedAt": "2026-12-30T05:26:31Z",
       "sourceVersion": "live-query",
       "freshnessBasis": "fetch",
-      "observedAt": "2026-12-29T15:15:30Z",
+      "observedAt": "2026-12-30T05:26:31Z",
       "ageDays": 0,
       "sourceAgeDays": null,
       "status": "fresh"
     },
     "cite": {
-      "fetchedAt": "2026-12-29T15:15:16Z",
+      "fetchedAt": "2026-12-30T05:26:20Z",
       "sourceVersion": "0c48a31c6d7e@2026-12-21T00:00:00Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-21T00:00:00Z",
-      "ageDays": 8,
-      "sourceAgeDays": 8,
+      "ageDays": 9,
+      "sourceAgeDays": 9,
       "status": "fresh"
     },
     "live-canary": {
-      "fetchedAt": "2026-12-29T15:15:16Z",
+      "fetchedAt": "2026-12-30T05:26:20Z",
       "sourceVersion": "bfcb5c433bc9@2026-12-29T15:12:50Z",
       "freshnessBasis": "observation",
       "observedAt": "2026-12-29T15:12:50Z",
@@ -139,10 +139,10 @@
       "displayName": "Admin Control Plane",
       "category": "ControlPlane",
       "edition": "Community",
-      "entryCount": 439,
-      "provingTestCount": 2557,
+      "entryCount": 441,
+      "provingTestCount": 2603,
       "maturity": {
-        "implemented": 437,
+        "implemented": 439,
         "experimental": 2
       },
       "noSurface": null,
@@ -153,6 +153,7 @@
         {
           "clientLane": "cli",
           "protocol": "admin-api",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -347,17 +348,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -382,11 +378,6 @@
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -443,17 +434,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -480,11 +466,6 @@
             "url": "https://github.com/honua-io/honua-server/issues/4715"
           },
           {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
-          },
-          {
             "number": 7534,
             "title": "feat(pipelines): W6 Agent Pipeline tools with human publish approval",
             "url": "https://github.com/honua-io/honua-server/issues/7534"
@@ -509,7 +490,7 @@
       "category": "AI",
       "edition": "Community",
       "entryCount": 4,
-      "provingTestCount": 218,
+      "provingTestCount": 219,
       "maturity": {
         "implemented": 4
       },
@@ -548,17 +529,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -583,11 +559,6 @@
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -645,17 +616,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -680,11 +646,6 @@
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -741,17 +702,12 @@
       },
       "samples": [],
       "openIssues": {
-        "count": 5,
+        "count": 4,
         "refs": [
           {
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -776,11 +732,6 @@
             "number": 4715,
             "title": "agents: per-layer and per-operation agent notes generated from the catalog (AGENTS.md-equivalent)",
             "url": "https://github.com/honua-io/honua-server/issues/4715"
-          },
-          {
-            "number": 4716,
-            "title": "mcp: every tool answer carries provenance (candidate digest, layer versions, replayable requests, receipt id)",
-            "url": "https://github.com/honua-io/honua-server/issues/4716"
           },
           {
             "number": 7534,
@@ -1244,7 +1195,7 @@
       "category": "Analytics",
       "edition": "Pro",
       "entryCount": 4,
-      "provingTestCount": 43,
+      "provingTestCount": 42,
       "maturity": {
         "implemented": 4
       },
@@ -4608,7 +4559,7 @@
       "category": "Editing",
       "edition": "Pro",
       "entryCount": 23,
-      "provingTestCount": 153,
+      "provingTestCount": 154,
       "maturity": {
         "experimental": 23
       },
@@ -5035,7 +4986,7 @@
       "category": "FieldOps",
       "edition": "Pro",
       "entryCount": 20,
-      "provingTestCount": 316,
+      "provingTestCount": 317,
       "maturity": {
         "preview": 20
       },
@@ -8273,7 +8224,7 @@
       "category": "Identity",
       "edition": "Community",
       "entryCount": 25,
-      "provingTestCount": 141,
+      "provingTestCount": 144,
       "maturity": {
         "implemented": 25
       },
@@ -8627,10 +8578,10 @@
       "displayName": "File Import",
       "category": "Import",
       "edition": "Community",
-      "entryCount": 90,
-      "provingTestCount": 495,
+      "entryCount": 93,
+      "provingTestCount": 503,
       "maturity": {
-        "implemented": 90
+        "implemented": 93
       },
       "noSurface": null,
       "cite": [],
@@ -11745,7 +11696,7 @@
       "category": "Ops",
       "edition": "Community",
       "entryCount": 16,
-      "provingTestCount": 50,
+      "provingTestCount": 54,
       "maturity": {
         "implemented": 16
       },
@@ -16821,10 +16772,10 @@
       "displayName": "OGC API Processes",
       "category": "Process",
       "edition": "Community",
-      "entryCount": 10,
-      "provingTestCount": 222,
+      "entryCount": 11,
+      "provingTestCount": 227,
       "maturity": {
-        "preview": 10
+        "preview": 11
       },
       "noSurface": null,
       "cite": [],
@@ -17295,10 +17246,10 @@
       "displayName": "Multidimensional Coverage (NetCDF/HDF5/Zarr)",
       "category": "Raster",
       "edition": "Pro",
-      "entryCount": 14,
-      "provingTestCount": 44,
+      "entryCount": 15,
+      "provingTestCount": 54,
       "maturity": {
-        "implemented": 14
+        "implemented": 15
       },
       "noSurface": null,
       "cite": [],
@@ -17566,10 +17517,11 @@
         {
           "clientLane": "js",
           "protocol": "terrain-rgb",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:49.922Z"
+            "runDate": "2026-12-29T15:46:41.876Z"
           }
         }
       ],
@@ -17681,10 +17633,10 @@
       "displayName": "Network Routing",
       "category": "Routing",
       "edition": "Pro",
-      "entryCount": 34,
-      "provingTestCount": 153,
+      "entryCount": 35,
+      "provingTestCount": 157,
       "maturity": {
-        "implemented": 34
+        "implemented": 35
       },
       "noSurface": null,
       "cite": [],
@@ -18306,7 +18258,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 17,
-      "provingTestCount": 188,
+      "provingTestCount": 192,
       "maturity": {
         "experimental": 17
       },
@@ -18454,10 +18406,11 @@
         {
           "clientLane": "js-cesium",
           "protocol": "elevation",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         }
       ],
@@ -18585,7 +18538,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 50,
-      "provingTestCount": 902,
+      "provingTestCount": 912,
       "maturity": {
         "implemented": 50
       },
@@ -18603,6 +18556,7 @@
         {
           "clientLane": "js",
           "protocol": "featureserver",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -18612,24 +18566,27 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "featureserver",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.290950+00:00"
+            "runDate": "2026-12-29T15:45:46.228126+00:00"
           }
         },
         {
           "clientLane": "cli",
           "protocol": "featureserver",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:28:03.843859+00:00"
+            "runDate": "2026-12-29T15:47:31.539129+00:00"
           }
         },
         {
           "clientLane": "ci-desktop",
           "protocol": "featureserver",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -21261,10 +21218,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "geocode-server",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.650781+00:00"
+            "runDate": "2026-12-29T15:45:46.566091+00:00"
           }
         }
       ],
@@ -21425,10 +21383,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "geometry-service",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.682498+00:00"
+            "runDate": "2026-12-29T15:45:46.599906+00:00"
           }
         }
       ],
@@ -21574,10 +21533,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "image-server",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.798069+00:00"
+            "runDate": "2026-12-29T15:45:46.729678+00:00"
           }
         }
       ],
@@ -21705,7 +21665,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 47,
-      "provingTestCount": 658,
+      "provingTestCount": 660,
       "maturity": {
         "implemented": 45,
         "preview": 2
@@ -21724,33 +21684,37 @@
         {
           "clientLane": "js",
           "protocol": "mapserver",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:35.110Z"
+            "runDate": "2026-12-29T15:46:28.821Z"
           }
         },
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "mapserver",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.393220+00:00"
+            "runDate": "2026-12-29T15:45:46.332986+00:00"
           }
         },
         {
           "clientLane": "cli",
           "protocol": "mapserver",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:28:03.843859+00:00"
+            "runDate": "2026-12-29T15:47:31.539129+00:00"
           }
         },
         {
           "clientLane": "ci-desktop",
           "protocol": "mapserver",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -24241,10 +24205,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "geoservices-root",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.799936+00:00"
+            "runDate": "2026-12-29T15:45:46.732145+00:00"
           }
         }
       ],
@@ -24384,10 +24349,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "vector-tile-server",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:51.969742+00:00"
+            "runDate": "2026-12-29T15:45:46.899411+00:00"
           }
         }
       ],
@@ -24681,10 +24647,11 @@
         {
           "clientLane": "geoservices-rest-stub",
           "protocol": "i3s",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:52.047079+00:00"
+            "runDate": "2026-12-29T15:45:46.970263+00:00"
           }
         }
       ],
@@ -24812,7 +24779,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 30,
-      "provingTestCount": 373,
+      "provingTestCount": 377,
       "maturity": {
         "implemented": 30
       },
@@ -24824,15 +24791,17 @@
         {
           "clientLane": "cli",
           "protocol": "odata",
+          "required": false,
           "freshness": {
-            "state": "unknown",
-            "ageDays": null,
-            "runDate": null
+            "state": "fresh",
+            "ageDays": 0,
+            "runDate": "2026-12-29T17:02:21Z"
           }
         },
         {
           "clientLane": "ci-bi",
           "protocol": "odata",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -24842,6 +24811,7 @@
         {
           "clientLane": "bi-powerbi",
           "protocol": "odata",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -24851,6 +24821,7 @@
         {
           "clientLane": "bi-excel",
           "protocol": "odata",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -27339,7 +27310,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 8,
-      "provingTestCount": 68,
+      "provingTestCount": 69,
       "maturity": {
         "preview": 8
       },
@@ -29406,10 +29377,10 @@
       "displayName": "OGC API Features",
       "category": "Serve",
       "edition": "Community",
-      "entryCount": 21,
-      "provingTestCount": 635,
+      "entryCount": 22,
+      "provingTestCount": 648,
       "maturity": {
-        "implemented": 21
+        "implemented": 22
       },
       "noSurface": null,
       "cite": [
@@ -29427,33 +29398,37 @@
         {
           "clientLane": "js",
           "protocol": "ogc-features",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:30.735Z"
+            "runDate": "2026-12-29T15:46:25.050Z"
           }
         },
         {
           "clientLane": "desktop-qgis",
           "protocol": "ogc-features",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:27:45.445885+00:00"
+            "runDate": "2026-12-29T15:47:40.994750+00:00"
           }
         },
         {
           "clientLane": "cli",
           "protocol": "ogc-features",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:28:03.843859+00:00"
+            "runDate": "2026-12-29T15:47:31.539129+00:00"
           }
         },
         {
           "clientLane": "ci-desktop",
           "protocol": "ogc-features",
+          "required": false,
           "freshness": {
             "state": "unknown",
             "ageDays": null,
@@ -31965,7 +31940,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 12,
-      "provingTestCount": 173,
+      "provingTestCount": 177,
       "maturity": {
         "implemented": 12
       },
@@ -31977,19 +31952,21 @@
         {
           "clientLane": "js",
           "protocol": "ogc-maps",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:30.467Z"
+            "runDate": "2026-12-29T15:46:24.833Z"
           }
         },
         {
           "clientLane": "js-cesium",
           "protocol": "ogc-maps",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         }
       ],
@@ -32111,7 +32088,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 7,
-      "provingTestCount": 88,
+      "provingTestCount": 91,
       "maturity": {
         "implemented": 7
       },
@@ -32123,10 +32100,11 @@
         {
           "clientLane": "py-owslib",
           "protocol": "ogc-api-records",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:24:40.081351+00:00"
+            "runDate": "2026-12-29T15:45:14.857328+00:00"
           }
         }
       ],
@@ -32274,10 +32252,11 @@
         {
           "clientLane": "js-cesium",
           "protocol": "ogc-tiles",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         }
       ],
@@ -32419,7 +32398,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 64,
-      "provingTestCount": 287,
+      "provingTestCount": 288,
       "maturity": {
         "implemented": 64
       },
@@ -32549,7 +32528,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 11,
-      "provingTestCount": 226,
+      "provingTestCount": 227,
       "maturity": {
         "implemented": 11
       },
@@ -32561,10 +32540,11 @@
         {
           "clientLane": "py-pystac",
           "protocol": "stac",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:04.353189+00:00"
+            "runDate": "2026-12-29T15:45:03.165192+00:00"
           }
         }
       ],
@@ -35062,10 +35042,11 @@
         {
           "clientLane": "js-cesium",
           "protocol": "quantized-mesh",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         }
       ],
@@ -35208,10 +35189,11 @@
         {
           "clientLane": "js",
           "protocol": "mvt",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:49.922Z"
+            "runDate": "2026-12-29T15:46:41.876Z"
           }
         }
       ],
@@ -37716,10 +37698,11 @@
         {
           "clientLane": "cli",
           "protocol": "wcs",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:28:03.843859+00:00"
+            "runDate": "2026-12-29T15:47:31.539129+00:00"
           }
         }
       ],
@@ -40186,7 +40169,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 305,
+      "provingTestCount": 311,
       "maturity": {
         "implemented": 2
       },
@@ -40220,28 +40203,31 @@
         {
           "clientLane": "js",
           "protocol": "wfs",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:31.505Z"
+            "runDate": "2026-12-29T15:46:25.667Z"
           }
         },
         {
           "clientLane": "desktop-qgis",
           "protocol": "wfs",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:27:45.446210+00:00"
+            "runDate": "2026-12-29T15:47:40.995059+00:00"
           }
         },
         {
           "clientLane": "cli",
           "protocol": "wfs",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:28:03.843859+00:00"
+            "runDate": "2026-12-29T15:47:31.539129+00:00"
           }
         }
       ],
@@ -40380,7 +40366,7 @@
       "category": "Serve",
       "edition": "Community",
       "entryCount": 2,
-      "provingTestCount": 56,
+      "provingTestCount": 57,
       "maturity": {
         "implemented": 2
       },
@@ -40400,28 +40386,31 @@
         {
           "clientLane": "js",
           "protocol": "wms",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:29.682Z"
+            "runDate": "2026-12-29T15:46:24.200Z"
           }
         },
         {
           "clientLane": "js-cesium",
           "protocol": "wms",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         },
         {
           "clientLane": "desktop-qgis",
           "protocol": "wms",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:27:45.447065+00:00"
+            "runDate": "2026-12-29T15:47:40.995977+00:00"
           }
         }
       ],
@@ -42925,28 +42914,31 @@
         {
           "clientLane": "js",
           "protocol": "wmts",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:25:28.217Z"
+            "runDate": "2026-12-29T15:46:22.937Z"
           }
         },
         {
           "clientLane": "js-cesium",
           "protocol": "wmts",
+          "required": true,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:29:59.775Z"
+            "runDate": "2026-12-29T15:47:23.187Z"
           }
         },
         {
           "clientLane": "desktop-qgis",
           "protocol": "wmts",
+          "required": false,
           "freshness": {
             "state": "fresh",
             "ageDays": 0,
-            "runDate": "2026-12-27T14:27:45.447166+00:00"
+            "runDate": "2026-12-29T15:47:40.996098+00:00"
           }
         }
       ],
@@ -45959,7 +45951,7 @@
       "category": "Styling",
       "edition": "Community",
       "entryCount": 9,
-      "provingTestCount": 104,
+      "provingTestCount": 105,
       "maturity": {
         "implemented": 9
       },
